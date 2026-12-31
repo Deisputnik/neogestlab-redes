@@ -1,7 +1,11 @@
 {
- "slug": "hipnosis_reloj",
  "set": "pasillo3d",
  "hora": 19,
+ "_bucle": true,
+ "_historia": true,
+ "_guion_v11": true,
+ "generado": "2026-12-31T18:12:00Z",
+ "slug": "hipnosis_reloj",
  "protagonista": "jambo",
  "capitulo": 229,
  "titulo_capitulo": "El curso de hipnosis",
@@ -10,7 +14,7 @@
  "premisa_una_frase": "El padre de Rosa intenta hipnotizar al Nene para echarlo del rellano y acaba obedeciéndole",
  "giro": "el que se duerme es el padre y el Nene le da la orden",
  "resumen": "El padre prueba su curso con el Nene, se hipnotiza solo y acaba invitándolo a desayunar",
- "moraleja": "Compró un curso para echarlo del rellano y lo ha invitado a desayunar.",
+ "moraleja": "Compró un curso para echarlo y lo ha invitado a desayunar.",
  "bucle": "El Nene abre y el Nene cierra en primer plano: tras el dato vuelve a preguntar si te dejarías hipnotizar por este",
  "fuente_sabias": {
   "dato": "La palabra hipnosis viene de Hypnos, el dios griego del sueño, y es un estado que se parece al sueño pero en el que la persona sigue atendiendo",
@@ -18,9 +22,7 @@
   "url": "https://www.merriam-webster.com/dictionary/hypnosis"
  },
  "comentario": "¿Te dejarías hipnotizar?",
- "_bucle": true,
- "_retenida": "el dueño quiere ver el vídeo antes de publicarlo (31/12/2026)",
- "_nota_decorado": "rellano, delante de la puerta del padre; el padre balancea un reloj de bolsillo",
+ "_retenida": "prueba del montaje nuevo: el dueño quiere ver el vídeo antes de publicarlo (31/12/2026)",
  "escenas": [
   {
    "e": "gancho",
@@ -31,36 +33,69 @@
     "jambo",
     "padre"
    ],
-   "plano": "primerplano"
+   "plano": "primerplano",
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "reloj"
+    },
+    {
+     "quien": "jambo",
+     "que": "senala"
+    }
+   ]
   },
   {
    "e": "gag",
    "h": "padre",
    "emo": "chulea",
-   "t": "Curso de Papazon, nene. A la de tres, olvidas dónde vivo.",
+   "t": "Curso de Papazon, cinco estrellas. A la de tres, olvidas dónde vivo.",
    "p": [
     "padre",
     "jambo"
+   ],
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "reloj"
+    }
    ]
   },
   {
    "e": "gag",
    "h": "jambo",
    "emo": "seco",
-   "t": "Más despacio, nene, que así no me duermo.",
+   "t": "Más despacio, que así no me duermo.",
    "p": [
     "jambo",
     "padre"
+   ],
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "reloj"
+    }
    ]
   },
   {
    "e": "gag",
    "h": "padre",
    "emo": "cansado",
-   "t": "Uno… dos… qué sueño me está entrando…",
+   "t": "Uno… dos… qué sueño me entra…",
    "p": [
     "padre",
     "jambo"
+   ],
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "reloj"
+    },
+    {
+     "quien": "padre",
+     "que": "dormido",
+     "desde": 0.45
+    }
    ]
   },
   {
@@ -74,12 +109,26 @@
    ],
    "giro": true,
    "risa": true,
-   "gesto": {
-    "quien": "jambo",
-    "que": "mira de reojo a la puerta y se arregla el pelo con la mano, con el padre ya con los ojos cerrados",
-    "tonteo": true,
-    "padre_mira": false
-   }
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "dormido"
+    },
+    {
+     "quien": "jambo",
+     "que": "reloj"
+    },
+    {
+     "quien": "jambo",
+     "que": "reojo",
+     "desde": 0.55
+    },
+    {
+     "quien": "jambo",
+     "que": "mano_al_pelo",
+     "desde": 0.55
+    }
+   ]
   },
   {
    "e": "gag",
@@ -90,13 +139,23 @@
     "padre",
     "jambo"
    ],
-   "risa": true
+   "risa": true,
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "hipnotizado"
+    },
+    {
+     "quien": "jambo",
+     "que": "reloj"
+    }
+   ]
   },
   {
    "e": "moraleja",
    "h": "neo",
    "emo": "seco",
-   "t": "Compró un curso para echarlo del rellano y lo ha invitado a desayunar.",
+   "t": "Compró un curso para echarlo y lo ha invitado a desayunar.",
    "p": [
     "neo"
    ]
@@ -110,7 +169,17 @@
     "jambo",
     "padre"
    ],
-   "plano": "primerplano"
+   "plano": "primerplano",
+   "gesto": [
+    {
+     "quien": "padre",
+     "que": "reloj"
+    },
+    {
+     "quien": "jambo",
+     "que": "senala"
+    }
+   ]
   }
  ]
 }
