@@ -2,16 +2,17 @@
 /* global process, Buffer, console, window, document */
 // Hojas de modelo de los personajes definitivos (orden del dueño, 30/12/2026): cuerpo entero de frente y tres cuartos, expresiones, manos y bocas.
 // Uso (desde render/estudio, con `npm ci` hecho): node scripts/hojas_modelo.mjs [personaje…]   → equipo/personajes/hojas/<personaje>.png
-// DIBUJO=pulido node scripts/hojas_modelo.mjs → las del dibujo pulido (31/12/2026), en equipo/personajes/hojas_pulido/.
-// Se generan SIEMPRE desde el código (characters.js + dibujo2.js), que es la única fuente. CHROME_PATH elige el navegador.
+// Desde el 31/12/2026 (orden del dueño) las definitivas son las del dibujo pulido «B» (dibujo3.js).
+// DIBUJO=nuevo node scripts/hojas_modelo.mjs → las del dibujo anterior, en equipo/personajes/archivo_hojas_anterior/.
+// Se generan SIEMPRE desde el código (characters.js + dibujo3.js), que es la única fuente. CHROME_PATH elige el navegador.
 import { writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as esbuild from "esbuild";
 import { chromium } from "playwright-core";
 
 const APP = fileURLToPath(new URL("..", import.meta.url));
-const PRO = process.env.DIBUJO === "pulido";
-const SALIDA = fileURLToPath(new URL(`../../../equipo/personajes/${PRO ? "hojas_pulido" : "hojas"}/`, import.meta.url));
+const PRO = process.env.DIBUJO !== "nuevo";
+const SALIDA = fileURLToPath(new URL(`../../../equipo/personajes/${PRO ? "hojas" : "archivo_hojas_anterior"}/`, import.meta.url));
 const TODOS = ["rosa", "felipe", "sindy", "jambo", "padre", "conchaqueton", "inspector", "novia", "ruskis", "anfeta", "ojopollo", "nino", "neo"];
 const pedidos = process.argv.slice(2).length ? process.argv.slice(2) : TODOS;
 const CHROME = process.env.CHROME_PATH || ["/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium"].find(existsSync);
@@ -26,16 +27,17 @@ mkdirSync(SALIDA, { recursive: true });
 for (const quien of pedidos) {
   const url = await page.evaluate((who) => {
     const C = window.C, D = window.D, c = C.CHARACTERS[who], humano = c.kind === "human";
-    const W = 1500, H = who === "jambo" ? 2200 : 1800;
+    const extra = window.PRO && humano ? 260 : 0;
+    const W = 1500, H = (who === "jambo" ? 2200 : 1800) + extra;
     const cv = document.getElementById("c"); cv.width = W; cv.height = H;
     const g = cv.getContext("2d");
     g.fillStyle = "#f4efe6"; g.fillRect(0, 0, W, H);
     const titulo = (t, x, y, px = 30) => { g.fillStyle = "#161824"; g.font = `800 ${px}px sans-serif`; g.textAlign = "left"; g.fillText(t, x, y); };
     titulo(`${C.NOMBRES_COMPLETOS[who] || who} · hoja de modelo definitiva`, 40, 60, 44);
     const base = { t: 0.05, seed: 1, expr: "neutral" };
-    titulo("De frente", 40, 120); titulo("Tres cuartos", 560, 120); if (humano) titulo("Al teléfono", 1080, 120);
+    titulo("De frente", 40, 120); titulo(window.PRO && humano ? "Contándolo" : "Tres cuartos", 560, 120); if (humano) titulo("Al teléfono", 1080, 120);
     C.drawCharacter(g, who, { ...base, x: 250, y: 900, h: 790 });
-    C.drawCharacter(g, who, { ...base, x: 750, y: 900, h: 790, giro: 1 });
+    C.drawCharacter(g, who, { ...base, x: 750, y: 900, h: 790, ...(window.PRO && humano ? { expr: "feliz", habla: true, open: window.FORMAS.D.open, forma: window.FORMAS.D } : { giro: 1 }) });
     C.drawCharacter(g, who, { ...base, x: 1210, y: 900, h: 790, telefono: true, ondas: true });
     // primeros planos de la cabeza: se dibuja grande y se recorta
     const pro = window.PRO && humano, alto = pro ? 0.775 : humano ? 0.81 : 0.66, tam = (c.alto || 1);
@@ -51,16 +53,17 @@ for (const quien of pedidos) {
     else ["neutral", "feliz", "enfadado", "sorprendido", "cansado", "chulo", "triste"].forEach((e, i) => cabeza(40 + i * 206, 985, 190, 220, { expr: e }, e));
     titulo("Bocas al hablar", 40, 1290);
     [["X", "cerrada"], ["A", "P B M"], ["B", "S T K"], ["C", "E"], ["D", "A"], ["E", "O"], ["F", "U"], ["G", "F V"], ["H", "L"]].forEach(([v, n], i) => cabeza(40 + i * 160, 1310, 148, 185, { forma: window.FORMAS[v], open: window.FORMAS[v].open }, n));
-    titulo(humano ? "Manos" : "Manos (tres dedos articulados)", 40, 1580);
-    if (humano) ["reposo", "abierta", "senala", "puno", "agarra"].forEach((gesto, i) => {
+    titulo(pro ? "El cuerpo acompaña la emoción" : humano ? "Manos" : "Manos (tres dedos articulados)", 40, 1580);
+    if (pro) ["neutral", "feliz", "enfadado", "sorprendido", "chulo", "cansado"].forEach((e, i) => C.drawCharacter(g, who, { ...base, expr: e, x: 140 + i * 244, y: 2020, h: 380 }));
+    else if (humano) ["reposo", "abierta", "senala", "puno", "agarra"].forEach((gesto, i) => {
       const x = 170 + i * 290;
       D.mano(g, 9, x, 1605, Math.PI / 2, gesto, -1, c.skin, 1.2, !!c.lashes);
       g.fillStyle = "#161824"; g.font = "700 22px sans-serif"; g.textAlign = "center"; g.fillText({ senala: "señala", puno: "puño" }[gesto] || gesto, x, 1785);
     });
     else D.brazoRobot(g, 4.4, c, { pose: { rest: { 1: { a: 0.2, f: 0.2 } }, gest: 0, tempo: 1 }, t: 0, talk: 0, energia: 0, seed: 1 }, 1, 200, 1615);
     if (who === "jambo") {
-      titulo("El Nene se arregla poco a poco por Rosa (niveles 0 a 5 de la trama)", 40, 1840);
-      for (let n = 0; n <= 5; n++) { C.configurarAspectoNene(n); C.drawCharacter(g, who, { ...base, x: 140 + n * 244, y: 2150, h: 300 }); }
+      titulo("El Nene se arregla poco a poco por Rosa (niveles 0 a 5 de la trama)", 40, 1840 + extra);
+      for (let n = 0; n <= 5; n++) { C.configurarAspectoNene(n); C.drawCharacter(g, who, { ...base, x: 140 + n * 244, y: 2150 + extra, h: 300 }); }
       C.configurarAspectoNene(0);
     }
     return cv.toDataURL("image/png");

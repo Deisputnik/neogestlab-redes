@@ -7,7 +7,7 @@ const TAU = Math.PI * 2;
 const SOMBRA = "rgba(58,28,82,0.2)";
 const ESCALA = 2;
 
-const SALAS = { salon: "salon", salon2: "salon", salon3d: "salon", salonreal: "salon", cocina: "cocina", cocina2: "cocina", cocina3d: "cocina", cocinareal: "cocina", dormitorio: "dormitorio", dormitorio3d: "dormitorio", dormitorioreal: "dormitorio", bano3d: "bano", banoreal: "bano", pasillo3d: "pasillo", pasilloreal: "pasillo", portal: "portal", portal3d: "portal", portalreal: "portal", calle: "calle", callereal: "calle" };
+const SALAS = { salon: "salon", salon2: "salon", salon3d: "salon", salonreal: "salon", cocina: "cocina", cocina2: "cocina", cocina3d: "cocina", cocinareal: "cocina", dormitorio: "dormitorio", dormitorio3d: "dormitorio", dormitorioreal: "dormitorio", bano3d: "bano", banoreal: "bano", pasillo3d: "pasillo", pasilloreal: "pasillo", portal: "portal", portal3d: "portal", portalreal: "portal", calle: "calle", callereal: "calle", terraza: "terraza", bar: "bar" };
 export const tieneDecoradoLinea = (set) => !!SALAS[set];
 
 function P(d) { const p = new Path2D(); d(p); return p; }
@@ -320,8 +320,52 @@ function calle(g, noche) {
   marca(g, 850, 860, 130, 84); // rótulo en la fachada
   if (noche) oscurecer(g);
 }
+function terraza(g, noche) {
+  const cielo = g.createLinearGradient(0, 0, 0, 1000); cielo.addColorStop(0, noche ? "#121943" : "#8cc6ea"); cielo.addColorStop(1, noche ? "#3a3568" : "#f2e3c6"); rect(g, -20, -20, 1120, SUELO + 20, cielo);
+  if (noche) { pieza(g, ov(880, 300, 44, 44), "#f4ecc4", 4); for (let i = 0; i < 26; i++) pieza(g, ov((i * 211) % 1080, 150 + (i * 97) % 520, 2.6, 2.6), "#fff", 0); }
+  else { pieza(g, ov(880, 300, 54, 54), "#f8d46a", 4); [[190, 330, 92], [262, 306, 70], [700, 460, 74]].forEach(([x, y, r]) => pieza(g, ov(x, y, r, r * 0.45), "rgba(255,255,255,0.9)", 0)); }
+  // azoteas de enfrente con ventanas, depósito y antenas
+  [[-20, 800, 300, "#c98d6a"], [280, 880, 250, "#d9c39a"], [530, 760, 260, "#a9b0a4"], [790, 850, 310, "#c4a58a"]].forEach(([x, y, w, c], k) => { pieza(g, rr(x, y, w, SUELO - y, 3), noche ? "#3b3456" : c, 5); pieza(g, rr(x - 6, y - 14, w + 12, 26, 3), "#8a5a46", 4);
+    for (let f = 0; y + 56 + f * 150 < 1150; f++) for (let i = 0; i * 92 + 40 < w - 60; i++) pieza(g, rr(x + 36 + i * 92, y + 52 + f * 150, 46, 68, 2), noche && (f + i + k) % 3 === 0 ? "#ffd873" : "#5a6f8c", 3.5); });
+  pieza(g, rr(620, 670, 90, 90, 10), "#7d8fa3", 4); linea(g, [632, 760, 632, 790], INK, 5); linea(g, [698, 760, 698, 790], INK, 5);
+  [[140, 800, 130], [930, 850, 150]].forEach(([x, y, h]) => { linea(g, [x, y, x, y - h], INK, 4); [0, 26, 52].forEach((d) => linea(g, [x - 34, y - h + d, x + 34, y - h + d - 8], INK, 3.5)); });
+  // suelo de terrazo y barandilla
+  damero(g, "#c9bca8", "#b6a892");
+  for (let x = 6; x < 1080; x += 46) linea(g, [x, 1130, x, SUELO - 24], "#2b2f38", 9);
+  pieza(g, rr(-20, 1112, 1120, 24, 8), "#3a3f4c", 4); pieza(g, rr(-20, SUELO - 30, 1120, 36, 4), "#d8d0be", 5);
+  [[170, "#c96f4a", "#3f9d5a"], [505, "#b5483f", "#d8497a"], [770, "#c9a24a", "#3f9d5a"]].forEach(([x, m, f]) => { for (let i = 0; i < 7; i++) pieza(g, ov(x - 36 + i * 12, 1096 - ((i * 7) % 18), 15, 15), f, 3); pieza(g, rr(x - 46, 1104, 92, 54, 6), m, 4.5); });
+  // toldo a rayas y tendedero
+  for (let i = 0; i < 12; i++) { const x = -20 + i * 94; pieza(g, P((p) => { p.moveTo(x, -20); p.lineTo(x + 94, -20); p.lineTo(x + 94, 150); p.arc(x + 47, 150, 47, 0, Math.PI); p.closePath(); }), i % 2 ? "#f4efe0" : "#3e8e6a", 4); }
+  linea(g, [30, 410, 330, 470, 640, 400], INK, 3);
+  [[110, 432, "#c0504a", 74, 104], [230, 449, "#f2efe9", 96, 132], [360, 447, "#3982cf", 66, 92], [470, 428, "#e8c84a", 70, 80]].forEach(([x, y, c, w, h]) => { pieza(g, poli([[x, y], [x + w, y + 6], [x + w - 8, y + h], [x + 8, y + h - 8]]), c, 4); [x + 12, x + w - 16].forEach((a) => pieza(g, rr(a, y - 10, 8, 24, 2), "#8a5a36", 2)); });
+  // pared de la derecha con la bolsa de la empresa
+  const pa = rr(930, 380, 190, SUELO - 370, 3); arrojada(g, pa, -18, 14); pieza(g, pa, "#d8c6a3", 5);
+  pieza(g, ov(1002, 640, 9, 9), "#555", 3); linea(g, [960, 712, 1002, 628, 1044, 712], "#8a7a5a", 7); pieza(g, rr(946, 706, 112, 126, 6), "#efe3c4", 4.5); marca(g, 1002, 766, 90, 62);
+  planta(g); if (noche) oscurecer(g);
+}
+function bar(g, noche) {
+  paredDe(g, "#8a4634"); azulejos(g, 930, "#2f6a5a", "rgba(10,30,25,0.4)", 88);
+  damero(g, "#c8b79a", "#6e4a3c");
+  // estantes con botellas
+  [520, 700].forEach((y, f) => { for (let i = 0; i < 9; i++) { const x = 388 + i * 66, c = ["#2f7d5c", "#8b2e2e", "#c79a2b", "#4a6fa5"][(i + f) % 4], h = 96 + ((i * 3 + f) % 3) * 16; pieza(g, P((p) => { p.moveTo(x, y); p.lineTo(x, y - h * 0.6); p.quadraticCurveTo(x, y - h * 0.72, x + 12, y - h * 0.76); p.lineTo(x + 12, y - h); p.lineTo(x + 28, y - h); p.lineTo(x + 28, y - h * 0.76); p.quadraticCurveTo(x + 40, y - h * 0.72, x + 40, y - h * 0.6); p.lineTo(x + 40, y); p.closePath(); }), c, 4); pieza(g, rr(x + 6, y - h * 0.46, 28, 26, 3), "#f4efe2", 2.5); linea(g, [x + 8, y - h * 0.58, x + 8, y - 8], "rgba(255,255,255,0.45)", 4); }
+    const b = rr(366, y, 640, 20, 4); arrojada(g, b, 8, 14); pieza(g, b, "#5a3020", 5); });
+  // pizarra de la casa
+  const pz = rr(60, 420, 250, 330, 8); arrojada(g, pz, 12, 12); pieza(g, pz, "#a9764a", 6); pieza(g, rr(80, 440, 210, 290, 4), "#26332f", 4);
+  g.fillStyle = "#f4efe2"; g.font = "800 34px Montserrat, sans-serif"; g.textAlign = "center"; g.fillText("TAPAS", 185, 492); [540, 586, 632].forEach((y) => { linea(g, [104, y, 214, y - 3], "rgba(244,239,226,0.8)", 5); linea(g, [240, y - 2, 268, y - 3], "rgba(244,239,226,0.8)", 5); });
+  marca(g, 185, 690, 120, 70);
+  // lámparas
+  [200, 560, 900].forEach((x) => { linea(g, [x, -20, x, 210], INK, 5); if (noche || x === 560) { const l = g.createRadialGradient(x, 300, 10, x, 300, 300); l.addColorStop(0, "rgba(255,210,120,0.3)"); l.addColorStop(1, "rgba(255,210,120,0)"); g.fillStyle = l; g.fillRect(x - 300, 210, 600, 600); } pieza(g, poli([[x - 66, 290], [x + 66, 290], [x + 30, 206], [x - 30, 206]]), "#e7b04a", 5); pieza(g, ov(x, 298, 20, 14), "#fff0c0", 3); });
+  // barra al fondo, grifo y vasos
+  const barra = rr(-20, 1120, 800, SUELO - 1120, 4); arrojada(g, barra, 14, 8); pieza(g, barra, "#6b3a22", 6); for (let x = 30; x < 740; x += 150) pieza(g, rr(x, 1160, 110, 196, 8), "rgba(255,220,180,0.1)", 3);
+  pieza(g, rr(-30, 1090, 830, 44, 10), "#8a5a36", 6); linea(g, [0, 1100, 780, 1100], "rgba(255,230,200,0.5)", 4); linea(g, [-20, 1340, 770, 1340], "#d9b24a", 10);
+  linea(g, [470, 1090, 470, 980, 520, 972, 522, 1010], "#b9bec6", 18); pieza(g, rr(452, 958, 36, 30, 6), "#2e2c36", 4);
+  [[560, "#f4c24e"], [640, "#f4c24e"], [92, "#8c3f3f"]].forEach(([x, c]) => { pieza(g, poli([[x, 1010], [x + 46, 1010], [x + 40, 1092], [x + 6, 1092]]), c, 4); pieza(g, rr(x - 3, 1000, 52, 18, 9), "#fbf7ee", 3); });
+  // taburetes a la derecha
+  [850, 990].forEach((x) => { linea(g, [x - 34, 1470, x - 14, 1270], "#3a2a24", 13); linea(g, [x + 34, 1470, x + 14, 1270], "#3a2a24", 13); linea(g, [x - 26, 1400, x + 26, 1400], "#d9b24a", 7); pieza(g, ov(x, 1262, 58, 22), "#a9433a", 5); });
+  if (noche) { g.fillStyle = "rgba(20,16,70,0.18)"; g.fillRect(-20, -20, 1120, 1960); }
+}
 function oscurecer(g) { g.fillStyle = "rgba(20,16,70,0.32)"; g.fillRect(-20, -20, 1120, 1960); }
-const PINTAR = { salon, cocina, dormitorio, bano, pasillo, portal, calle };
+const PINTAR = { salon, cocina, dormitorio, bano, pasillo, portal, calle, terraza, bar };
 function oscuridad(g, noche, pintar) {   // estancias con ventana: la noche baja la luz de toda la habitación
   pintar(g, noche); if (noche && [cocina, dormitorio, bano].includes(pintar)) oscurecer(g);
 }

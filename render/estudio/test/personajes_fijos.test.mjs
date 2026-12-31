@@ -20,6 +20,7 @@ const actual = {
   ...Object.fromEntries(DEFINITIVOS.map((n) => [`personaje:${n}`, huella(JSON.stringify(C.CHARACTERS[n] ?? null))])),
 };
 
+// Definitivo desde el 31/12/2026: dibujo pulido «B» (dibujo3.js + dibujo2.js, del que toma piezas); hojas en equipo/personajes/hojas/.
 test("el dibujo definitivo de los personajes no ha cambiado", () => {
   if (process.env.ACTUALIZAR_PERSONAJES === "1") writeFileSync(FICHERO, `${JSON.stringify(actual, null, 2)}\n`);
   const fijo = JSON.parse(readFileSync(FICHERO, "utf8"));
