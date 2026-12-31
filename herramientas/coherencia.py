@@ -334,6 +334,30 @@ def evaluar_bucle(ep, preguntar=None):
             "fecha": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
 
 
+def evaluar_transicion(ep, preguntar=None):
+    """31/12/2026: juicio de los capítulos ya grabados con el montaje anterior: tres lecturas que cuenten la historia declarada y cierre de Neo.
+    No se les pide gancho, «¿Sabías que?» ni bucle. Réplicas sueltas y cosas no vistas quedan como aviso."""
+    lecturas, comparaciones = [], []
+    for n in range(3):
+        leer = preguntar or _gemini(salto=n, temperatura=0.7)
+        lecturas.append(_json_de(leer(prompt_lector_bucle(ep).replace(
+            "La penúltima intervención es el comentario de Neo (un robot) y la última un «¿Sabías que?»; la historia es lo de antes. ", ""))))
+        visto = {**lecturas[-1], "quien": lecturas[-1].get("historia_en_dos_frases")}
+        comparaciones.append(_json_de((preguntar or _gemini())(prompt_comparar(ep, visto))))
+    motivos = []
+    for n, (l, c) in enumerate(zip(lecturas, comparaciones), 1):
+        if l.get("se_entiende") is not True:
+            motivos.append(f"lectura {n}: no se entiende: {l.get('explicacion')}")
+        if c.get("grado") not in ("igual", "parecida"):
+            motivos.append(f"lectura {n}: entiende otra historia: {c.get('diferencia')}")
+    historia = not motivos
+    if not any(e.get("h") == "neo" for e in (ep.get("escenas") or [])[-2:] if isinstance(e, dict)):
+        motivos.append("no tiene cierre de Neo")
+    avisos = [f"lectura {n}: {k}: {l[k]}" for n, l in enumerate(lecturas, 1) for k in ("replicas_que_no_se_entienden", "depende_de_algo_no_visto") if l.get(k)]
+    return {"aprobado": not motivos, "historia_entendida": historia, "motivos": motivos, "avisos": avisos,
+            "lectura": {f"lectura_{n}": l.get("historia_en_dos_frases") for n, l in enumerate(lecturas, 1)}}
+
+
 def evaluar(ep, preguntar=None):
     if ep.get("_bucle"):
         return evaluar_bucle(ep, preguntar)
@@ -453,7 +477,7 @@ entregues ni uses nada que no esté; cuéntalo como algo que pasó o que está e
 """ + ("\n## Últimos devueltos (no repitas el fallo)\n" + "\n".join(fallos[-3:]) + "\n" if fallos else "")
 
 
-def probar(salida, rutas, preguntar=None):
+def probar(salida, rutas, preguntar=None, juez=None):
     """Informe sobre guiones ya hechos. No mueve ni cambia nada."""
     preguntar = preguntar or _gemini()
     filas, fuera, juzgados = [], 0, 0
@@ -470,7 +494,7 @@ def probar(salida, rutas, preguntar=None):
         if isinstance(ep, list):
             ep = ep[0]
         try:
-            v = evaluar(ep, preguntar)
+            v = (juez or evaluar)(ep, preguntar)
         except SinVeredicto as e:
             filas.append(f"- {nombre}: SIN VEREDICTO ({e})")
         else:
@@ -488,6 +512,8 @@ def main(argv):
         devolver_largos()
         revisar_pendientes()
         return 0
+    if argv[:1] == ["transicion"] and len(argv) > 2:
+        return probar(argv[1], argv[2:], juez=evaluar_transicion)
     if argv[:1] == ["probar"] and len(argv) > 2:
         return probar(argv[1], argv[2:])
     print(__doc__)
