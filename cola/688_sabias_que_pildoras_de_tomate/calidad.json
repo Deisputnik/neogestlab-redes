@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 93,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Primeros 3s: en t=0.3s a t=3.0s se ve a Felipe y Sindy en la cocina, con el título fijo 'VENDÍAN PÍLDORAS DE TOMATE QUE CURABAN DE TODO' arriba y subtítulos palabra a palabra abajo. Cara y ojos despejados. Primera frase: '¿Sabías que vendían píldoras de tomate milagrosas?'. Bloque viral: 1. Frenazo: Sí, premisa llamativa con título directo y personajes gesticulando. 2. Pregunta abierta: Sí, despierta curiosidad sobre el timo histórico de las píldoras de tomate. 3. Se sigue solo: Sí, Felipe propone hacerlas con tomates de la basura y Sindy remata con el baño. 4. Premio cada pocos segundos: Sí, cambios de plano, gags y Neo interviniendo con datos verificados. 5. Sin aire muerto: Sí, ritmo ágil y diálogos concisos. 6. Final que se comparte: Sí, a amantes de las curiosidades históricas o a quien se traga remedios milagrosos de internet. Tarjeta final con logo oficial 2026, sin 'By Neogest Lab' y con el lema vigente. Peor fallo encontrado: la transición hacia la pregunta final del Jambo es algo abrupta, pero encaja perfectamente en la estructura de '¿Sabías que?'.",
+  "risas_detectadas": [
+    {
+      "frase": "Saqué estos tomates de la basura para hacerme unas.",
+      "mecanismo": "desvergüenza con nombre de estrategia"
+    },
+    {
+      "frase": "Si te tragas eso, el milagro es salir del baño.",
+      "mecanismo": "verdad que nadie quería oír"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Abre en frío con una pregunta directa y sorprendente sobre medicina milagrosa absurda ('¿Sabías que vendían píldoras de tomate milagrosas?')."
+  },
+  "fecha": "2026-12-31T00:59:36Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.7-flash"
+  }
+}
