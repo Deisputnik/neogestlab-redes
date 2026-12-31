@@ -1,26 +1,27 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:53 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
+Última pasada: 2026-12-31 00:57 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.6 | ninguna |
-| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.6 | R7 |
-| 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 43.6 | R4 |
-| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.6 | R7 |
-| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.6 | R7 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.6 | R7 |
-| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.6 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.6 | R7 |
-| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.6 | R7 |
-| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.6 | R7 |
-| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.6 | R7 |
+| 686_jambo_salir_del_grupo_familiar | rechazada | Creador | 19.5 | ninguna |
+| 688_sabias_que_pildoras_de_tomate | sin_render | Supervisor | 33.5 | R7 |
+| 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.5 | R2 |
+| 689_jambo_taper_con_suscripcion | sin_render | Supervisor | 67.5 | R7 |
+| 699_jambo_gimnasio_por_turnos | sin_render | Supervisor | 91.5 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.5 | R7 |
+| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.5 | R7 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.5 | R7 |
+| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.5 | R7 |
+| 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.5 | R7 |
+| 706_jambo_no_quiero_nada | sin_render | Supervisor | 235.5 | R7 |
+| 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.5 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:53:47Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
 
 ## Últimas 10 acciones
-- 2026-12-31T00:24:04Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:33:45Z · R7 · lanzar render_episodios.yml · error: Command '['gh', 'workflow', 'run', 'render_episodios.yml', '-R', 'Deisputnik/neogestlab-redes', '--ref', 'main']' returned non-zero exit sta
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
@@ -29,7 +30,8 @@
 - 2026-12-31T00:41:59Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
 - 2026-12-31T00:48:14Z · R6 · montar_episodio.py · montado
-- 2026-12-31T00:53:47Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
+- 2026-12-31T00:57:34Z · R6 · montar_episodio.py · montado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h

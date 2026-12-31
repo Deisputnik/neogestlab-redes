@@ -96,5 +96,27 @@
   "_historia": true,
   "_guion_v11": true,
   "fuente": "claude",
-  "generado": "2026-12-31T00:43:11Z"
+  "generado": "2026-12-31T00:43:11Z",
+  "_coherencia": {
+    "aprobado": false,
+    "motivos": [
+      "quien lo lee entiende otra historia: El espectador confunde el origen del calor (Ramón frente a una bolsa de agua) y altera el desenlace al inventar que Concha pide agua fiada."
+    ],
+    "avisos": [
+      "se nombra como presente y no se ve: Ramón (la bolsa de agua caliente)"
+    ],
+    "huella": "78829300c008aafd",
+    "golpe": {
+      "golpe_replica": 9,
+      "golpe": "El calorcito que siente Concha no es de la calefacción, sino de una bolsa de agua que el Nene rellena cada noche."
+    },
+    "lectura": {
+      "quien": "Concha",
+      "quiere": "Calentarse en casa de el Nene sin pagar calefacción",
+      "impide": "El Nene le cobra por el servicio y la calefacción real está rota",
+      "acaba": "Concha decide quedarse de visita y pedir agua fiada"
+    },
+    "fecha": "2026-12-31T00:55:59Z"
+  },
+  "_motivo_descarte": "coherencia: quien lo lee entiende otra historia: El espectador confunde el origen del calor (Ramón frente a una bolsa de agua) y altera el desenlace al inventar que Concha pide agua fiada."
 }

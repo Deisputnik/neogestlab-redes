@@ -4,127 +4,119 @@
   "hora": 19,
   "protagonista": "rosa",
   "capitulo": 235,
-  "titulo_capitulo": "La dieta de Rosa",
+  "titulo_capitulo": "Las bravas ajenas",
   "titulo_fijo": "CUANDO PIDES ENSALADA Y ROBAS PATATAS",
-  "juego": "Rosa pide ensalada para cuidarse y se come las bravas de Sindy.",
-  "premisa_una_frase": "Rosa presume de comer solo ensalada mientras devora las bravas de Sindy y no quiere pagarlas.",
-  "giro": "Rosa paga las bravas y su ensalada se la ha comido el Nene.",
-  "resumen": "Rosa defiende que las calorías ajenas no cuentan hasta que le toca pagar.",
+  "juego": "Rosa pide ensalada, se come las patatas de Sindy y acaba pagando todo.",
+  "premisa_una_frase": "Rosa quiere comer patatas sin culpa pidiendo ensalada y robando las bravas de Sindy.",
+  "giro": "El Nene se ha comido la ensalada y a Rosa le toca pagarla junto con las bravas.",
+  "resumen": "Rosa defiende que las calorías son de quien paga y Sindy le hace pagar toda la cuenta.",
   "escenas": [
     {
       "e": "gancho",
       "h": "sindy",
       "emo": "ironia",
-      "t": "¿Tú también pides ensalada y robas patatas?"
+      "t": "¿Tú pides ensalada y luego robas patatas?"
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "chulea",
-      "t": "Yo solo ensalada, tía. Me estoy cuidando.",
-      "por_que_hace_gracia": "Niega la mayor."
+      "t": "Tía, yo solo ensalada. Me estoy cuidando, literal.",
+      "por_que_hace_gracia": "Niega el delito."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "seco",
-      "t": "Llevas medio plato de mis bravas, guapa.",
-      "por_que_hace_gracia": "Prueba en contra."
-    },
-    {
-      "e": "gag",
-      "h": "rosa",
-      "emo": "ironia",
-      "t": "Si no las pido yo, no engordan.",
-      "por_que_hace_gracia": "Ciencia de bar."
+      "t": "Te has zampado mis bravas, guapa. Con las dos manos.",
+      "por_que_hace_gracia": "La verdad a la cara."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "enfado",
-      "t": "¡No queda ni la salsa, coño!",
-      "por_que_hace_gracia": "La cosa crece."
+      "t": "¡No has dejado ni la salsa, coño!",
+      "por_que_hace_gracia": "La prueba."
     },
     {
       "e": "gag",
       "h": "rosa",
-      "emo": "chulea",
-      "t": "Las calorías son de quien paga.",
-      "por_que_hace_gracia": "Sube la teoría."
+      "emo": "ironia",
+      "t": "O sea, las calorías son de quien paga.",
+      "por_que_hace_gracia": "Su regla."
     },
     {
       "e": "gag",
       "h": "sindy",
       "emo": "chulea",
-      "t": "Genial. Entonces pagas tú.",
-      "por_que_hace_gracia": "Usa su regla contra ella.",
-      "giro": true,
-      "risa": true
+      "t": "Genial, chata. Pues hoy pagas tú.",
+      "por_que_hace_gracia": "La regla se vuelve contra ella.",
+      "giro": true
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "grita",
       "t": "¡Joder, que yo he pedido ensalada!",
-      "por_que_hace_gracia": "Atrapada."
+      "por_que_hace_gracia": "Aún se agarra a la ensalada."
     },
     {
       "e": "gag",
       "h": "jambo",
       "emo": "seco",
-      "t": "La ensalada no sufre. Me la he cenado.",
-      "por_que_hace_gracia": "Ni la coartada queda.",
+      "t": "Riquísima, reina. Un aliño sublime.",
+      "por_que_hace_gracia": "La ensalada se la ha comido él.",
       "risa": true
     },
     {
       "e": "gag",
       "h": "rosa",
       "emo": "sorpresa",
-      "t": "¿Y entonces qué estoy pagando yo?",
-      "por_que_hace_gracia": "Paga sin haber comido lo suyo."
+      "t": "¿Pago una ensalada que se ha comido otro?",
+      "por_que_hace_gracia": "Se hunde."
     },
     {
       "e": "remate",
       "h": "sindy",
       "emo": "chulea",
-      "t": "Tu dieta: mis bravas y la ensalada del Nene.",
-      "por_que_hace_gracia": "Resume el robo al principio.",
+      "t": "Pagas tú: las patatas te engordan solo a ti.",
+      "por_que_hace_gracia": "Su propia regla la remata.",
       "risa": true
     }
   ],
   "remates_descartados": [
-    "La ensalada era decorativa, como tu dieta.",
-    "Las calorías van en la cuenta.",
-    "Pide postre, que también es mío.",
-    "Mañana dieta: la tuya."
+    "Tu dieta te sale en veinte euros.",
+    "Lo robado no engorda, lo pagado sí.",
+    "La próxima pide la cuenta light.",
+    "El Nene está a dieta de gorra."
   ],
-  "comentario": "Yo nunca pido patatas; me como las del de al lado. ¿Confiesas tú también?",
+  "comentario": "Yo pido ensalada para tener la conciencia limpia y las manos en el plato de al lado. ¿A quién le robas tú?",
   "_guion_v9": true,
   "_historia": true,
   "_guion_v11": true,
   "fuente": "claude",
-  "generado": "2026-12-31T00:19:44Z",
+  "generado": "2026-12-31T00:43:11Z",
   "_coherencia": {
     "aprobado": false,
     "motivos": [
-      "quien lo lee entiende otra historia: El espectador confunde el desenlace, ya que en el vídeo Rosa paga las bravas y el Nene se come la ensalada, mientras que el espectador cree que Sindy obliga a Rosa a pagar todo."
+      "quien lo lee entiende otra historia: El espectador confunde el desenlace al omitir el giro final sobre El Nene y atribuye erróneamente la motivación de Sindy a las calorías."
     ],
     "avisos": [
-      "réplica floja: 9",
-      "se nombra como presente y no se ve: las patatas bravas, la ensalada"
+      "réplica floja: 8",
+      "se nombra como presente y no se ve: las patatas bravas, la salsa"
     ],
-    "huella": "2c06c79acef71354",
+    "huella": "e2a73c322d830204",
     "golpe": {
-      "golpe_replica": 11,
-      "golpe": "Tu dieta: mis bravas y la ensalada del Nene."
+      "golpe_replica": 10,
+      "golpe": "Pagas tú: las patatas te engordan solo a ti."
     },
     "lectura": {
-      "quien": "Sindy y Rosa",
-      "quiere": "Sindy quiere que Rosa deje de robarle sus patatas bravas.",
-      "impide": "La actitud cínica de Rosa, que justifica el robo de comida basándose en quién paga la cuenta.",
-      "acaba": "Sindy obliga a Rosa a pagar la cuenta, cargándole el coste de las patatas y la ensalada que se comió el Nene."
+      "quien": "Sindy",
+      "quiere": "que Rosa pague la cuenta tras haberle robado sus patatas bravas",
+      "impide": "la negativa de Rosa a pagar basándose en que ella solo pidió ensalada",
+      "acaba": "Sindy obliga a Rosa a pagar argumentando que las calorías de las patatas robadas son suyas"
     },
-    "fecha": "2026-12-31T00:41:55Z"
+    "fecha": "2026-12-31T00:57:34Z"
   },
-  "_motivo_descarte": "coherencia: quien lo lee entiende otra historia: El espectador confunde el desenlace, ya que en el vídeo Rosa paga las bravas y el Nene se come la ensalada, mientras que el espectador cree que Sindy obliga a Rosa a pagar todo."
+  "_motivo_descarte": "coherencia: quien lo lee entiende otra historia: El espectador confunde el desenlace al omitir el giro final sobre El Nene y atribuye erróneamente la motivación de Sindy a las calorías."
 }

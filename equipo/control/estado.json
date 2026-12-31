@@ -1,34 +1,34 @@
 {
- "hora_utc": "2026-12-31 00:53 UTC",
+ "hora_utc": "2026-12-31 00:57 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2026-12-31T00:53:47Z",
+   "hora": "2026-12-31T00:57:34Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
     "705_jambo_curso_de_hipnosis"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:57:34Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "706_jambo_no_quiero_nada"
+   ],
+   "resultado": "montado"
   }
  ],
  "notas": [
-  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 8 min (mínimo 25))",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
  "historial": [
-  {
-   "hora": "2026-12-31T00:24:04Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "692_jambo_baja_del_telefono"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-31T00:33:45Z",
    "regla": "R6",
@@ -106,11 +106,20 @@
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:53:47Z",
+   "hora": "2026-12-31T00:57:34Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
     "705_jambo_curso_de_hipnosis"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2026-12-31T00:57:34Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "706_jambo_no_quiero_nada"
    ],
    "resultado": "montado"
   }
@@ -123,7 +132,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.6,
+   "horas_para_salir": 19.5,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -132,25 +141,25 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 33.6,
+   "horas_para_salir": 33.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
   {
    "pieza": "687_jambo_padre_sigue_tu_ubicacion",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 43.6,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
+   "horas_para_salir": 43.5,
+   "motivo": "renderizada hace 0.1 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "689_jambo_taper_con_suscripcion",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 67.6,
+   "horas_para_salir": 67.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -159,7 +168,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 91.6,
+   "horas_para_salir": 91.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -168,7 +177,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 115.6,
+   "horas_para_salir": 115.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -177,7 +186,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 139.6,
+   "horas_para_salir": 139.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -186,7 +195,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 163.6,
+   "horas_para_salir": 163.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -195,7 +204,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 187.6,
+   "horas_para_salir": 187.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -204,7 +213,16 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 211.6,
+   "horas_para_salir": 211.5,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "706_jambo_no_quiero_nada",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 0,
+   "horas_para_salir": 235.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   },
@@ -213,18 +231,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 283.6,
+   "horas_para_salir": 283.5,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 11,
+  "paradas": 12,
   "por_tipo": {
    "rechazada": 1,
+   "sin_nota": 1,
    "sin_render": 10
   },
-  "con_accion_auto": 10,
+  "con_accion_auto": 11,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -234,9 +253,10 @@
  },
  "cola": {
   "neo_futuros": 9,
-  "guiones_pendientes": 3,
+  "guiones_pendientes": 0,
   "montadas": [
-   "705_jambo_curso_de_hipnosis"
+   "705_jambo_curso_de_hipnosis",
+   "706_jambo_no_quiero_nada"
   ]
  },
  "expiradas": [
