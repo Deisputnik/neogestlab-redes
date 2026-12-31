@@ -28,6 +28,7 @@ sys.path.insert(0, RAIZ)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import formato_serie as FS   # noqa: E402  (HORA_SABIAS_QUE, es_sabias_que: una sola definición)
 import cupo_promos
+import cadencia as CAD
 UTC = dt.timezone.utc
 try:
     from zoneinfo import ZoneInfo
@@ -80,13 +81,13 @@ def huecos_de_hoy(ahora):
     par = plan.get("parrilla_diaria") or {}
     hoy = ahora.astimezone(MADRID).date()
     out = []
-    for h in par.get("huecos", []):
+    for h in CAD.valor("parrilla", None) or [x.get("hora") for x in par.get("huecos", [])]:
         try:
-            hh, mm = str(h["hora"]).split(":")
+            hh, mm = str(h).split(":")
             out.append(dt.datetime(hoy.year, hoy.month, hoy.day, int(hh), int(mm), tzinfo=MADRID))
         except Exception:
             continue
-    maximo = int(par.get("maximo_por_canal_y_dia", 6))
+    maximo = int(CAD.valor("tope_dia_canal", par.get("maximo_por_canal_y_dia", 6)))
     return sorted(out), maximo
 
 
@@ -183,11 +184,12 @@ def planificar(ahora=None):
             continue
         nuevo = max(hueco, ahora + dt.timedelta(minutes=MARGEN_MIN))
         # respetar separación con piezas del mismo día
+        separacion = CAD.valor("min_entre_piezas", SEPARACION_MIN)
         for _ in range(12):
-            choque = [t for t in ocupados if abs((t - nuevo).total_seconds()) / 60 < SEPARACION_MIN]
+            choque = [t for t in ocupados if abs((t - nuevo).total_seconds()) / 60 < separacion]
             if not choque:
                 break
-            nuevo = max(choque) + dt.timedelta(minutes=SEPARACION_MIN)
+            nuevo = max(choque) + dt.timedelta(minutes=separacion)
         if not 8 <= nuevo.astimezone(MADRID).hour < 22 or nuevo >= cand[0]:   # 22/12/2026: solo se adelanta, nunca se retrasa (la 666 pasó de las 16:30 a las 00:50)
             continue  # nada de publicar de noche; se intenta mañana por la mañana
         cambios.append((cand[1], nuevo, hueco))

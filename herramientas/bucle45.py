@@ -175,8 +175,15 @@ def validar_tanda(nuevos, hechos=None):
     hoy = dt.date.today().isoformat()
     usadas = {p for f, _, p in hechos if f == hoy}
     cuenta, m = {}, {}
+    pendientes = set(ausentes(hechos))   # nadie más de DIAS_SIN_SALIR días sin salir: mientras falte alguien, cada capítulo mete a uno
     for ep in nuevos:
         p = frozenset(pareja(ep))
+        salen = set(p) | {e.get("h") for e in _escenas(ep)[:-1]}
+        if pendientes and not salen & pendientes:
+            m.setdefault(ep.get("slug"), []).append("rotación: mete a alguien que lleva días sin salir: " + ", ".join(NOMBRE[q] for q in PERSONAJES if q in pendientes))
+        pendientes -= salen
+        if salen & {"ruskis", "anfeta", "ojopollo"}:   # voces frágiles: uno por tanda
+            pendientes -= {"ruskis", "anfeta", "ojopollo"}
         if p in usadas:
             m.setdefault(ep.get("slug"), []).append("rotación: la pareja " + " y ".join(NOMBRE.get(x, x) for x in sorted(p)) + " ya sale hoy")
         usadas.add(p)
@@ -248,6 +255,16 @@ def apuntar_para_revisar(eps):
         f.write(cab + tanda + previo[:60000])
 
 
+def _rehacer():
+    import cadencia as CAD
+    l = (_j(os.path.join(CONTROL, "rehacer_lista.json"), {}) or {}).get("capitulos") or []
+    if not CAD.activa() or not l:
+        return ""
+    hechos = " ".join(open(r, encoding="utf-8").read() for r in glob.glob(os.path.join(RAIZ, "cola", "*", "post.json")) + glob.glob(os.path.join(RAIZ, "publicados", "*", "post.json")) + glob.glob(os.path.join(RAIZ, "equipo", "guiones_gemini", "pendientes", "*.json")))
+    quedan = [x["slug"] for x in l if x["slug"] not in hechos][:3]
+    return "\n## REHECHOS COMPLETOS (además de los nuevos, hasta 3 al día)\nReescribe de cero, con esta misma estructura, el tema de: " + ", ".join(quedan) + ". Pon \"rehecho_de\": \"<ese nombre>\".\n" if quedan else ""
+
+
 def encargo(cap0, n):
     """Encargo completo del guionista para n capítulos."""
     import canon
@@ -278,10 +295,11 @@ Un gesto mudo se escribe en su escena: "gesto": {{"quien": "...", "que": "...", 
 ## 2. ROTACIÓN (orden del dueño: que vayan cambiando los personajes)
 - En esta tanda no se repite pareja ni sale nadie en más de la mitad. No siempre el Nene y Rosa.
 - El Nene puede solo presentar (abre y cierra) y la historia ser de otros dos: así no cuenta como personaje.
-- Llevan {DIAS_SIN_SALIR} días o más sin salir, mete a alguno: {', '.join(NOMBRE[q] + ' («' + q + '»)' for q in faltan[:6]) or 'ninguno'}.
+- Llevan {DIAS_SIN_SALIR} días o más sin salir; mientras quede alguno, CADA capítulo lleva uno (lo comprueba el código): {', '.join(NOMBRE[q] + ' («' + q + '»)' for q in faltan[:6]) or 'ninguno'}.
 - Parejas ya usadas hoy (no repetir): {'; '.join(parejas) or 'ninguna'}.
 - El Ojo Pollo, el Anfeta y el Ruskis tienen voz frágil: como mucho uno por tanda y con 1-2 frases.
 
+{_rehacer()}
 ## 3. ESQUEMA
 Cada capítulo: slug, set (salon3d, cocina3d, dormitorio3d, bano3d, pasillo3d, portal, terraza, bar, calle), hora, protagonista, capitulo, titulo_capitulo
 (≤6), titulo_fijo («CUANDO…», solo para el texto de la publicación), juego, premisa_una_frase, giro, resumen, moraleja (la frase de Neo), bucle,

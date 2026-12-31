@@ -25,6 +25,7 @@ import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bucle45 as BU
+import cadencia as CAD
 import formato_serie as FS   # noqa: E402  10/12/2026: final nuevo, padre de Rosa, cabra automática y «¿Sabías que?» (una sola definición)
 import telefono as TEL   # noqa: E402  30/12/2026: una llamada sin móvil marcado no se monta
 import coherencia as CO   # noqa: E402  30/12/2026: un guion HISTORIA no se monta sin pasar la prueba del lector a ciegas
@@ -174,12 +175,14 @@ def siguiente_hueco(ahora, ocup, aceptar=None, huecos=None):
     ninguna clave puede servir) se usa el primer hueco libre sin la condición, como antes: nunca se queda sin hueco por la cuota."""
     dia = madrid(ahora).date()
     primero = None
+    huecos = huecos or CAD.valor("huecos_jambo", HUECOS)
+    separacion = CAD.valor("min_entre_piezas", MIN_ENTRE_PIEZAS)
     for n in range(60):
-        for h in (huecos or HUECOS):
+        for h in huecos:
             t = madrid_a_utc(dia, h)
             if (t - ahora).total_seconds() < MARGEN_MIN * 60:
                 continue
-            if all(abs((t - o).total_seconds()) >= MIN_ENTRE_PIEZAS * 60 for o in ocup):
+            if all(abs((t - o).total_seconds()) >= separacion * 60 for o in ocup):
                 if aceptar is None or aceptar(t):
                     return t
                 if primero is None:
@@ -838,7 +841,7 @@ def main(argv):
         carpeta = os.path.join(COLA, nombre)
         dem = demanda_voz(plan, cfg_voz, escenas) if plan is not None else {}
         cuando = siguiente_hueco(ahora, ocup, (lambda t, nombre=nombre, dem=dem: plan.admite(nombre, t, dem)) if plan is not None and plan.activo else None,
-                                 HUECOS_SABIAS_QUE if sabias else None)
+                                 HUECOS_SABIAS_QUE if sabias else CAD.valor("huecos_rehechos", None) if g.get("rehecho_de") else None)
         retenida = bool(g.get("_retenida"))   # marca «retenida»: se graba y se monta, pero ni ocupa hueco ni se publica (ver marcar_retenida)
         if retenida:
             cuando = ahora + dt.timedelta(days=RETENIDA_DIAS)
@@ -861,6 +864,8 @@ def main(argv):
         est = duracion_estimada(guion["escenas"] if (guion.get("pregunta_existencial") or FS.final_de(guion)) else escenas, None)
         if retenida:
             post["_retenida"] = str(g["_retenida"])
+        if g.get("rehecho_de"):
+            post["rehecho_de"] = str(g["rehecho_de"])
         if bucle:
             post["_bucle"] = True
         elif est > 68:

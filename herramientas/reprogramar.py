@@ -83,6 +83,9 @@ def leer_config(ruta=None):
     d = leer_json(ruta or CONFIG, {})
     if isinstance(d, dict):
         c.update({k: v for k, v in d.items() if k in DEFECTOS and not k.startswith("_")})
+    import cadencia as CAD
+    for k in ("min_entre_piezas", "tope_dia_canal"):
+        c[k] = CAD.valor(k, c[k])
     return c
 
 

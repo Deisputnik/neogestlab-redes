@@ -35,6 +35,9 @@ CENTRO = "https://centro-de-contenido-apps-2f0a3cd6.base44.app"
 # 27/11/2026 (orden del dueño, biblia §11.3 punto 6): Facebook baja a 4 al día EN TOTAL (ciclo + atrasos): con 12 al día cada reel
 # se quedaba en 0-6 visualizaciones. Prueba de 2 semanas; Analista compara visualizaciones medias por reel.
 MAX_POR_CANAL = {"facebook": 8, "youtube": 8}   # 22/12/2026 (orden del dueño): 5 capítulos + ¿Sabías que? + promo en cada red. videos.insert ya no gasta 1.600 unidades: 100 subidas/día por proyecto (developers.google.com)
+import cadencia as CAD   # noqa: E402
+if CAD.activa():
+    MAX_POR_CANAL = {k: CAD.valor("tope_dia_canal", v) for k, v in MAX_POR_CANAL.items()}
 MAX_DIA, HORA_INI, HORA_FIN, SEPARACION_MIN, NOTA_MIN = 6, 9, 22, 60, 90
 COLAS = {c: os.path.join(RAIZ, "atrasos", f"{c}.json") for c in ("facebook", "youtube")}
 
