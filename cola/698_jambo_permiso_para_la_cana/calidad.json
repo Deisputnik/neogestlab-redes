@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 94,
+  "aprobado": true,
+  "nota": 95,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Excelente ejecución del formato HISTORIA. El vídeo cumple estrictamente con la duración (< 45 s) y la estructura de conflicto único. El gancho interpela directamente al espectador y el cierre da la vuelta a la premisa inicial de forma efectiva. Los niveles de audio y la marca 2026 son correctos. Puntos virales: 1. Sí (pregunta directa), 2. Sí (¿quién manda?), 3. Sí (escalada de sumisión), 4. Sí (gags constantes), 5. Sí (sin paja), 6. Sí (para mandar a amigos 'sometidos').",
+  "comentario": "Ejecución impecable del formato HISTORIA. La estructura circular (empezar chuleando de libertad y acabar enseñando a obedecer) funciona perfectamente y mantiene el hilo de principio a fin. El gancho interpela al espectador desde el segundo cero con una pregunta desafiante. Cumple con la duración reducida (< 45 s) y la marca oficial 2026. Puntos virales: 1. Sí (pregunta directa), 2. Sí (¿quién manda?), 3. Sí (escalada de sumisión), 4. Sí (gags constantes), 5. Sí (sin paja), 6. Sí (para mandar a amigos 'sometidos').",
   "risas_detectadas": [
     {
       "frase": "Cari, ¿puedo tomar una caña?",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Habla al espectador de tú con una pregunta desafiante que plantea el conflicto de la autoridad doméstica de inmediato."
+    "por_que": "Habla al espectador de tú con una pregunta desafiante ('¿Tú pides permiso...?') que plantea el conflicto de la autoridad doméstica de inmediato."
   },
-  "fecha": "2026-12-31T02:03:48Z",
+  "fecha": "2026-12-31T03:11:20Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T02:38:27+00:00",
   "respaldo": {
     "modelo": "gemini-3-flash-preview"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 94,
-  "caducado": "2026-12-31T02:38:27+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T02:38:27+00:00"
+  }
 }
