@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente ejecución del formato HISTORIA. El vídeo cumple estrictamente con la duración (< 45 s) y la estructura de conflicto único. El gancho interpela directamente al espectador y el cierre da la vuelta a la premisa inicial de forma efectiva. Los niveles de audio y la marca 2026 son correctos. Puntos virales: 1. Sí (pregunta directa), 2. Sí (¿quién manda?), 3. Sí (escalada de sumisión), 4. Sí (gags constantes), 5. Sí (sin paja), 6. Sí (para mandar a amigos 'sometidos').",
+  "risas_detectadas": [
+    {
+      "frase": "Cari, ¿puedo tomar una caña?",
+      "mecanismo": "lógica absurda defendida en serio"
+    },
+    {
+      "frase": "Dice el Nene que tenga dignidad. ¿Puedo?",
+      "mecanismo": "literalidad"
+    },
+    {
+      "frase": "¿Ves? Aquí nadie sale sin permiso.",
+      "mecanismo": "recuperación"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Habla al espectador de tú con una pregunta desafiante que plantea el conflicto de la autoridad doméstica de inmediato."
+  },
+  "fecha": "2026-12-31T02:03:48Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3-flash-preview"
+  }
+}

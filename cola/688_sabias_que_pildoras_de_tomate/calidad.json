@@ -1,9 +1,9 @@
 {
-  "aprobado": false,
-  "nota": 93,
+  "aprobado": true,
+  "nota": 94,
   "motivos": [],
   "como_arreglarlo": "",
-  "comentario": "Primeros 3 segundos: Sindy y Felipe en la cocina con el título 'VENDÍAN PÍLDORAS DE TOMATE QUE CURABAN DE TODO'. Se ven perfectamente las caras y los ojos despejados; la primera frase arranca directa: '¿Sabías que vendían píldoras de tomate milagrosas?'. Bloque viral: 1. FRENAZO: sí, arranca directo en cocina con título impactante. 2. PREGUNTA ABIERTA: sí, plantea la curiosidad histórica de las píldoras milagrosas. 3. SE SIGUE SOLO: sí, Felipe intenta emularlo con basura y Sindy remata con el baño. 4. PREMIO: sí, gags y apariciones de cabra y Neo constantes. 5. SIN AIRE MUERTO: sí, sin saludos ni pausas. 6. FINAL: sí, remate cómico con gazpacho para enviar a amigos hipocondríacos o fans de los remedios caseros. Formato '¿Sabías que?' bien resuelto, datos con fuentes verificadas (JSTOR, Atlas Obscura), duración perfecta (44.77s), tarjeta de cierre oficial 2026 impecable sin By Neogest Lab y audio dentro de rango (-14.56 LUFS, pico -2.35 dBFS). Peor fallo: la intervención de la cabra decorativa es un poco rápida.",
+  "comentario": "Primeros 3 segundos: Sindy y Felipe en la cocina con el título 'VENDÍAN PÍLDORAS DE TOMATE QUE CURABAN DE TODO'. Caras y ojos despejados; arranque directo con la pregunta del gancho. Bloque viral: 1. FRENAZO: sí, título impactante y pregunta curiosa desde el inicio. 2. PREGUNTA ABIERTA: sí, la duda sobre las píldoras milagrosas se resuelve con el dato histórico. 3. SE SIGUE SOLO: sí, flujo lógico entre el dato de Neo y la reacción de Felipe. 4. PREMIO: sí, gags constantes y apariciones de la cabra. 5. SIN AIRE MUERTO: sí, ritmo ágil. 6. FINAL: sí, el remate del gazpacho es muy compartible. Formato '¿Sabías que?' ejecutado correctamente con fuentes verificadas, audio en rango y cierre oficial 2026 sin 'By Neogest Lab'.",
   "risas_detectadas": [
     {
       "frase": "Saqué estos tomates de la basura para hacerme unas.",
@@ -20,15 +20,12 @@
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "Arranca en el segundo cero con la pregunta directa de si vendían píldoras de tomate milagrosas acompañada de título visible."
+    "por_que": "Plantea una curiosidad histórica llamativa con un título legible y voz desde el fotograma 0."
   },
-  "fecha": "2026-12-31T01:01:33Z",
+  "fecha": "2026-12-31T02:04:12Z",
   "revisor": "Calidad (Gemini respaldo)",
+  "render": "2026-12-31T01:06:38+00:00",
   "respaldo": {
-    "modelo": "gemini-3.7-flash"
-  },
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2026-12-31T01:06:38+00:00",
-  "motivo_caducidad": "vídeo externo subido 2026-12-31T01:06:38+00:00"
+    "modelo": "gemini-3-flash-preview"
+  }
 }

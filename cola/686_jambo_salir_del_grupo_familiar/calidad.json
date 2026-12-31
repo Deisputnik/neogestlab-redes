@@ -1,0 +1,26 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Pieza excelente en formato HISTORIA. El gancho interpela al espectador desde el segundo cero sin saludos. La historia es coherente, causal y cierra con un giro que da la vuelta a la premisa inicial. Cumple con la duración (<45s) y la marca 2026. Puntos virales: 1. Sí (Rosa agobiada y texto claro), 2. Sí (¿cómo acabará el lío del grupo?), 3. Sí (consecuencia lógica), 4. Sí (reacciones constantes), 5. Sí (ritmo ágil), 6. Sí (a cualquiera con un grupo familiar pesado).",
+  "risas_detectadas": [
+    {
+      "frase": "Ahora sale tu primo. Y Paco. Van doce.",
+      "mecanismo": "escalada"
+    },
+    {
+      "frase": "Tu padre también. Dice que lo hackearon.",
+      "mecanismo": "recuperación"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "Habla al espectador de tú, sin saludar, planteando el conflicto del grupo familiar desde el fotograma 0 con un rótulo legible."
+  },
+  "fecha": "2026-12-31T02:03:04Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3-flash-preview"
+  }
+}
