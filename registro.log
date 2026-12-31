@@ -1,8 +1,3 @@
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-28 19:58  comentario con resumen falló (rosendo:zRHmnEL3XJw):     "reason": "insufficientPermissions"
@@ -599,3 +594,7 @@
 2026-12-31 03:22  706_jambo_no_quiero_nada: control de audio del vídeo externo: aprobado=True LUFS=-14.6 pico=-2.7
 2026-12-31 03:23  706_jambo_no_quiero_nada: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-31 02:30 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-31 03:37  698_jambo_permiso_para_la_cana: vídeo externo masterizado en el ciclo (LUFS -14.7, pico -2.0 -> -14.1 / -1.6)
+2026-12-31 03:38  Control de audio: OK; duración 41.4 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 5 palabras, ahora 1)', "voz distinta del guion: faltan ['no'], sobran [] (rehacer esas frases)"]
+2026-12-31 03:38  698_jambo_permiso_para_la_cana: control de audio del vídeo externo: aprobado=True LUFS=-14.1 pico=-1.6
+2026-12-31 03:38  698_jambo_permiso_para_la_cana: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
