@@ -1,11 +1,10 @@
 {
- "hora_utc": "2026-12-31 02:03 UTC",
+ "hora_utc": "2026-12-31 02:04 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 17 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 14 min (mínimo 25))",
   "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
@@ -110,30 +109,12 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "686_jambo_salir_del_grupo_familiar",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 18.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "688_sabias_que_pildoras_de_tomate",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 32.4,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "687_jambo_padre_sigue_tu_ubicacion",
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 42.4,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -178,7 +159,7 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 162.4,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -189,33 +170,15 @@
    "horas_para_salir": 186.4,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
-  },
-  {
-   "pieza": "706_jambo_no_quiero_nada",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 234.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "698_jambo_permiso_para_la_cana",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 282.4,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 11,
+  "paradas": 7,
   "por_tipo": {
-   "sin_nota": 7,
-   "sin_render": 4
+   "sin_nota": 6,
+   "sin_render": 1
   },
-  "con_accion_auto": 11,
+  "con_accion_auto": 7,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
