@@ -2,6 +2,7 @@
 /* global process, Buffer, console, window, document */
 // Hojas de modelo de los personajes definitivos (orden del dueño, 30/12/2026): cuerpo entero de frente y tres cuartos, expresiones, manos y bocas.
 // Uso (desde render/estudio, con `npm ci` hecho): node scripts/hojas_modelo.mjs [personaje…]   → equipo/personajes/hojas/<personaje>.png
+// DIBUJO=pulido node scripts/hojas_modelo.mjs → las del dibujo pulido (31/12/2026), en equipo/personajes/hojas_pulido/.
 // Se generan SIEMPRE desde el código (characters.js + dibujo2.js), que es la única fuente. CHROME_PATH elige el navegador.
 import { writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -9,7 +10,8 @@ import * as esbuild from "esbuild";
 import { chromium } from "playwright-core";
 
 const APP = fileURLToPath(new URL("..", import.meta.url));
-const SALIDA = fileURLToPath(new URL("../../../equipo/personajes/hojas/", import.meta.url));
+const PRO = process.env.DIBUJO === "pulido";
+const SALIDA = fileURLToPath(new URL(`../../../equipo/personajes/${PRO ? "hojas_pulido" : "hojas"}/`, import.meta.url));
 const TODOS = ["rosa", "felipe", "sindy", "jambo", "padre", "conchaqueton", "inspector", "novia", "ruskis", "anfeta", "ojopollo", "nino", "neo"];
 const pedidos = process.argv.slice(2).length ? process.argv.slice(2) : TODOS;
 const CHROME = process.env.CHROME_PATH || ["/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium"].find(existsSync);
@@ -19,6 +21,7 @@ const page = await browser.newPage();
 page.on("pageerror", (e) => console.error("Error en página:", e.message));
 await page.setContent("<canvas id=c></canvas>");
 await page.addScriptTag({ content: r.outputFiles[0].text });
+if (PRO) await page.evaluate(() => { window.C.configurarDibujo("pulido"); window.PRO = true; });
 mkdirSync(SALIDA, { recursive: true });
 for (const quien of pedidos) {
   const url = await page.evaluate((who) => {
@@ -35,16 +38,17 @@ for (const quien of pedidos) {
     C.drawCharacter(g, who, { ...base, x: 750, y: 900, h: 790, giro: 1 });
     C.drawCharacter(g, who, { ...base, x: 1210, y: 900, h: 790, telefono: true, ondas: true });
     // primeros planos de la cabeza: se dibuja grande y se recorta
-    const alto = humano ? 0.81 : 0.66, tam = (c.alto || 1);
+    const pro = window.PRO && humano, alto = pro ? 0.775 : humano ? 0.81 : 0.66, tam = (c.alto || 1);
     const cabeza = (x, y, w, h, o, etiqueta) => {
-      const hh = w * 3.5 / tam;
+      const hh = w * (pro ? 2.7 : 3.5) / tam;
       g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.fillStyle = "#e7dfd1"; g.fillRect(x, y, w, h);
       C.drawCharacter(g, who, { ...base, ...o, x: x + w / 2, y: y + h * 0.5 + hh * alto * tam * (c.cabezon ? 1.02 : 1), h: hh });
       g.restore(); g.strokeStyle = "#161824"; g.lineWidth = 3; g.strokeRect(x, y, w, h);
       g.fillStyle = "#161824"; g.font = "700 22px sans-serif"; g.textAlign = "center"; g.fillText(etiqueta, x + w / 2, y + h + 26);
     };
     titulo("Expresiones", 40, 965);
-    ["neutral", "feliz", "enfadado", "sorprendido", "cansado", "chulo", "triste"].forEach((e, i) => cabeza(40 + i * 206, 985, 190, 220, { expr: e }, e));
+    if (pro) ["neutral", "feliz", "enfadado", "sorprendido", "cansado", "chulo", "triste", "grita", "rie", "ironia", "susurra", "asco", "verguenza", "miedo"].forEach((e, i) => cabeza(40 + (i % 7) * 206, 985 + Math.floor(i / 7) * 145, 190, 112, i < 7 ? { expr: e } : { emo: e, habla: true }, e));
+    else ["neutral", "feliz", "enfadado", "sorprendido", "cansado", "chulo", "triste"].forEach((e, i) => cabeza(40 + i * 206, 985, 190, 220, { expr: e }, e));
     titulo("Bocas al hablar", 40, 1290);
     [["X", "cerrada"], ["A", "P B M"], ["B", "S T K"], ["C", "E"], ["D", "A"], ["E", "O"], ["F", "U"], ["G", "F V"], ["H", "L"]].forEach(([v, n], i) => cabeza(40 + i * 160, 1310, 148, 185, { forma: window.FORMAS[v], open: window.FORMAS[v].open }, n));
     titulo(humano ? "Manos" : "Manos (tres dedos articulados)", 40, 1580);

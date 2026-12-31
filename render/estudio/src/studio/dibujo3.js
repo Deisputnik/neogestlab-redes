@@ -83,21 +83,47 @@ function miembro(A, B, C, ra, rb, rc, bulto = 0) {
   });
 }
 
+// ---------- actuación ----------
+// La emoción efectiva: quien habla actúa la del guion (campo emo); quien escucha, la cara que le pone el spec.
+const DE_GUION = { grita: "grito", enfado: "enfadado", sorpresa: "sorprendido", miedo: "miedo", chulea: "chulo", ironia: "ironia", cansado: "cansado", susurra: "susurra", llora: "triste", rie: "risa", seco: "seco", asco: "asco", verguenza: "verguenza" };
+export const emocionDe = (st) => (st.habla && DE_GUION[st.emo]) || st.expr || "neutral";
+const FUERTE = new Set(["grito", "enfadado", "miedo", "sorprendido", "risa", "asco"]);
+/** Cómo cambia según quién tiene delante: el Nene con Rosa se recoloca y se pone nervioso; Rosa disimula que le gusta. */
+function socialDe(st, e) {
+  if (st.social === "nervioso" && ["neutral", "chulo", "seco", "feliz"].includes(e)) return { tipo: "nervioso", fase: Math.floor((st.t + st.seed * 0.7) / 0.9) % 3 };
+  if (st.social === "disimula" && !FUERTE.has(e)) return { tipo: "disimula", corta: (st.t * 0.55 + st.seed) % 1 > 0.62 };
+  return null;
+}
+
 // ---------- postura ----------
 /** Cómo se planta cada uno: peso en una pierna, hombros en contra de la cadera y manos según carácter y emoción. */
-function postura(c, pf, K, st) {
-  const e = st.expr, resp = Math.sin(st.t * 1.8 + st.seed), vaiven = Math.sin(st.t * 1.05 + st.seed * 1.9);
+function postura(c, pf, K, st, e, soc) {
+  const resp = Math.sin(st.t * 1.8 + st.seed), vaiven = Math.sin(st.t * 1.05 + st.seed * 1.9);
   const base = {
-    arrastrado: { px: -3.2, cad: 2.4, hom: -2.2, pecho: 1.6, cab: 0.075, hundido: 3.2, izq: "bolsillo", der: "relajada" },
+    arrastrado: { px: -3.2, cad: 2.4, hom: -2.2, pecho: 1.6, cab: 0.075, hundido: 3.2, izq: "bolsillo", der: "bolsillo" },
     jefa: { px: 3.6, cad: -3, hom: 2, pecho: -0.6, cab: -0.075, hundido: 0, izq: "relajada", der: "cadera" },
     pasmado: { px: -1.6, cad: 1.2, hom: -0.8, pecho: -0.5, cab: 0.04, hundido: 1.6, izq: "relajada", der: "bolsillo" },
   }[pf.postura];
-  const o = { ...base };
-  if (e === "enfadado") Object.assign(o, { izq: "puno", der: "puno", cab: -0.03, hundido: -0.5, pecho: 2.6, px: base.px * 0.3, cad: base.cad * 0.3, hom: 0 });
-  if (e === "sorprendido") Object.assign(o, { izq: "arriba", der: "arriba", cab: -0.05, hundido: -2.5, pecho: -2, px: 0, cad: 0, hom: 0 });
-  if (e === "chulo") Object.assign(o, pf.postura === "jefa" ? { izq: "cadera", der: "cadera", cab: -0.12, pecho: -1.4, hundido: -1 } : { izq: "bolsillo", der: "pecho", cab: -0.1, pecho: -2.4, hundido: -1.5, px: base.px * 1.25 });
-  if (e === "feliz") Object.assign(o, { der: pf.postura === "jefa" ? "cadera" : "arribita", izq: "relajada", hundido: -1.5 });
-  if (e === "triste" || e === "cansado") Object.assign(o, { izq: "relajada", der: "relajada", cab: 0.14, hundido: 4.5, pecho: 1.5 });
+  const o = { ...base }, pon = (v) => Object.assign(o, v), jefa = pf.postura === "jefa";
+  if (e === "grito") pon({ izq: "puno", der: "senala", cab: -0.07, hundido: -2.5, pecho: 4.2, px: 0, cad: 0, hom: 0 });
+  if (e === "enfadado") pon({ izq: jefa ? "cadera" : "puno", der: st.habla ? "senala" : "puno", cab: 0.05, hundido: -0.5, pecho: 2.6, px: base.px * 0.3, cad: base.cad * 0.3, hom: 0 });
+  if (e === "sorprendido") pon({ izq: "arriba", der: "arriba", cab: -0.07, hundido: -3.5, pecho: -3, px: 0, cad: 0, hom: 0 });
+  if (e === "miedo") pon({ izq: "boca", der: "boca", cab: 0.06, hundido: -2, pecho: -3.6, px: -2, cad: 0, hom: 0 });
+  if (e === "asco") pon({ izq: "relajada", der: "aparta", cab: -0.13, hundido: 0.5, pecho: -3.8 });
+  if (e === "verguenza") pon({ izq: "juntas", der: "juntas", cab: 0.16, hundido: 3, pecho: 0.6, px: 0, cad: 0 });
+  if (e === "risa") pon({ izq: "barriga", der: "barriga", cab: -0.16, hundido: -1 + Math.abs(Math.sin(st.t * 11)) * 2.4, pecho: -2.4 });
+  if (e === "chulo") pon(jefa ? { izq: "cadera", der: "cadera", cab: -0.13, pecho: -1.6, hundido: -1 } : { izq: "bolsillo", der: "pecho", cab: -0.12, pecho: -2.8, hundido: -1.5, px: base.px * 1.35, cad: base.cad * 1.3 });
+  if (e === "ironia") pon({ izq: jefa ? "cadera" : "bolsillo", der: "palma", cab: 0.13, pecho: -1, px: base.px * 1.3, cad: base.cad * 1.25 });
+  if (e === "seco") pon({ izq: "cruzados", der: "cruzados", cab: -0.04, pecho: -1, hundido: 0 });
+  if (e === "susurra") pon({ izq: jefa ? "cadera" : "bolsillo", der: "boca", cab: 0.16, pecho: 3.4, hundido: 2, px: base.px * 0.5 });
+  if (e === "feliz") pon({ der: jefa ? "cadera" : "arribita", izq: "relajada", hundido: -1.5, cab: 0.07 });
+  if (e === "triste") pon({ izq: "relajada", der: "relajada", cab: 0.18, hundido: 4.8, pecho: 1.8 });
+  if (e === "cansado") pon({ izq: "relajada", der: jefa ? "frente" : "relajada", cab: 0.15, hundido: 4.5, pecho: 1.5 });
+  if (soc?.tipo === "nervioso") {   // se estira, se arregla el pelo, se estira la camiseta, no sabe qué hacer con las manos
+    pon({ hundido: -0.8, pecho: -1.8, cab: [0.1, -0.02, 0.06][soc.fase], px: base.px * 0.25, cad: base.cad * 0.25, hom: Math.sin(st.t * 3) * 0.9 });
+    pon([{ izq: "relajada", der: "pelo" }, { izq: "camiseta", der: "camiseta" }, { izq: "juntas", der: "juntas" }][soc.fase]);
+  }
+  if (c.pipas && !["arriba", "boca"].includes(o.izq)) o.izq = "objeto";
   o.resp = resp * 0.5; o.vaiven = vaiven * 0.5;
   return o;
 }
@@ -105,31 +131,47 @@ function postura(c, pf, K, st) {
 // ---------- brazos ----------
 /** Destino de la mano. s = lado (+1 derecha de la pantalla); S = hombro; devuelve {x, y, gesto, ang}. Todo en unidades u. */
 function destino(tipo, s, S, K, pf, o, st) {
-  const L = K.brazoA + K.brazoB, cad = K.cadera;
+  const L = K.brazoA + K.brazoB, cad = K.cadera, barb = K.barbilla + o.hundido;
   switch (tipo) {
+    case "objeto": return { x: o.px + s * (pf.caderas * K.ancho + 5), y: cad - 14, gesto: "puno", dir: s, ang: s > 0 ? -0.4 : Math.PI + 0.4 };
     case "cadera": return { x: o.px + s * (pf.caderas * K.ancho + 0.8), y: cad - (K.cartoon ? 4 : 7), gesto: "agarra", dir: s };
-    case "bolsillo": return { x: o.px + s * (pf.caderas * K.ancho * 0.66), y: cad + 1.5, gesto: "bolsillo", dir: s };
+    case "bolsillo": return { x: o.px + s * (pf.caderas * K.ancho * 0.72), y: cad + 2.5, gesto: "bolsillo", dir: s };
     case "puno": return { x: o.px + s * (pf.caderas * K.ancho + (K.cartoon ? 4 : 5)), y: cad - (K.cartoon ? 3 : 5), gesto: "puno", dir: s };
     case "arriba": return { x: S[0] + s * L * 0.55, y: S[1] - L * 0.12, gesto: "abierta", dir: s, ang: -Math.PI / 2 + s * 0.3 };
     case "arribita": return { x: S[0] + s * L * 0.55, y: S[1] + L * 0.2, gesto: "abierta", dir: s, ang: -Math.PI / 2 + s * 0.5 };
     case "explica": return { x: S[0] + s * L * 0.56, y: S[1] + L * (0.4 + 0.07 * Math.sin(st.t * 4.2)), gesto: "abierta", dir: s, ang: s > 0 ? -0.35 : Math.PI + 0.35 };
-    case "senala": return { x: S[0] + s * L * 0.74, y: S[1] + L * (0.16 + 0.06 * Math.sin(st.t * 5)), gesto: "senala", dir: s, ang: s > 0 ? -0.22 : Math.PI + 0.22 };
+    case "palma": return { x: S[0] + s * L * 0.62, y: S[1] + L * (0.22 + 0.05 * Math.sin(st.t * 3.4)), gesto: "abierta", dir: s, ang: s > 0 ? -0.55 : Math.PI + 0.55 };
+    case "senala": return { x: S[0] + s * L * 0.78, y: S[1] + L * (0.1 + 0.09 * Math.sin(st.t * 7)), gesto: "senala", dir: s, ang: s > 0 ? -0.18 : Math.PI + 0.18 };
+    case "aparta": return { x: S[0] + s * L * 0.66, y: S[1] + L * 0.16, gesto: "abierta", dir: s, ang: -Math.PI / 2 };
     case "pecho": return { x: o.px + s * 3, y: S[1] + 13, gesto: "puno", dir: s, ang: s > 0 ? Math.PI + 0.25 : -0.25 };
+    case "cruzados": return { x: o.px - s * pf.hombros * K.ancho * 0.6, y: S[1] + (s > 0 ? 17 : 20), gesto: "relajada", dir: s, ang: s > 0 ? Math.PI - 0.15 : 0.15 };
+    case "boca": return { x: o.px * 0.55 + s * pf.cara.w * K.cabeza * 0.95, y: barb - 3, gesto: "abierta", dir: s, ang: -Math.PI / 2 - s * 0.35, sobre: true };
+    case "frente": return { x: o.px * 0.55 + s * 13, y: barb - 31, gesto: "relajada", dir: s, ang: -Math.PI / 2 - s * 0.9, sobre: true };
+    case "pelo": return { x: o.px * 0.55 + s * (pf.cara.sien * K.cabeza + 2), y: barb - 27 + Math.sin(st.t * 9) * 1.6, gesto: "relajada", dir: s, ang: -Math.PI / 2 - s * 0.5, sobre: true };
+    case "camiseta": return { x: o.px + s * 6.5, y: cad - 9 + Math.max(0, Math.sin(st.t * 7)) * 3, gesto: "relajada", dir: s, ang: Math.PI / 2 + s * 0.2 };
+    case "juntas": return { x: o.px + s * 2.4, y: cad - 23 + s * Math.sin(st.t * 8) * 1.2, gesto: "relajada", dir: s, ang: s > 0 ? Math.PI - 0.7 : 0.7 };
+    case "barriga": return { x: o.px + s * 6, y: cad - 11 + Math.abs(Math.sin(st.t * 11)) * 1.5, gesto: "abierta", dir: s, ang: s > 0 ? Math.PI - 0.2 : 0.2 };
     default: return { x: S[0] + s * L * (K.cartoon ? 0.2 : 0.14) + o.vaiven * 0.8, y: S[1] + L * 0.93 + o.resp * 0.5, gesto: "relajada", dir: s };
   }
 }
-function brazoCalc(K, pf, o, st, s, tipo) {
+const backOut = (k) => 1 + 2.7 * (k - 1) ** 3 + 1.7 * (k - 1) ** 2;
+function brazoCalc(K, pf, o, st, e, soc, s, tipo) {
   const S = [o.px + o.pecho * 0.3 + s * (pf.hombros * K.ancho - 3.2), K.hombro + o.hundido + s * o.hom - o.resp * 0.6 + 4.8];
   let d = destino(tipo, s, S, K, pf, o, st);
-  if (st.talk > 0.02 && s === 1 && ["relajada", "bolsillo", "cadera"].includes(tipo) && st.expr !== "triste" && st.expr !== "cansado") {
-    // gesticula al hablar: sube y baja sin saltos según cuánto está hablando
-    const g = destino(Math.floor(st.t / 2.3 + st.seed) % 3 === 1 ? "senala" : "explica", s, S, K, pf, o, st), k = clamp(st.talk * 1.15);
-    d = { ...(k > 0.45 ? g : d), x: lerp(d.x, g.x, k), y: lerp(d.y, g.y, k) };
+  if (st.talk > 0.02 && s === 1 && !soc && ["relajada", "bolsillo", "cadera"].includes(tipo) && e !== "triste" && e !== "cansado") {
+    // gesticula al hablar: gesto amplio (la mano sale del bolsillo), sube y baja sin saltos según cuánto está hablando
+    const g = destino(["explica", "senala", "palma"][Math.floor(st.t / 1.5 + st.seed) % 3], s, S, K, pf, o, st), k = clamp(st.talk * 1.15);
+    d = { ...(k > 0.45 ? g : d), x: lerp(d.x, g.x, k), y: lerp(d.y, g.y, k - (k > 0.8 ? st.energia * 0.04 : 0)) };
+  }
+  // al entrar en la pose: la mano viene desde abajo, se pasa un poco y vuelve (no son muñecos tiesos)
+  if (st.lt < 0.34 && !st.telefono) {
+    const r = destino("relajada", s, S, K, pf, o, st), k = backOut(clamp(st.lt / 0.34));
+    d = { ...d, x: lerp(r.x, d.x, k), y: lerp(r.y, d.y, k) };
   }
   const a = rodilla(S[0], S[1], d.x, d.y, K.brazoA, K.brazoB, 1), b = rodilla(S[0], S[1], d.x, d.y, K.brazoA, K.brazoB, -1);
-  const arriba = ["arriba", "arribita", "explica", "senala"].includes(tipo) || (st.talk > 0.45 && s === 1);
-  const codo = arriba ? (a.ky > b.ky ? a : b) : (a.kx * s > b.kx * s ? a : b);
-  return { s, S, E: [codo.kx, codo.ky], H: [codo.fx, codo.fy], gesto: d.gesto, ang: d.ang };
+  const arriba = ["arriba", "arribita", "explica", "senala", "palma"].includes(tipo) || (st.talk > 0.45 && s === 1 && !soc);
+  const codo = tipo !== "cruzados" && arriba ? (a.ky > b.ky ? a : b) : (a.kx * s > b.kx * s ? a : b);
+  return { s, S, E: [codo.kx, codo.ky], H: [codo.fx, codo.fy], gesto: d.gesto, ang: d.ang, sobre: !!d.sobre, tipo };
 }
 function manoRelajada(ctx, u, x, y, ang, th, piel, k, unas) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(ang - Math.PI / 2); ctx.scale(k * th, k);
@@ -161,9 +203,9 @@ function brazoPro(ctx, u, c, K, br, { larga, manga }) {
   if (br.gesto === "relajada") manoRelajada(ctx, u, H[0], H[1], ang, -br.s, c.skin, k, mujer);
   else if (br.gesto === "agarra") manoRelajada(ctx, u, H[0], H[1], br.s > 0 ? 2.25 : 0.9, -br.s, c.skin, k * 0.95, mujer);
   else if (br.gesto === "bolsillo") {
-    forma(ctx, u, P((p) => { p.ellipse(H[0] - br.s * 0.3 * u, H[1] + 0.6 * u, 2.2 * u * k, 2.7 * u * k, br.s * 0.5, 0, TAU); }), c.skin, { sombra: 0.8 });   // el pulgar queda fuera
-    forma(ctx, u, P((p) => { p.moveTo(H[0] - 3.4 * u, H[1] + 0.8 * u); p.quadraticCurveTo(H[0], H[1] - 0.6 * u, H[0] + 3.4 * u, H[1] + 0.2 * u); p.lineTo(H[0] + 2.6 * u, H[1] + 5 * u); p.quadraticCurveTo(H[0], H[1] + 6 * u, H[0] - 2.6 * u, H[1] + 5 * u); p.closePath(); }), c.pants || "#3d4350", { lw: 0, sombra: 0 });
-    trazo(ctx, u, INK, 0.62, [br.H[0] - 4, br.H[1] + 1.2, br.H[0], br.H[1] - 0.8, br.H[0] + 4, br.H[1] + 0.2]);
+    ctx.save(); const sobre = new Path2D(); sobre.moveTo((br.H[0] - 7) * u, (br.H[1] + 1.8) * u); sobre.quadraticCurveTo(H[0], (br.H[1] - 0.2) * u, (br.H[0] + 7) * u, (br.H[1] + 0.6) * u); sobre.lineTo((br.H[0] + 7) * u, (br.H[1] - 30) * u); sobre.lineTo((br.H[0] - 7) * u, (br.H[1] - 30) * u); sobre.closePath(); ctx.clip(sobre);
+    manoRelajada(ctx, u, H[0], H[1] - 2.6 * u, Math.PI / 2 - br.s * 0.12, -br.s, c.skin, k * 0.92, mujer); ctx.restore();
+    trazo(ctx, u, INK, 0.75, [br.H[0] - 4.6, br.H[1] + 1.4, br.H[0], br.H[1] - 0.1, br.H[0] + 4.6, br.H[1] + 0.5]);
   } else mano(ctx, u, H[0], H[1], ang, br.gesto, -br.s, c.skin, k * 0.98, mujer);
 }
 
@@ -254,6 +296,13 @@ function troncoPro(ctx, u, c, K, pf, o, st) {
     forma(ctx, u, P((p) => { p.moveTo((x - 11) * u, Y(0.66) * u); p.lineTo((x - 7) * u, Y(0.6) * u); p.lineTo((x - 5) * u, Y(0.7) * u); p.lineTo((x - 8) * u, Y(0.79) * u); p.lineTo((x - 12) * u, Y(0.74) * u); p.closePath(); }), c.skin, { sombra: 0, lw: 0.45 });
   }
   ctx.restore();
+  if (c.cazadora) {
+    [-1, 1].forEach((k) => {
+      forma(ctx, u, P((p) => { p.moveTo((hx + k * 5.4) * u, (hy - 3) * u); p.bezierCurveTo((hx + k * H * 0.9) * u, (hy - 1) * u, (hx + k * H * 1.12) * u, (hy + 4) * u, (hx + k * H * 1.04) * u, (hy + 9) * u); p.bezierCurveTo((x + k * C * 1.12) * u, Y(0.55) * u, (x + k * C * 1.14) * u, Y(0.66) * u, (x + k * B * 1.08) * u, (bajo - 1) * u); p.lineTo((x + k * B * 0.52) * u, (bajo + 1) * u); p.lineTo((x + k * C * 0.46) * u, Y(0.6) * u); p.lineTo((hx + k * H * 0.34) * u, Y(0.3) * u); p.closePath(); }), c.cazadora, { sombra: 2, lw: 0.75 });
+      forma(ctx, u, P((p) => { p.moveTo((hx + k * 5.4) * u, (hy - 3.4) * u); p.lineTo((hx + k * H * 0.72) * u, (hy + 3) * u); p.lineTo((hx + k * H * 0.5) * u, (hy + 6) * u); p.lineTo((hx + k * H * 0.62) * u, (hy + 9) * u); p.lineTo((hx + k * H * 0.34) * u, Y(0.32) * u); p.closePath(); }), tono(c.cazadora, 0.14), { sombra: 1, lw: 0.55 });
+      trazo(ctx, u, "#c9ccd6", 0.55, [hx + k * H * 0.3, Y(0.36), x + k * C * 0.5, Y(0.62), x + k * B * 0.52, bajo]);
+    });
+  }
   const banda = (hondo, color) => {
     forma(ctx, u, P((p) => { p.moveTo((hx - 6.4) * u, (hy - 3 - o.hom) * u); p.quadraticCurveTo(hx * u, (hy + hondo) * u, (hx + 6.4) * u, (hy - 3 + o.hom) * u); p.lineTo((hx + 8.2) * u, (hy - 2.2 + o.hom) * u); p.quadraticCurveTo(hx * u, (hy + hondo + 4.6) * u, (hx - 8.2) * u, (hy - 2.2 - o.hom) * u); p.closePath(); }), color, { sombra: 1, lw: 0.5 });
   };
@@ -278,7 +327,7 @@ function troncoPro(ctx, u, c, K, pf, o, st) {
   ctx.save(); ctx.translate(x * u, bajo * u); ctx.scale((H * K.ancho) / 20, alto / 41);
   accTorso(ctx, u, c.belly || 1, c);
   if (st.merch) drawMerchChest(ctx, u, tela, st.flip);
-  accDelante(ctx, u, c);
+  accDelante(ctx, u, c.pipas ? { ...c, pipas: false } : c);
   ctx.restore();
 }
 
@@ -296,32 +345,66 @@ function caraPath(u, f) {
     p.closePath();
   });
 }
-const OJO = (K, c) => K.cartoon ? { x: 8.5, y: -62.6, rx: c.lashes ? 6.7 : c.scruffy ? 6.8 : 7, ry: c.lashes ? 7.5 : 7.8 } : { x: 8, y: -63, rx: 5, ry: 4.9 };
-function ojosPro(ctx, u, c, K, pf, st) {
-  const e = st.expr, O = OJO(K, c), nene = !!c.scruffy && st.nene < 4;
+const OJO = (K, c) => K.cartoon ? { x: 8.5, y: -62.6, rx: c.lashes ? 6.7 : c.scruffy ? 6.8 : 7, ry: c.lashes ? 7.5 : 7.8 } : { x: 8.1, y: -63, rx: 5.5, ry: 5.4 };
+// Por emoción: párpado de arriba y de abajo (parte del ojo tapada), inclinación (+ enfado, - pena), tamaño del ojo y del iris,
+// cejas [izquierda, derecha] = [altura sobre el ojo, giro (+ baja el lado de la nariz), curva] y boca en silencio.
+const CARA = {
+  neutral:     { cejas: [[2.4, 0, 1.9]], boca: { sube: -0.9 } },
+  feliz:       { abajo: 0.3, cejas: [[4, -0.08, 2.8]], boca: { abre: 0.6, ancho: 1.28, dientes: 1, lengua: 0.7, sube: -3.6 } },
+  risa:        { cerrados: true, cejas: [[5, -0.16, 3.4]], boca: { abre: 1.15, ancho: 1.35, dientes: 1, lengua: 1, sube: -3.6 } },
+  enfadado:    { arriba: 0.32, abajo: 0.12, inc: 0.36, iris: 0.8, cejas: [[-1.2, 0.52, 0.5]], boca: { apretados: true, sube: 2 } },
+  grito:       { arriba: 0.14, inc: 0.34, iris: 0.66, ojo: 1.08, cejas: [[0.4, 0.56, 0.4]], boca: { abre: 1.1, ancho: 1.16, dientes: 1, lengua: 1, sube: 2.2 } },
+  sorprendido: { arriba: 0, iris: 0.66, ojo: 1.22, cejas: [[7.4, -0.08, 3.8]], boca: { abre: 0.85, ancho: 0.62, dientes: 0, lengua: 0.4, sube: 0 } },
+  miedo:       { arriba: 0, inc: -0.18, iris: 0.5, ojo: 1.18, cejas: [[5.4, -0.46, 1.4]], boca: { abre: 0.45, ancho: 0.98, dientes: 1, lengua: 0, sube: 2.6 } },
+  cansado:     { arriba: 0.56, cejas: [[0.8, -0.16, 0.8]], boca: { sube: 1.2 } },
+  chulo:       { arriba: 0.42, arriba2: 0.26, abajo: 0.08, cejas: [[0.2, 0.14, 0.8], [6.2, -0.18, 3.2]], boca: { sube: -1.2, lado: true } },
+  ironia:      { arriba: 0.36, arriba2: 0.16, cejas: [[0.6, 0.18, 0.6], [6.8, -0.1, 3.6]], boca: { sube: -1.4, lado: true } },
+  seco:        { arriba: 0.44, cejas: [[0.6, 0.08, 0.2]], boca: { sube: 0.4, recta: true } },
+  susurra:     { arriba: 0.3, abajo: 0.1, cejas: [[3.6, -0.14, 1.8]], boca: { sube: -1.6 } },
+  triste:      { arriba: 0.3, inc: -0.3, cejas: [[1.8, -0.46, 0.8]], boca: { sube: 3.6 } },
+  asco:        { arriba: 0.42, arriba2: 0.3, abajo: 0.3, inc: 0.16, cejas: [[-0.4, 0.3, 0.6], [3.4, 0.06, 1.6]], boca: { abre: 0.25, ancho: 0.9, dientes: 1, lengua: 0, sube: 3, torcida: true } },
+  verguenza:   { arriba: 0.36, inc: -0.2, cejas: [[2.6, -0.34, 1]], boca: { sube: 0.6, ondulada: true } },
+  nervioso:    { arriba: 0.06, inc: -0.14, cejas: [[5, -0.34, 1.6]], boca: { sube: -2.4, ondulada: true } },
+  disimula:    { arriba: 0.34, cejas: [[2.8, -0.04, 2]], boca: { sube: -2.4, lado: true } },
+};
+const caraDe = (e, soc) => {
+  if (soc?.tipo === "nervioso") return CARA.nervioso;
+  if (soc?.tipo === "disimula") return soc.corta ? CARA.seco : CARA.disimula;
+  return CARA[e] || CARA.neutral;
+};
+function ojosPro(ctx, u, c, K, pf, st, e, soc) {
+  const O = OJO(K, c), nene = !!c.scruffy && st.nene < 4, F = caraDe(e, soc);
+  // mirada: a quien tiene delante; nervioso, la busca y la aparta; disimulando, de reojo
+  let mx = st.mira * 0.75 + st.lookX * 0.35, my = 0;
+  if (soc?.tipo === "nervioso") { mx = [1, -0.9, 0.2][soc.fase] * (st.mira || 1) * 0.9; my = [0, 0.5, 0.65][soc.fase]; }
+  if (soc?.tipo === "disimula") mx = (soc.corta ? -0.7 : 1) * (st.mira || 1);
+  if (e === "verguenza" || e === "triste") my = 0.55;
+  if (e === "ironia" || e === "cansado") my = -0.4;
+  if (e === "seco" || e === "chulo" || (st.mira === 0)) mx *= 0.2;
   [-1, 1].forEach((s) => {
-    const cx = s * O.x, cy = O.y, k = e === "sorprendido" ? 1.13 : 1, rx = O.rx * k, ry = O.ry * k;
-    // arriba/abajo: parte del ojo que tapa cada párpado; inc: + = baja por el lado de la nariz (enfado), - = por fuera (pena)
-    let arriba = c.lashes ? 0.22 : 0.1, abajo = 0, inc = 0;
-    if (e === "feliz") { arriba = 0.08; abajo = 0.27; }
-    else if (e === "enfadado") { arriba = 0.3; abajo = 0.1; inc = 0.3; }
-    else if (e === "sorprendido") { arriba = 0; }
-    else if (e === "chulo") { arriba = s < 0 ? 0.46 : 0.3; abajo = 0.08; }
-    else if (e === "cansado") arriba = 0.55; else if (e === "triste") { arriba = 0.28; inc = -0.24; }
-    if (nene && e !== "sorprendido") arriba = Math.max(arriba, e === "feliz" ? 0.3 : 0.42);
+    const cx = s * O.x, cy = O.y, k = F.ojo || 1, rx = O.rx * k, ry = O.ry * k;
+    if (F.cerrados) {   // ojos de risa: dos arcos
+      trazo(ctx, u, INK, 1.5, [cx - rx, cy + 1.6, cx - rx * 0.4, cy - ry * 0.9, cx + rx * 0.4, cy - ry * 0.9, cx + rx, cy + 1.6]);
+      trazo(ctx, u, "rgba(120,50,45,0.45)", 0.5, [cx - rx * 0.7, cy + ry * 0.7, cx, cy + ry * 1.1, cx + rx * 0.7, cy + ry * 0.7]);
+      return;
+    }
+    let arriba = F.arriba ?? (c.lashes ? 0.2 : 0.08);
+    if (s > 0 && F.arriba2 != null) arriba = F.arriba2;
+    const abajo = F.abajo || 0, inc = F.inc || 0;
+    if (nene && !["sorprendido", "miedo", "grito", "nervioso"].includes(e) && soc?.tipo !== "nervioso") arriba = Math.max(arriba, 0.36);
     arriba = lerp(arriba, 1 - abajo, st.blink);
     const ojo = P((p) => p.ellipse(cx * u, cy * u, rx * u, ry * u, 0, 0, TAU));
     ctx.fillStyle = "#fffdf7"; ctx.fill(ojo);
     ctx.save(); ctx.clip(ojo);
-    const chico = e === "sorprendido" ? 0.72 : 1, ix = cx - s * rx * 0.07 + st.lookX * rx * 0.3, iy = cy + ry * (nene ? 0.24 : 0.08), ri = Math.min(rx, ry) * (c.lashes ? 0.62 : 0.54) * chico;
+    const ri = Math.min(rx, ry) * (c.lashes ? 0.64 : 0.57) * (F.iris || 1), ix = cx + mx * (rx - ri) * 0.9, iy = cy + ry * (nene ? 0.18 : 0.06) + my * (ry - ri) * 0.8;
     elipse(ctx, ix * u, iy * u, ri * u, ri * 1.06 * u, pf.iris);
     ctx.strokeStyle = "rgba(20,10,20,0.75)"; ctx.lineWidth = 0.55 * u; ctx.stroke();
-    elipse(ctx, ix * u, iy * u, ri * 0.55 * u, ri * 0.58 * u, "#0d0a12");
+    elipse(ctx, ix * u, iy * u, ri * 0.56 * u, ri * 0.6 * u, "#0d0a12");
     elipse(ctx, (ix + ri * 0.38) * u, (iy - ri * 0.42) * u, ri * 0.3 * u, ri * 0.3 * u, "#ffffff");
     elipse(ctx, (ix - ri * 0.4) * u, (iy + ri * 0.42) * u, ri * 0.14 * u, ri * 0.14 * u, "rgba(255,255,255,0.85)");
     ctx.fillStyle = "rgba(80,70,140,0.16)"; ctx.fillRect((cx - rx) * u, (cy - ry) * u, 2 * rx * u, (2 * ry * arriba + 2) * u);
     // párpados
-    const yA = cy - ry + 2 * ry * arriba, dy = inc * ry, yi = yA + dy * (s < 0 ? -1 : 1) * 0.9, yd = yA - dy * (s < 0 ? -1 : 1) * 0.9;
+    const yA = cy - ry + 2 * ry * arriba, dy = inc * ry, yi = yA - dy * s * 0.9, yd = yA + dy * s * 0.9;
     const tapa = P((p) => { p.moveTo((cx - rx - 1) * u, (cy - ry - 4) * u); p.lineTo((cx + rx + 1) * u, (cy - ry - 4) * u); p.lineTo((cx + rx + 1) * u, yd * u); p.quadraticCurveTo(cx * u, (yA + (arriba > 0.2 ? 1.2 : -ry * 0.25)) * u, (cx - rx - 1) * u, yi * u); p.closePath(); });
     const piel = tono(c.skin, -0.07);
     if (arriba > 0.01) { ctx.fillStyle = c.lashes ? tono(c.skin, -0.13) : piel; ctx.fill(tapa); ctx.strokeStyle = INK; ctx.lineWidth = (c.lashes ? 1.5 : 1.15) * u; ctx.stroke(tapa); }
@@ -332,23 +415,23 @@ function ojosPro(ctx, u, c, K, pf, st) {
     }
     ctx.restore();
     ctx.strokeStyle = INK; ctx.lineWidth = 0.75 * u; ctx.stroke(ojo);
-    if (st.blink < 0.6) { ctx.beginPath(); ctx.ellipse(cx * u, cy * u, rx * u, ry * u, 0, Math.PI * (arriba > 0.2 ? 1.2 : 1.1), Math.PI * (arriba > 0.2 ? 1.8 : 1.9)); if (arriba < 0.12) { ctx.lineWidth = (c.lashes ? 1.7 : 1.25) * u; ctx.stroke(); } }
+    if (st.blink > 0.7) trazo(ctx, u, INK, 1, [cx - rx * 0.92, cy + 0.6, cx, cy + ry * 0.55, cx + rx * 0.92, cy + 0.6]);
+    if (st.blink < 0.6 && arriba < 0.12) { ctx.beginPath(); ctx.ellipse(cx * u, cy * u, rx * u, ry * u, 0, Math.PI * 1.1, Math.PI * 1.9); ctx.lineWidth = (c.lashes ? 1.7 : 1.25) * u; ctx.stroke(); }
     if (c.lashes) {
       const yp = cy - ry + 2 * ry * arriba;
       [[1, 0.2, 2.6, -1.6], [0.82, -0.2, 2.2, -2.5], [0.55, -0.45, 1.2, -2.8]].forEach(([px, py, ox, oy]) => { const x0 = cx + s * rx * px, y0 = Math.max(yp + py, cy - ry * Math.sqrt(1 - px * px * 0.9)) + 0.4; trazo(ctx, u, INK, 0.85, [x0, y0, x0 + s * ox * 0.6, y0 + oy * 0.35, x0 + s * ox, y0 + oy]); });
     }
-    if (nene) trazo(ctx, u, `rgba(80,38,105,${st.nene >= 3 ? 0.35 : 0.65})`, 1.1, [cx - rx * 0.75, cy + ry + 0.9, cx, cy + ry + 3.6, cx + rx * 0.75, cy + ry + 0.9]);
+    if (nene) trazo(ctx, u, `rgba(80,38,105,${st.nene >= 3 ? 0.35 : 0.6})`, 0.9, [cx - rx * 0.7, cy + ry + 0.9, cx, cy + ry + 3, cx + rx * 0.7, cy + ry + 0.9]);
     else trazo(ctx, u, "rgba(120,50,45,0.3)", 0.4, [cx - rx * 0.55, cy + ry + 1, cx, cy + ry + 2.1, cx + rx * 0.55, cy + ry + 1]);
   });
 }
-function cejasPro(ctx, u, c, K, st) {
-  const e = st.expr, O = OJO(K, c), color = c.cejas || (["#f1f1f4", "#8a8f9a"].includes(c.hair) ? tono(c.hair, -0.3) : tono(c.hair, -0.05));
-  const gr = (c.lashes ? 1.5 : c.barba ? 3 : c.scruffy ? 2.4 : 2.4) * (K.cartoon ? 1.15 : 0.85), k = K.cartoon ? 1 : 0.7;
+function cejasPro(ctx, u, c, K, st, e, soc) {
+  const O = OJO(K, c), color = c.cejas || (["#f1f1f4", "#8a8f9a"].includes(c.hair) ? tono(c.hair, -0.3) : tono(c.hair, -0.05));
+  const gr = (c.lashes ? 1.6 : c.barba ? 3.1 : c.scruffy ? 2.5 : 2.5) * (K.cartoon ? 1.15 : 0.95), k = K.cartoon ? 1 : 0.78, F = caraDe(e, soc);
+  const golpe = st.habla ? st.energia * 1.3 : 0;   // las cejas acentúan lo que dice
   [-1, 1].forEach((s) => {
-    // [altura sobre el ojo, giro (+ baja el lado de la nariz), curva]
-    let [alto, giro, curva] = { neutral: [2.4, 0, 1.9], feliz: [3.6, -0.08, 2.8], enfadado: [-0.6, 0.46, 0.6], sorprendido: [6, -0.06, 3.4], triste: [1.8, -0.4, 0.8], cansado: [0.8, -0.12, 0.8], chulo: s > 0 ? [5.4, -0.16, 3] : [0.4, 0.14, 0.8] }[e] || [2.4, 0, 1.9];
-    if (c.scruffy && st.nene < 4 && e === "neutral") { alto = 1; giro = -0.07; curva = 0.9; }
-    ctx.save(); ctx.translate(s * (O.x + 0.2) * u, (O.y - O.ry - alto * k) * u); ctx.rotate(-s * giro); ctx.scale(s * (O.rx / 6.2), 1);
+    const [alto, giro, curva] = F.cejas[s > 0 ? F.cejas.length - 1 : 0];
+    ctx.save(); ctx.translate(s * (O.x + 0.2) * u, (O.y - O.ry * (F.ojo || 1) - (alto + golpe) * k) * u); ctx.rotate(-s * giro); ctx.scale(s * (O.rx / 6.2), 1);
     forma(ctx, u, P((p) => { p.moveTo(-6 * u, 0.6 * u); p.quadraticCurveTo(-0.4 * u, (-curva - gr) * u, 6.6 * u, 0.7 * u); p.quadraticCurveTo(0.4 * u, (-curva + gr * 0.5) * u, -5.6 * u, (0.6 + gr * 0.9) * u); p.closePath(); }), color, { sombra: 0, lw: 0.4 });
     ctx.restore();
   });
@@ -374,29 +457,32 @@ function narizPro(ctx, u, c, K, pf) {
   }
   ctx.restore();
 }
-function bocaPro(ctx, u, c, K, st, pf) {
-  const e = st.expr, f = st.forma, g = K.cartoon ? 1 : 0.78;
-  const my = pf.nariz === "larga" ? (K.cartoon ? -43.6 : -45.4) : -46.2;
+function bocaPro(ctx, u, c, K, st, pf, e, soc) {
+  const f = st.forma, g = K.cartoon ? 1 : 0.86, F = caraDe(e, soc), B = F.boca;
+  const my = pf.nariz === "larga" ? (K.cartoon ? -43.6 : -44.6) : -45.8;
   const labio = c.labios || tono(c.skin, c.lashes ? -0.3 : -0.24), dentro = "#4d0f22";
+  const hablando = f.open > 0.06 || f.press > 0.5 || (st.habla && st.talk > 0.4);
   let abre = f.open, ancho = f.wide || 1, dientes = f.teeth, lengua = f.tongue;
-  let grito = false;
-  if (abre <= 0.06 && f.press <= 0.5) {   // en silencio la boca actúa según la emoción
-    if (e === "feliz") { abre = 0.55; ancho = 1.22; dientes = 1; lengua = 0.7; }
-    else if (e === "sorprendido") { abre = 0.75; ancho = 0.55; dientes = 0; lengua = 0.3; }
-    else if (e === "enfadado") grito = true;
+  if (!hablando && B.abre) { abre = B.abre; ancho = B.ancho; dientes = B.dientes; lengua = B.lengua; }
+  else if (hablando && f.press <= 0.5) {   // al hablar la emoción manda en el tamaño de la boca
+    if (e === "grito") { abre = Math.min(1.15, f.open * 1.35 + 0.28); ancho = Math.max(ancho, 1.05); dientes = 1; lengua = 1; }
+    else if (e === "risa" || e === "feliz") { ancho *= 1.18; }
+    else if (e === "susurra" || e === "seco") { abre *= 0.6; ancho *= 0.85; }
+    else if (e === "sorprendido" || e === "miedo") { abre = Math.min(1, abre * 1.15 + 0.1); }
   }
+  const sube = B.sube;
   ctx.save(); ctx.translate(0, my * u); ctx.scale(g, g);
-  const sube = { feliz: -3.4, chulo: -1.2, enfadado: 2, triste: 3.4, cansado: 1, sorprendido: 0, neutral: -0.9 }[e] ?? -0.9;   // comisuras (- = sonrisa)
-  if (grito) {   // dientes apretados
+  if (B.torcida) ctx.rotate(-0.12);
+  if (!hablando && B.apretados) {   // dientes apretados
     const boca = P((p) => { p.moveTo(-8.4 * u, 1.6 * u); p.bezierCurveTo(-7 * u, -2.6 * u, -3 * u, -3 * u, 0, -2.2 * u); p.bezierCurveTo(3 * u, -3 * u, 7 * u, -2.6 * u, 8.4 * u, 1.6 * u); p.bezierCurveTo(6 * u, 4.4 * u, -6 * u, 4.4 * u, -8.4 * u, 1.6 * u); p.closePath(); });
     forma(ctx, u, boca, "#fdfaf0", { sombra: 1, lw: 0.9 });
     trazo(ctx, u, INK, 0.5, [-7.8, 1.3, 0, 0.6, 7.8, 1.3]); [-4.4, -1.5, 1.5, 4.4].forEach((x) => trazo(ctx, u, INK, 0.32, [x, -1.8, x * 0.96, 3.4]));
   } else if (abre > 0.06) {
-    const h = 2.2 + abre * 9.6, w = 7.6 * ancho, ci = clamp(sube, -3, 2.2) * (ancho > 0.7 ? 1 : 0.2);
+    const h = 2.2 + abre * 9.6, w = 7.8 * ancho, ci = clamp(sube, -3, 2.6) * (ancho > 0.7 ? 1 : 0.2), lado = B.lado ? -2 : 0;
     const boca = P((p) => {
       p.moveTo(-w * u, ci * 0.7 * u);
       p.bezierCurveTo(-w * 0.55 * u, -h * 0.28 * u, -w * 0.18 * u, -h * 0.2 * u, 0, -h * 0.13 * u);
-      p.bezierCurveTo(w * 0.18 * u, -h * 0.2 * u, w * 0.55 * u, -h * 0.28 * u, w * u, (e === "chulo" ? ci - 2 : ci * 0.7) * u);
+      p.bezierCurveTo(w * 0.18 * u, -h * 0.2 * u, w * 0.55 * u, -h * 0.28 * u, w * u, (ci * 0.7 + lado) * u);
       p.bezierCurveTo(w * 0.86 * u, h * 0.98 * u, -w * 0.86 * u, h * 0.98 * u, -w * u, ci * 0.7 * u);
       p.closePath();
     });
@@ -409,29 +495,36 @@ function bocaPro(ctx, u, c, K, st, pf) {
       forma(ctx, u, P((p) => { p.moveTo(-w * u, -h * u); p.lineTo(w * u, -h * u); p.lineTo(w * u, (ci * 0.5 + alto * 0.45) * u); p.quadraticCurveTo(0, (alto - h * 0.12) * u, -w * u, (ci * 0.5 + alto * 0.45) * u); p.closePath(); }), "#fdfaf0", { sombra: 0, lw: 0.45 });
       if (c.gapTeeth) [-0.3, 0.3].forEach((x) => { ctx.fillStyle = dentro; ctx.fillRect((w * x - w * 0.11) * u, -h * u, w * 0.22 * u, (h + alto * 1.2) * u); });
       else [-0.36, 0, 0.36].forEach((x) => trazo(ctx, u, "rgba(120,100,110,0.45)", 0.3, [w * x, -h * 0.2, w * x, alto * 0.75]));
+      if (e === "grito" || e === "miedo") forma(ctx, u, P((p) => { p.moveTo(-w * u, h * u); p.lineTo(-w * u, h * 0.66 * u); p.quadraticCurveTo(0, h * 0.8 * u, w * u, h * 0.66 * u); p.lineTo(w * u, h * u); p.closePath(); }), "#fdfaf0", { sombra: 0, lw: 0.45 });
     }
     if (f.lipBite > 0.5) { ctx.fillStyle = labio; ctx.fillRect(-w * u, h * 0.2 * u, 2 * w * u, h * u); }
     ctx.restore();
-    ctx.strokeStyle = INK; ctx.lineWidth = 0.75 * u; ctx.stroke(boca);
+    ctx.strokeStyle = INK; ctx.lineWidth = 0.85 * u; ctx.stroke(boca);
+    if (e === "feliz" || e === "risa") [-1, 1].forEach((s) => trazo(ctx, u, INK, 0.55, [s * (w + 1.8), ci * 0.7 - 3, s * (w + 0.4), ci * 0.7, s * (w + 1.2), ci * 0.7 + 3]));
   } else {
-    const press = f.press > 0.5, w = press ? 6 : 7.2;
+    const press = f.press > 0.5, w = press ? 6 : 7.4;
     let yi = sube, yd = sube;
-    if (e === "chulo") { yi = 1; yd = -3.6; }
-    if (e === "neutral" && c.scruffy) { yi = 0.8; yd = -1.4; }
-    const medio = e === "triste" || e === "enfadado" ? -1 : 2;
-    if (c.lashes) {
+    if (B.lado) { yi = 1.2; yd = -3.8; }
+    if (e === "neutral" && c.scruffy && !soc) { yi = 0.8; yd = -1.4; }
+    const medio = B.recta ? 0 : sube > 2 || e === "enfadado" ? -1 : 2;
+    if (B.ondulada && !press) {
+      trazo(ctx, u, INK, 1, [-w, yi, -w * 0.45, 4.4, -w * 0.1, -0.6, w * 0.25, 2.4]); trazo(ctx, u, INK, 1, [w * 0.25, 2.4, w * 0.55, 4.4, w * 0.8, 1.2, w, yd - 0.6]);
+    } else if (c.lashes) {
       forma(ctx, u, P((p) => { p.moveTo(-w * u, yi * u); p.bezierCurveTo(-w * 0.5 * u, (medio - 4.6) * u, -w * 0.22 * u, (medio - 4) * u, 0, (medio - 2.8) * u); p.bezierCurveTo(w * 0.22 * u, (medio - 4) * u, w * 0.5 * u, (medio - 4.6) * u, w * u, yd * u); p.bezierCurveTo(w * 0.5 * u, (medio + 4) * u, -w * 0.5 * u, (medio + 4) * u, -w * u, yi * u); p.closePath(); }), labio, { sombra: 1.2, lw: 0.45 });
       elipse(ctx, 0, (medio + 1.3) * u, 2.2 * u, 0.6 * u, "rgba(255,255,255,0.45)");
-    } else trazo(ctx, u, "rgba(110,40,40,0.4)", 0.6, [-3, medio + 2.6, 0, medio + 3.6, 3, medio + 2.6]);
-    trazo(ctx, u, INK, 0.95, [-w, yi, 0, medio * 1.6 - (yi + yd) * 0.3, w, yd]);
+      trazo(ctx, u, INK, 0.95, [-w, yi, 0, medio * 1.6 - (yi + yd) * 0.3, w, yd]);
+    } else {
+      trazo(ctx, u, "rgba(110,40,40,0.4)", 0.6, [-3, medio + 2.6, 0, medio + 3.6, 3, medio + 2.6]);
+      trazo(ctx, u, INK, 1.05, [-w, yi, 0, medio * 1.6 - (yi + yd) * 0.3, w, yd]);
+    }
     trazo(ctx, u, INK, 0.5, [-w - 0.9, yi - 1.2, -w - 0.1, yi, -w - 0.7, yi + 1.1]);
     trazo(ctx, u, INK, 0.5, [w + 0.9, yd - 1.2, w + 0.1, yd, w + 0.7, yd + 1.1]);
   }
   ctx.restore();
-  if (c.mustache) {
-    const y = my - 2.4 - (abre > 0.06 ? 1.6 : 0);
-    forma(ctx, u, P((p) => { p.moveTo(-11.4 * u, (y + 5) * u); p.bezierCurveTo(-7 * u, (y + 1) * u, -5 * u, (y - 4.4) * u, 0, (y - 1.8) * u); p.bezierCurveTo(5 * u, (y - 4.4) * u, 7 * u, (y + 1) * u, 11.4 * u, (y + 5) * u); p.bezierCurveTo(7 * u, (y + 3.6) * u, 3 * u, (y + 0.4) * u, 0, (y + 0.8) * u); p.bezierCurveTo(-3 * u, (y + 0.4) * u, -7 * u, (y + 3.6) * u, -11.4 * u, (y + 5) * u); p.closePath(); }), "#2a1c16", { sombra: 0.8, lw: 0.55 });
-    [-1, 1].forEach((s) => trazo(ctx, u, "rgba(255,255,255,0.25)", 0.35, [s * 1.6, y - 1, s * 5, y - 1.4, s * 8, y + 2.2]));
+  if (c.mustache) {   // el bigote va SIEMPRE, encima de la boca y debajo de la nariz (en el susto sube con ella)
+    const y = my - (abre > 0.06 ? 4.4 : 3) - (e === "sorprendido" ? 0.8 : 0);
+    forma(ctx, u, P((p) => { p.moveTo(-11.6 * u, (y + 5.4) * u); p.bezierCurveTo(-8 * u, (y - 0.4) * u, -4.6 * u, (y - 2.6) * u, 0, (y - 0.8) * u); p.bezierCurveTo(4.6 * u, (y - 2.6) * u, 8 * u, (y - 0.4) * u, 11.6 * u, (y + 5.4) * u); p.bezierCurveTo(7 * u, (y + 3) * u, 3 * u, (y + 1.6) * u, 0, (y + 2) * u); p.bezierCurveTo(-3 * u, (y + 1.6) * u, -7 * u, (y + 3) * u, -11.6 * u, (y + 5.4) * u); p.closePath(); }), "#2a1c16", { sombra: 0.8, lw: 0.55 });
+    [-1, 1].forEach((s) => trazo(ctx, u, "rgba(255,255,255,0.25)", 0.35, [s * 1.6, y, s * 5, y - 0.4, s * 8, y + 2.6]));
   }
 }
 
@@ -499,8 +592,8 @@ function colocarCabeza(ctx, u, K, o, st, f) {
   ctx.scale(K.cabeza, K.cabeza);
   ctx.translate(0, -f.menton * u);
 }
-function cabezaPro(ctx, u, c, K, pf, o, st, quien) {
-  const f = pf.cara, e = st.expr;
+function cabezaPro(ctx, u, c, K, pf, o, st, quien, e, soc) {
+  const f = pf.cara;
   ctx.save(); colocarCabeza(ctx, u, K, o, st, f);
   if (!c.melena) accCapuchaAtras(ctx, u, c);
   [-1, 1].forEach((s) => {
@@ -511,26 +604,41 @@ function cabezaPro(ctx, u, c, K, pf, o, st, quien) {
   const cara = caraPath(u, f);
   forma(ctx, u, cara, c.skin, { sombra: 4.2, color: "rgba(120,35,70,0.17)", lw: 0.7 });
   ctx.save(); ctx.clip(cara);
-  [-1, 1].forEach((s) => elipse(ctx, s * (f.w - 6) * u, -52.5 * u, 4.6 * u, 3 * u, e === "enfadado" ? "rgba(225,60,60,0.3)" : e === "feliz" ? "rgba(255,95,110,0.33)" : "rgba(235,90,95,0.17)"));
+  [-1, 1].forEach((s) => elipse(ctx, s * (f.w - 6) * u, -52.5 * u, 4.6 * u, 3 * u, e === "enfadado" || e === "grito" ? "rgba(225,60,60,0.36)" : e === "verguenza" || soc?.tipo === "nervioso" ? "rgba(240,70,90,0.36)" : e === "feliz" || e === "risa" || soc ? "rgba(255,95,110,0.33)" : "rgba(235,90,95,0.17)"));
   elipse(ctx, -LUZ * 6 * u, -75 * u, 7.6 * u, 3.6 * u, "rgba(255,248,230,0.16)", -0.3 * LUZ);
-  if (e === "enfadado") elipse(ctx, 0, -74 * u, 20 * u, 12 * u, "rgba(220,50,50,0.14)");
+  if (e === "enfadado" || e === "grito") elipse(ctx, 0, -74 * u, 20 * u, 12 * u, "rgba(220,50,50,0.16)");
   ctx.restore();
   if (c.scruffy && st.nene < 3) for (let i = 0; i < 46; i++) { const a = Math.PI * (0.14 + 0.72 * ((i * 7) % 46) / 45), r = 12 + ((i * 5) % 6); elipse(ctx, Math.cos(a) * r * u * 0.9, (-54 + Math.sin(a) * r * 0.95) * u, 0.42 * u, 0.42 * u, "rgba(45,28,30,0.55)"); }
   if (c.mofletes) [-1, 1].forEach((k) => elipse(ctx, k * 13 * u, -52 * u, 5 * u, 3.4 * u, "rgba(215,105,95,0.28)"));
   if (c.papada) trazo(ctx, u, "rgba(70,30,25,0.6)", 0.8, [-9, -42, 0, -38, 9, -42]);
   if (c.barba) barbaPro(ctx, u, c, f);
-  ojosPro(ctx, u, c, K, pf, st);
+  ojosPro(ctx, u, c, K, pf, st, e, soc);
   if (c.glasses) [-1, 1].forEach((s) => { const O = OJO(K, c); ctx.strokeStyle = INK; ctx.lineWidth = 0.9 * u; ctx.beginPath(); ctx.ellipse(s * O.x * u, O.y * u, (O.rx + 1.3) * u, (O.ry + 1) * u, 0, 0, TAU); ctx.stroke(); trazo(ctx, u, INK, 0.9, [s * (O.x + O.rx + 1.2), O.y, s * f.sien, -60]); trazo(ctx, u, "rgba(255,255,255,0.8)", 0.7, [s * O.x - 4.6, O.y - 1, s * O.x - 2, O.y - 4]); });
   narizPro(ctx, u, c, K, pf);
-  bocaPro(ctx, u, c, K, st, pf);
+  bocaPro(ctx, u, c, K, st, pf, e, soc);
   if (c.barba) forma(ctx, u, curvas(u, [-9.4, -47.6], [[-7, -52.6, -2, -52.4, 0, -50.8], [2, -52.4, 7, -52.6, 9.4, -47.6], [5, -50.4, 2, -48.8, 0, -49], [-2, -48.8, -5, -50.4, -9.4, -47.6]]), c.barba, { sombra: 0.8, lw: 0.5 });
   peloDelante(ctx, u, c, st, f);
-  cejasPro(ctx, u, c, K, st);
+  cejasPro(ctx, u, c, K, st, e, soc);
+  // arrugas de expresión
+  if (e === "enfadado" || e === "grito") [-1, 1].forEach((s) => trazo(ctx, u, INK, 0.6, [s * 1.2, -73, s * 2.2, -70, s * 1.4, -67]));
+  if (e === "sorprendido" || e === "miedo") [-77, -79.6].forEach((y) => trazo(ctx, u, "rgba(110,50,40,0.5)", 0.55, [-7, y, 0, y - 1.6, 7, y]));
+  if (e === "asco") [-56.6, -58.4].forEach((y) => [-1, 1].forEach((s) => trazo(ctx, u, "rgba(90,30,30,0.6)", 0.55, [s * 2.6, y, s * 4.6, y - 1.4])));
   if (c.aros) [-1, 1].forEach((k) => { ctx.strokeStyle = INK; ctx.lineWidth = 2.1 * u; ctx.beginPath(); ctx.arc(k * (f.sien + 1.6) * u, -48.6 * u, 4.2 * u, 0, TAU); ctx.stroke(); ctx.strokeStyle = "#f0c94a"; ctx.lineWidth = 1.15 * u; ctx.stroke(); });
   if ((c.belly || 1) > 1.25 || c.bun || c.tie) [-73.4, -76].forEach((y) => trazo(ctx, u, "rgba(110,50,40,0.3)", 0.45, [-7, y, 0, y - 1.2, 7, y]));
-  if (e === "sorprendido") forma(ctx, u, curvas(u, [22, -82], [[27, -74, 22, -70], [17, -74, 22, -82]]), "#9fd8f5", { sombra: 0.8, lw: 0.6 });
+  if (e === "sorprendido" || e === "miedo" || (soc?.tipo === "nervioso" && soc.fase === 1)) forma(ctx, u, curvas(u, [22, -82], [[27, -74, 22, -70], [17, -74, 22, -82]]), "#9fd8f5", { sombra: 0.8, lw: 0.6 });
   if (e === "triste") elipse(ctx, 11 * u, (-52 + ((st.t * 9) % 7)) * u, 1.4 * u, 2.2 * u, "#9fd8f5");
-  accCabeza(ctx, u, c);
+  if (c.gafasSol) {
+    const O = OJO(K, c);
+    [-1, 1].forEach((s) => {
+      const x = s * O.x, w = O.rx + 1.9, h = O.ry + 1.3;
+      forma(ctx, u, P((p) => { p.moveTo((x - w) * u, (O.y - h) * u); p.lineTo((x + w) * u, (O.y - h) * u); p.bezierCurveTo((x + w) * u, (O.y + h * 0.7) * u, (x + w * 0.5) * u, (O.y + h) * u, x * u, (O.y + h) * u); p.bezierCurveTo((x - w * 0.5) * u, (O.y + h) * u, (x - w) * u, (O.y + h * 0.7) * u, (x - w) * u, (O.y - h) * u); p.closePath(); }), "#14161f", { sombra: 0, lw: 0.9 });
+      trazo(ctx, u, "rgba(255,255,255,0.6)", 1.1, [x - w * 0.55, O.y - h * 0.45, x - w * 0.1, O.y + h * 0.15]);
+      trazo(ctx, u, INK, 1, [x + s * w, O.y - h * 0.6, s * f.sien, -61]);
+    });
+    trazo(ctx, u, INK, 1.1, [-O.x + O.rx, O.y - 2.4, 0, O.y - 3.8, O.x - O.rx, O.y - 2.4]);
+    cejasPro(ctx, u, c, K, st, e, soc);   // las cejas siguen actuando por encima de las gafas
+  }
+  accCabeza(ctx, u, c.gafasSol ? { ...c, gafasSol: false } : c);
   ctx.restore();
 }
 function mosca(ctx, u, K, st) {
@@ -564,6 +672,15 @@ function telefonoPro(ctx, u, c, K, pf, o, st, ropa) {
     }
     ctx.globalAlpha = 1;
   }
+}
+
+// ---------- objeto en la mano ----------
+function pipasPro(ctx, u, br) {
+  ctx.save(); ctx.translate(br.H[0] * u, (br.H[1] - 3) * u); ctx.rotate(-0.14);
+  forma(ctx, u, P((p) => { p.moveTo(-6 * u, -7 * u); [[-3.8, -9.6], [-1.7, -7], [0.8, -9.6], [3, -7], [5, -9], [6.8, 8.5], [-6.8, 8.5]].forEach(([x, y]) => p.lineTo(x * u, y * u)); p.closePath(); }), "#f2c230", { sombra: 1.4, lw: 0.75 });
+  forma(ctx, u, P((p) => p.roundRect(-4.6 * u, -4 * u, 9.2 * u, 5 * u, 1.6 * u)), "#c0392b", { sombra: 0, lw: 0.45 });
+  [[-2.6, 4.4], [0.6, 6], [2.8, 3.6]].forEach(([x, y]) => elipse(ctx, x * u, y * u, 0.9 * u, 1.6 * u, "#3a2a1c", 0.5));
+  ctx.restore();
 }
 
 // ---------- contorno exterior ----------
@@ -604,13 +721,16 @@ function conContorno(ctx, u, dibujar) {
 
 /** Dibuja un humano completo. El contexto ya está en los pies del personaje (y volteado si hace falta). */
 export function dibujarPro(ctx, c, u, st, quien, modo) {
-  const K = PRO[modo], pf = perfilDe(c, quien), o = postura(c, pf, K, st);
+  const K = PRO[modo], pf = perfilDe(c, quien), e = emocionDe(st), soc = socialDe(st, e), o = postura(c, pf, K, st, e, soc);
+  // anticipación al empezar la escena: un pequeño agachón antes de la pose; y al reír, el cuerpo entero rebota
+  if (st.lt < 0.2) o.hundido += Math.sin(Math.PI * clamp(st.lt / 0.2)) * 3;
   LUZ = st.flip ? -1 : 1;
   elipse(ctx, o.px * 0.4 * u, 0.4 * u, 26 * u, 3.8 * u, "rgba(30,10,40,0.2)");
   const ropa = { larga: !!(c.suit || c.mangaLarga || c.cazadora), manga: c.cazadora || (c.suit ? "#3a3e4b" : c.shirt) };
-  const lejos = brazoCalc(K, pf, o, st, -1, o.izq), cerca = brazoCalc(K, pf, o, st, 1, o.der);
+  const lejos = brazoCalc(K, pf, o, st, e, soc, -1, o.izq), cerca = brazoCalc(K, pf, o, st, e, soc, 1, o.der);
   // los brazos doblados o levantados pasan por delante del tronco; los que cuelgan del lado lejano, por detrás
-  const delante = (br) => br.H[1] < K.cadera - 9 || br.gesto === "bolsillo" || br.gesto === "agarra";
+  const delante = (br) => br.tipo === "objeto" || br.H[1] < K.cadera - 6 || br.gesto === "bolsillo" || br.gesto === "agarra" || ["juntas", "camiseta", "barriga"].includes(br.tipo);
+  const bolsa = (g) => { if (c.pipas && lejos.tipo === "objeto") { pipasPro(g, u, lejos); mano(g, u, lejos.H[0] * u, lejos.H[1] * u, lejos.ang, "agarra", 1, c.skin, K.mano * 0.8, true); } };
   conContorno(ctx, u, (g) => {
     g.save(); colocarCabeza(g, u, K, o, st, pf.cara); peloAtras(g, u, c, st); if (c.melena) accCapuchaAtras(g, u, { ...c, melena: false }); g.restore();
     g.save(); g.translate(o.px * u, (K.cadera - 0.5) * u); accAtras(g, u, c); g.restore();
@@ -618,9 +738,12 @@ export function dibujarPro(ctx, c, u, st, quien, modo) {
     piernasPro(g, u, c, K, pf, o);
     cuelloPro(g, u, c, K, o);
     troncoPro(g, u, c, K, pf, o, st);
-    if (delante(lejos)) brazoPro(g, u, c, K, lejos, ropa);
-    if (!st.telefono) brazoPro(g, u, c, K, cerca, ropa);
-    cabezaPro(g, u, c, K, pf, o, st, quien);
+    if (delante(lejos) && !lejos.sobre) brazoPro(g, u, c, K, lejos, ropa);
+    bolsa(g);
+    if (!st.telefono && !cerca.sobre) brazoPro(g, u, c, K, cerca, ropa);
+    cabezaPro(g, u, c, K, pf, o, st, quien, e, soc);
+    if (lejos.sobre) brazoPro(g, u, c, K, lejos, ropa);
+    if (!st.telefono && cerca.sobre) brazoPro(g, u, c, K, cerca, ropa);
     if (st.telefono) telefonoPro(g, u, c, K, pf, o, st, ropa);
   });
   if (c.scruffy && st.nene < 1) mosca(ctx, u, K, st);

@@ -57,6 +57,13 @@ def _dibujo():   # 30/12/2026: interruptor del dibujo definitivo. equipo/control
     except (OSError, ValueError, AttributeError):
         return "nuevo"
 DIBUJO = _dibujo()
+def _fotos():   # 31/12/2026: con el dibujo pulido los decorados son de línea (sets3.js); {"decorados":"foto"} en dibujo.json vuelve a las fotos
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "equipo", "control", "dibujo.json"), encoding="utf-8") as f:
+            return json.load(f).get("decorados") == "foto"
+    except (OSError, ValueError, AttributeError):
+        return False
+DECORADOS = {"decorados": "foto"} if _fotos() else {}
 import telefono as TEL   # 30/12/2026: móvil en la oreja y voz del otro lado
 import formato_serie as FS   # 10/12/2026: cabra automática (respaldo de montar_episodio.py) y padre de Rosa
 # Vídeo real para "Cosas de Casa" (pedido en equipo/cola_gemini.md el 20/11: Gemini/Flow o,
@@ -395,7 +402,9 @@ async def main():
             # Campo opcional "plano" por escena (27/11): medio | primerplano | general; "auto", ausente o desconocido = el
             # automático de arriba, idéntico a antes. Se ignora (sin error) si quien habla no está en plano.
             pl = e.get("plano")
-            if pl in PLANOS and (e["h"] is None or e["h"] in [c["who"] for c in cast]): sc["shot"] = pl
+            if pl in PLANOS and (e["h"] is None or e["h"] in [c["who"] for c in cast]):
+                sc["shot"] = pl
+                sc["plano"] = pl   # pedido por el guion: el dibujo pulido lo respeta (planos.js)
             if e.get("sello"): sc["texts"].append({"id": uid(), "text": e["sello"], "style": "badge", "anim": "pop", "start": 0.4, "y": 0.3, "sfx": "impacto"})
             if e.get("risa") is True: e = {**e, "risas": True}   # 30/11/2026 (v7): `risa:true` marca el golpe que de verdad remata; el motor solo suena en las escenas marcadas
             sc["golpe"] = e["e"]   # 04/12/2026: tipo de golpe → intensidad de la risa (remate > giro > resto) y reacción dibujada
@@ -477,7 +486,7 @@ async def main():
             corto_sc = copy.deepcopy([x for sc in gs + elegidas + rem + cie for x in [sc, *del_otro(sc)]])
             for k, sc in enumerate(corto_sc): sc["transition"] = "none" if k == 0 else ("flash" if sc.get("transition") == "flash" else "none")
             spec_c = {"version": 1, "format": "9:16", "fps": 30, "music": musica_final(n, ep), "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": True, "size": 0.07},
-                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), "dibujo": DIBUJO, **ab}
+                      "brand": {"watermark": True, "watermarkPos": "right", "progress": True}, "sfx": {"enabled": True, "volume": 0.6}, "scenes": corto_sc, "aspecto_nene": ASPECTO_NENE(ep), "dibujo": DIBUJO, **DECORADOS, **ab}
             json.dump(spec_c, open(f"{OUT}/{n}_corto.json", "w"), ensure_ascii=False)
             print(n, "corto:", len(corto_sc), "escenas, ~%.1f s (límite %.1f; con --final la duración real la fija el audio)" % (base, LIM_CORTO))
         else:
@@ -488,6 +497,7 @@ async def main():
                 **({"capitulo": ep["capitulo"], "titulo_capitulo": ep["titulo_capitulo"]} if ep.get("capitulo") is not None and str(ep.get("titulo_capitulo") or "").strip() else {})}   # 30/11/2026: título de capítulo (engine.js chapterOf)
         spec.update(ab)
         spec["dibujo"] = DIBUJO
+        spec.update(DECORADOS)
         spec["aspecto_nene"] = ASPECTO_NENE(ep)   # 23/12/2026: el Nene se arregla poco a poco por Rosa
         json.dump(spec, open(f"{OUT}/{n}.json", "w"), ensure_ascii=False); print(n, len(scenes), "escenas", f"· Neo ElevenLabs: {ELEVEN_CHARS} caracteres (renderizar con --final)" if NEO_ELEVEN else "· Neo con voz de respaldo (NEO_VOZ)")
 

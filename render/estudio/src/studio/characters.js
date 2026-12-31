@@ -11,6 +11,7 @@ const INK = "#161824";
 // 30/12/2026: "nuevo" = dibujo definitivo (dibujo2.js); "clasico" = el anterior (interruptor: equipo/control/dibujo.json). El Laboratorio (c.nuevo) usa el clásico.
 let DIBUJO = "nuevo";
 // 31/12/2026, EN PRUEBA: "pulido" y "animado" (dibujo3.js), solo para muestras; sin pedirlos expresamente no se usan.
+export const dibujoPro = () => DIBUJO === "pulido" || DIBUJO === "animado";
 export function configurarDibujo(v) { DIBUJO = ["clasico", "pulido", "animado"].includes(v) ? v : "nuevo"; }
 const esPro = (c) => (DIBUJO === "pulido" || DIBUJO === "animado") && c.kind === "human" && !c.nuevo;
 const esDefinitivo = (c) => DIBUJO === "nuevo" && c.kind === "human" && !c.nuevo;
@@ -989,13 +990,15 @@ function drawCharacterBase(ctx, who, o) {
     giro: o.giro || 0,
     merch: !!o.merch,
     flip: !!o.flip,
+    // solo dibujo pulido/animado: emoción de quien habla, tiempo dentro de la escena y con quién está
+    emo: o.emo || "", habla: !!o.habla, lt: o.lt ?? 9, social: o.social || "", mira: o.mira ?? 0,
     // cabeza: postura de la emoción + deriva lenta + asentimiento al hablar (movimiento secundario, va con retraso respecto al tronco)
     melenaSway: Math.sin(t * 2.1 + seed) * 1.4 + (bal.sway * 90) - bal.rebote * 1.2 + talk * Math.sin(t * 4.6) * 0.9, // pelo largo: oscila con el balanceo, el rebote y el gesto al hablar
     headRot: pose.head + Math.sin(t * 1.3 + seed) * 0.02 + talk * Math.sin(t * 3.3 + seed * 2) * (0.018 + 0.03 * open) - bal.sway * 0.8,
   };
   ctx.save();
   ctx.translate(o.x, o.y);
-  if (o.flip) { ctx.scale(-1, 1); st.lookX = -st.lookX; }
+  if (o.flip) { ctx.scale(-1, 1); st.lookX = -st.lookX; st.mira = -st.mira; }
   ctx.lineJoin = "round";
   if (esPro(c)) {   // muestras: dibujo pulido o animado, con su propio cuerpo, sombra y teléfono
     const cp = c.scruffy && st.nene >= 1 ? { ...c, shirt: CAMISETA_NENE[st.nene] } : c;
@@ -1057,7 +1060,7 @@ export function drawReaccion(ctx, who, o) {
   if (!c || c.kind !== "human" || !(o.gota > 0 || o.ira > 0 || o.susto > 0)) return;
   const h = o.h, lado = o.flip ? -1 : 1, t = o.t || 0;
   const anim = DIBUJO === "animado" && esPro(c), d = esDefinitivo(c) || esPro(c);
-  const cx = o.x, cy = o.y - h * (anim ? 0.66 : esPro(c) ? 0.73 : d ? 0.81 : 0.755), R = h * (anim ? 0.14 : d ? 0.095 : 0.145);      // centro y radio aproximados de la cabeza
+  const cx = o.x, cy = o.y - h * (anim ? 0.66 : esPro(c) ? 0.785 : d ? 0.81 : 0.755), R = h * (anim ? 0.14 : esPro(c) ? 0.115 : d ? 0.1 : 0.145);      // centro y radio aproximados de la cabeza
   ctx.save();
   ctx.lineJoin = "round"; ctx.lineCap = "round";
   if (o.gota > 0) {                                           // gota de sudor: resbala por la sien del lado contrario a la mirada

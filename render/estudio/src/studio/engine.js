@@ -2,7 +2,9 @@
 import { isSet3d, precargarDecorado3d, esNoche3d, falloDecorado3d } from "./decorados3d.js";
 import { FONT, LOGO_URL, PALETTE, RADIO, PISTA } from "./brand";
 import { formaBoca, formaDeApertura, risaSilenciada, reaccion } from "./animacion.js";
-import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA } from "./characters";
+import { drawCharacter, drawSet, drawForeground, drawNombreTag, drawReaccion, drawCabra, ADORNOS_CABRA, dibujoPro } from "./characters";
+import { planoEn, presentes, ENCUADRES, CIMA_PERSONAJE } from "./planos.js";
+import { tieneDecoradoLinea, dibujarDecoradoLinea } from "./sets3.js";
 import { voiceEnvelope } from "./audio";
 import { drawAtrezo } from "./atrezo.js";
 
@@ -701,7 +703,7 @@ function talkLevel(scene, lt) {
 }
 
 // Escena con decorado ilustrado, personajes y plano de cámara.
-function drawStage(ctx, item, lt, W, H, cache, absT) {
+function drawStage(ctx, item, lt, W, H, cache, absT, spec) {
   const { scene, dur, index } = item;
   const bg = scene.background || {};
   const chars = scene.characters || [];
@@ -724,8 +726,25 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   const focusY = feetY - ch * (cuerpo ? 0.5 : zoom > 1.4 ? 0.72 : 0.55);
   const push = 1 + 0.035 * easeInOut(clamp(lt / Math.max(dur, 0.1)));
   const s = zoom * push;
+  // DIBUJO PULIDO: planos propios (planos.js). El fondo se acerca menos que los personajes (profundidad).
+  const pro = dibujoPro() && !!spec;
+  let PL = null, gente = null;
+  if (pro) {
+    const i = (spec.scenes || []).indexOf(scene), p = planoEn(spec, i, lt), e = ENCUADRES[p.plano];
+    gente = presentes(spec, i);
+    const xDe = (c) => (chars.length === 1 ? 0.5 : chars.length === 2 ? (c.x ?? 0.5) < 0.5 ? 0.31 : 0.69 : c.x ?? 0.5);
+    const foco = chars.find((c) => c.who === p.foco);
+    const fx = (foco ? xDe(foco) : chars.length ? chars.reduce((a, c) => a + xDe(c), 0) / chars.length : 0.5) * W;
+    const z = e.z * push, zb = (1 + (e.z - 1) * 0.42) * push;
+    const cima = feetY - ch * CIMA_PERSONAJE * (foco?.scale || 1);
+    PL = { plano: p.plano, xDe, z, zb, subs: e.subs,
+      tx: clamp(W / 2 - fx * z, W - W * z, 0), ty: e.cima == null ? clamp(H * 0.62 - H * 0.62 * z, H - H * z, 0) : H * (e.cima + (i === 0 ? 0.035 : 0)) - cima * z,   // en el arranque, sitio para el título
+      bx: clamp(W / 2 - fx * zb, W - W * zb, 0), by: clamp(H * 0.4 - H * 0.42 * zb, H - H * zb, 0) };
+    scene._subsY = PL.subs;
+  }
   ctx.save();
-  if (s > 1.001) {
+  if (pro) { ctx.translate(PL.bx, PL.by); ctx.scale(PL.zb, PL.zb); }
+  else if (s > 1.001) {
     const tx = clamp(W / 2 - focusX * s, W - W * s, 0);
     let ty = clamp(H * (vertical ? 0.42 : 0.5) - focusY * s, H - H * s, 0);
     if (cuerpo) ty = Math.min(ty, H * (CUERPO_SUBS_Y - 0.06) - feetY * s); // los pies siempre dentro del cuadro y sobre los subtítulos
@@ -734,7 +753,14 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
   }
   // 25/12/2026: si la foto del decorado no cargó, se pinta el decorado de dibujo equivalente (`bg.respaldo`).
   const set = bg.respaldo && isSet3d(bg.set) && falloDecorado3d(bg.set, esNoche3d(bg)) ? bg.respaldo : bg.set;
-  drawSet(ctx, set || "oficina", W, H, absT, { night: isSet3d(set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
+  const linea = pro && spec.decorados !== "foto" && tieneDecoradoLinea(set);
+  if (linea) dibujarDecoradoLinea(ctx, set, W, H, esNoche3d(bg));
+  else drawSet(ctx, set || "oficina", W, H, absT, { night: isSet3d(set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
+  if (pro) {
+    if (!linea) drawForeground(ctx, set || "oficina", W, H);
+    ctx.restore(); ctx.save();
+    ctx.translate(PL.tx, PL.ty); ctx.scale(PL.z, PL.z);
+  }
   const open = mouthOpen(scene, lt, cache);
   const forma = mouthForma(scene, lt);
   const talk = talkLevel(scene, lt);
@@ -747,9 +773,10 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     const isSpk = c.who === speakerId;
     // `anim` = {t0, t1, x1}: el personaje se desplaza en horizontal de c.x a x1 entre t0 y t1 (p. ej. el padre se aleja con la mano en el pecho)
     const mv = c.anim ? easeInOut(clamp((lt - c.anim.t0) / Math.max(0.1, c.anim.t1 - c.anim.t0))) : 0;
-    const xNow = c.anim ? (c.x ?? 0.5) + (c.anim.x1 - (c.x ?? 0.5)) * mv : (c.x ?? 0.5);
+    const x0 = pro ? PL.xDe(c) : c.x ?? 0.5;
+    const xNow = c.anim ? x0 + (c.anim.x1 - (c.x ?? 0.5)) * mv : x0;
     const andando = c.anim && mv > 0.001 && mv < 0.999;
-    const enter = c.enter === false ? 1 : backOut(clamp(lt / 0.45));
+    const enter = pro || c.enter === false ? 1 : backOut(clamp(lt / 0.45));
     const look = isSpk ? (chars.length > 1 ? Math.sign((chars.find((o) => o.who !== c.who)?.x ?? 0.5) - (c.x ?? 0.5)) * 0.6 : 0) : speaker ? Math.sign(speaker.x - (c.x ?? 0.5)) : 0;
     // 04/12/2026: reacción exagerada en los golpes (animacion.js reaccion): aditiva y gobernada por emo/golpe/risa del guion
     const cx0 = xNow * W, cy0 = feetY + (index === 0 || c.enter ? (1 - enter) * ch * (index === 0 && !c.enter ? 0.2 : 0.6) : 0) - (andando ? Math.abs(Math.sin(absT * 8)) * ch * 0.012 : 0), chh = ch * (c.scale || 1);
@@ -760,7 +787,12 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
       x: cx0,
       y: cy0,
       h: chh,
-      expr: c.expr || "neutral",
+      expr: pro && scene.respuesta_a && lt > dur * 0.5 ? "sorprendido" : c.expr || "neutral",   // la cara cambia al oír el golpe
+      ...(pro ? {
+        emo: isSpk ? scene.emo : "", habla: isSpk, lt,
+        social: c.who === "jambo" && gente.has("rosa") ? "nervioso" : c.who === "rosa" && gente.has("jambo") ? "disimula" : "",
+        mira: chars.length > 1 ? Math.sign(PL.xDe(chars.find((o) => o.who !== c.who)) - PL.xDe(c)) : (c.x ?? 0.5) > 0.5 ? -1 : 1,
+      } : {}),
       open: isSpk ? open : 0,
       talking: isSpk && open > 0.05,
       forma: isSpk ? forma : null,
@@ -782,10 +814,11 @@ function drawStage(ctx, item, lt, W, H, cache, absT) {
     const cb = scene.cabra, dir = cb.dir === -1 ? -1 : 1, dur = Math.max(0.3, Number(cb.dur) || 3), p = (lt - (Number(cb.t0) || 0)) / dur;
     if (p > -0.001 && p < 1.001) {
       const h = H * 0.23, x = W * (dir === 1 ? -0.16 + 1.32 * p : 1.16 - 1.32 * p);
+      if (pro) { ctx.restore(); ctx.save(); }   // en plano corto la cabra cruza por delante, en espacio de pantalla
       drawCabra(ctx, x, H * (cb.y ?? 0.80), h, absT * 1.6, dir, cb.adorno || ADORNOS_CABRA[Math.abs(Math.round((Number(cb.t0) || 0) * 10) + (scene.id | 0) + Math.round(dur * 7)) % ADORNOS_CABRA.length]);
     }
   }
-  drawForeground(ctx, set || "oficina", W, H);
+  if (!pro) drawForeground(ctx, set || "oficina", W, H);
   ctx.restore();
   drawAtrezo(ctx, scene, lt, W, H, absT); // atrezo del capítulo (campo «atrezo» del guion); sin él no pinta nada
   // Etiqueta con nombre y apellido, breve al entrar: en espacio de pantalla, FUERA del
@@ -843,16 +876,17 @@ function drawChapterTitle(ctx, c, lt, dur, W, H) {
 function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   const { scene, dur } = item;
   if (scene.kind === "intro") { drawIntro(ctx, lt, dur, W, H, cache); return; }
-  if (scene.background?.type === "set") drawStage(ctx, item, lt, W, H, cache, absT);
+  if (scene.background?.type === "set") drawStage(ctx, item, lt, W, H, cache, absT, spec);
   else drawBackground(ctx, scene, lt, dur, W, H, cache, absT);
   if (scene.kind === "outro") drawOutro(ctx, scene, lt, W, H, cache);
-  drawOverlays(ctx, scene.overlays, lt, W, H);
+  const limpio = dibujoPro() && scene.background?.type === "set";
+  if (!limpio) drawOverlays(ctx, scene.overlays, lt, W, H);
   const cap = chapterOf(item, spec); if (cap) drawChapterTitle(ctx, cap, lt, dur, W, H);
   const sinRisa = risaSilenciada(spec, scene); // sin risa:true no se pinta ni suena la risa
   const marca = scene.kind === "outro" ? null : cajaMarca(W, H, spec.brand);
   (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H, marca); });
-  drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
-  drawSubtitles(ctx, scene, lt, W, H, spec.subtitles);
+  if (!limpio) drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
+  drawSubtitles(ctx, scene, lt, W, H, limpio && scene._subsY ? { ...spec.subtitles, y: scene._subsY } : spec.subtitles);
 }
 
 export class Renderer {
