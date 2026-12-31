@@ -67,9 +67,24 @@ class Texto(unittest.TestCase):
         escena = {"h": "jambo", "v": "Dame algo, por mis hijos.", "emo": "normal"}
         with mock.patch.dict(os.environ, {"ELEVEN_VOZ_NUEVA": "N"}):
             s = RE.voice_spec("jambo", escena, cfg, cl)
-        self.assertEqual((s["voiceId"], s["speed"], s["stability"]), ("N", 1.0, 0.45))
+        self.assertEqual((s["voiceId"], s["model"]), ("N", RE.NENE_BASES[RE.NENE_OPCION]["modelo"]))
         self.assertNotIn("break", s["text"])
         self.assertNotIn("miz", s["text"])
+
+    def test_el_nene_cambia_con_rosa_delante_sin_cambiar_palabras(self):
+        for op in RE.NENE_BASES:
+            for emo in list(RE.NENE_CALLE) + ["rara", None]:
+                e = {"h": "jambo", "v": "Y tú, aquí conmigo. Sublime.", "emo": emo}
+                calle, rosa = RE.voz_nene(e, e["v"], False, op), RE.voz_nene(e, e["v"], True, op)
+                self.assertNotEqual(calle, rosa)
+                self.assertGreater(rosa["stability"], calle["stability"])
+                self.assertLess(rosa["speed"], calle["speed"])
+                for v in (calle, rosa):
+                    limpio = __import__("re").sub(r"\[[^\]]*\]", "", v["text"])
+                    self.assertEqual(len(limpio.split()), len(e["v"].split()))
+        ep = {"escenas": [{"h": "jambo", "v": "a"}, {"h": "rosa", "v": "b"}, {"h": "jambo", "v": "c", "cast": ["jambo", "felipe"]}]}
+        self.assertEqual([RE.con_rosa(ep, 0), RE.con_rosa(ep, 2)], [True, False])
+        self.assertFalse(RE.con_rosa({"escenas": [{"h": "jambo", "v": "a"}]}, 0))
 
     def test_ceceo_solo_en_el_pintas_y_display_intacto(self):
         cl = RE.claras_de(EP_OK)

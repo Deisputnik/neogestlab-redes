@@ -192,13 +192,74 @@ def voz_de(quien, c=None):
     return v.get("id") if isinstance(v, dict) else v
 
 
-def voice_spec(quien, escena, c, claras):
+# 31/12/2026 (orden del dueño tras oír la muestra del 687: «dale más expresión a la voz del Nene, está muy muerta; cuando está con Rosa, cambia»).
+# La voz nueva del Nene actúa: cada emoción cambia la interpretación (etiquetas), la estabilidad, el estilo, el ritmo y la puntuación, con DOS REGISTROS:
+# «calle» (el Nene de siempre) y «rosa» (Rosa en escena: más suave, algo nervioso, queriendo quedar bien). Tres opciones para que el dueño elija de oído
+# (herramientas/audicion_nene.py); NENE_OPCION es la que usa la cadena.
+NENE_OPCION = 2
+# estabilidad, estilo y velocidad base por registro; `delta` por emoción (estabilidad, estilo, velocidad)
+NENE_BASES = {
+    1: {"modelo": "eleven_multilingual_v2", "etiquetas": False, "calle": (0.30, 0.55, 1.08), "rosa": (0.42, 0.40, 0.96)},
+    2: {"modelo": "eleven_v4", "etiquetas": True, "calle": (0.35, 0.50, 1.05), "rosa": (0.45, 0.35, 0.97)},
+    3: {"modelo": "eleven_v4", "etiquetas": True, "calle": (0.18, 0.70, 1.10), "rosa": (0.28, 0.50, 0.95)},
+}
+NENE_DELTA = {"grita": (-0.10, 0.20, 0.06), "enfado": (-0.08, 0.15, 0.05), "sorpresa": (-0.07, 0.12, 0.04), "chulea": (-0.03, 0.08, 0.0),
+              "ironia": (0.08, 0.0, -0.06), "susurra": (0.08, -0.10, -0.08), "seco": (0.15, -0.20, 0.0), "dolido": (-0.02, 0.10, -0.07),
+              "cansado": (0.10, -0.05, -0.09), "miedo": (-0.08, 0.10, 0.04), "llora": (-0.08, 0.15, -0.08), "rie": (-0.08, 0.15, 0.03), "pregunta": (-0.02, 0.05, 0.0)}
+NENE_CALLE = {"normal": "cheeky street talk, lively", "chulea": "cocky, swaggering, smirking", "grita": "shouting, agitated", "enfado": "angry, indignant",
+              "sorpresa": "startled, voice rising", "ironia": "sarcastic, mocking", "susurra": "whispering like selling something dodgy", "seco": "deadpan, quick",
+              "dolido": "hurt, whining", "cansado": "weary, sighing", "miedo": "scared, stammering", "llora": "tearful", "rie": "laughing", "pregunta": "sly, curious"}
+NENE_ROSA = {"normal": "softly, a bit nervous, trying to impress", "chulea": "softly, showing off but nervous", "grita": "shouting, then flustered",
+             "enfado": "upset but holding back", "sorpresa": "flustered, startled", "ironia": "gentle irony, shy smile", "susurra": "whispering tenderly, shy",
+             "seco": "quietly, caught out, embarrassed", "dolido": "wounded, soft voice", "cansado": "soft, sighing", "miedo": "nervous, stammering",
+             "llora": "voice breaking", "rie": "nervous laugh", "pregunta": "softly, hopeful"}
+
+
+def con_rosa(ep, i):
+    """True si en la réplica `i` Rosa está delante: habla en el capítulo (o sale en el reparto de la escena) y esa escena no la deja fuera con `cast`."""
+    escenas = (ep or {}).get("escenas") or []
+    e = escenas[i] if 0 <= i < len(escenas) else {}
+    cast = e.get("cast")
+    if cast:
+        return "rosa" in cast
+    return any(x.get("h") == "rosa" or "rosa" in (x.get("cast") or []) for x in escenas)
+
+
+def _actuar(texto, emo, registro):
+    """Puntuación que se oye (nunca cambia palabras: subtítulos y control de audio comparan palabra a palabra)."""
+    t = re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip()
+    if emo in ("grita", "enfado", "sorpresa") and t.endswith(".") and not t.endswith(("..", "...")):
+        t = "¡" + t[:-1].lstrip("¡") + "!"
+    if registro == "rosa" or emo in ("susurra", "dolido", "cansado"):
+        t = re.sub(r"(?<![.…])\.\s+(?=\S)", "… ", t)   # duda: pausa larga entre frases
+    return t
+
+
+def voz_nene(escena, texto, rosa=False, opcion=None):
+    """{text, model, stability, style, speed} de una réplica del Nene con la voz nueva."""
+    o = NENE_BASES[opcion or NENE_OPCION]
+    registro = "rosa" if rosa else "calle"
+    emo = str(escena.get("emo") or "normal").lower()
+    emo = emo if emo in NENE_CALLE else "normal"
+    st, es, ve = o[registro]
+    d = NENE_DELTA.get(emo, (0.0, 0.0, 0.0))
+    lim = lambda v, a, b: round(min(max(v, a), b), 2)
+    t = _actuar(texto, emo, registro)
+    if o["etiquetas"]:
+        t = f"[{(NENE_ROSA if rosa else NENE_CALLE)[emo]}] {t}"
+    return {"text": t, "model": o["modelo"], "stability": lim(st + d[0], 0.1, 0.8), "style": lim(es + d[1], 0.0, 0.9), "speed": lim(ve + d[2], 0.85, 1.18)}
+
+
+def voice_spec(quien, escena, c, claras, rosa=False):
     """Bloque `voice` de una escena del spec para `quien` (ElevenLabs, igual que el de Neo: render/estudio/scripts/eleven_neo.mjs lo genera con caché por hash).
     `display` = texto del guion para los subtítulos (el TTS del Pintas lleva ceceo)."""
     nueva = bool(voz_nueva_en_uso(quien, c))
     a = ajustes_voz(quien, escena.get("emo"), nueva)
     texto, modelo = texto_tts(quien, escena, claras, nueva), MODELO
     etiqueta = etiqueta_grito(escena)
+    if nueva and quien == "jambo":   # la voz nueva del Nene actúa y tiene dos registros (con Rosa / calle)
+        v = voz_nene(escena, texto, rosa)
+        texto, modelo, a, etiqueta = v["text"], v["model"], v, None
     if etiqueta:   # 19/12/2026 (orden del dueño: «cuando discuten tienen que alzar la voz, gritar»): con multilingual_v2 los ajustes no llegan a gritar
         texto, modelo = f"{etiqueta} " + re.sub(r"\s*<break[^>]*/>\s*", " ", texto).strip(), MODELO_GRITO
         a = {**a, "stability": min(a["stability"], 0.25), "style": max(a["style"], 0.7)}   # más suelto = grito más bestia

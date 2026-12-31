@@ -334,7 +334,7 @@ async def main():
                 # Sin audio local: eleven_neo.mjs (pregenerar_neo.mjs / render.mjs --final) genera la voz con caché por hash y pone la duración real (durationAuto).
                 neo_eleven = True   # mismo tratamiento de duración que Neo
                 if "_claras" not in ep: ep["_claras"] = RE.claras_de(ep)
-                voice = RE.voice_spec(e["h"], e, RE_CFG, ep["_claras"]); txt = voice["text"]; dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
+                voice = RE.voice_spec(e["h"], e, RE_CFG, ep["_claras"], RE.con_rosa(ep, i)); txt = voice["text"]; dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)
             elif neo_eleven:
                 # Sin audio local: render.mjs --final genera la voz con el secreto de la app y pone la duración real (durationAuto).
                 txt = e["v"].replace("*", ""); dur = len(txt) / 15 + 0.05; words = []; ELEVEN_CHARS += len(txt)

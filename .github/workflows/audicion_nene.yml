@@ -1,0 +1,51 @@
+name: Audición de la voz del Nene (3 opciones)
+
+# 31/12/2026 (orden del dueño: más expresión en la voz del Nene, y que cambie cuando está con Rosa). Manual; no publica nada. Sube el audio a la release «audicion-nene».
+on:
+  workflow_dispatch:
+
+permissions: { contents: write }
+concurrency: { group: audicion-nene, cancel-in-progress: false }
+
+jobs:
+  audicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env: { GH_TOKEN: "${{ github.token }}", ELEVEN_KEY_A: "${{ secrets.ELEVENLABS_API_KEY }}", ELEVEN_KEY_B: "${{ secrets.ELEVENLABS_API_KEY_2 }}", ELEVEN_KEY_C: "${{ secrets.ELEVENLABS_API_KEY_3 }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Elegir cuenta de ElevenLabs
+        run: python3 herramientas/elegir_eleven.py
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet faster-whisper num2words edge-tts numpy
+      - name: Generar las 3 opciones
+        run: python3 herramientas/audicion_nene.py /tmp/audicion
+      - name: Subir a la release «audicion-nene»
+        run: |
+          gh release view audicion-nene >/dev/null 2>&1 || gh release create audicion-nene -t audicion-nene -n "Audición de la voz del Nene. No se publica en redes."
+          gh release upload audicion-nene /tmp/audicion/opcion*.mp3 /tmp/audicion/audicion_voz_nene.* --clobber
+      - name: Guardar el contador de gasto en main
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "audicion-nene"; git config user.email "actions@users.noreply.github.com"
+          cp equipo/control/eleven_gasto.json /tmp/eleven_gasto.json
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin main || { sleep $((5 * i)); continue; }
+            git reset -q --hard origin/main
+            python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, 'herramientas')
+          import aplicar_claves_render as A
+          nuevo = json.load(open('/tmp/eleven_gasto.json')); actual = json.load(open('equipo/control/eleven_gasto.json'))
+          json.dump(A.mezclar_contador(actual, nuevo), open('equipo/control/eleven_gasto.json', 'w'), indent=1); open('equipo/control/eleven_gasto.json', 'a').write('\n')
+          PY
+            git add equipo/control/eleven_gasto.json
+            if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+            git commit -qm "Audición de la voz del Nene: gasto [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((5 * i))
+          done
+          echo "::error::No se pudo actualizar main con la tabla y el contador"; exit 1
