@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-31 01:30 UTC",
+ "hora_utc": "2026-12-31 01:46 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 1 min (mínimo 20))",
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 17 min (mínimo 25))",
+  "R4 ciclo.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -113,7 +113,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 2,
-   "horas_para_salir": 19.0,
+   "horas_para_salir": 18.7,
    "motivo": "Control de audio no aprobado (control_audio.json): error en la alocución/transcripción de la frase 'Ahora sale tu primo.",
    "regla": "ninguna"
   },
@@ -122,8 +122,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 33.0,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "horas_para_salir": 32.7,
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -131,8 +131,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 43.0,
-   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
+   "horas_para_salir": 42.7,
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -140,8 +140,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 67.0,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 66.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -149,8 +149,8 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 91.0,
-   "motivo": "renderizada hace 0.3 h sin calidad.json vigente",
+   "horas_para_salir": 90.7,
+   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -158,34 +158,16 @@
    "tipo": "sin_nota",
    "rol": "Calidad",
    "urgencia": 1,
-   "horas_para_salir": 115.0,
-   "motivo": "renderizada hace 0.2 h sin calidad.json vigente",
+   "horas_para_salir": 114.7,
+   "motivo": "renderizada hace 0.4 h sin calidad.json vigente",
    "regla": "R2"
-  },
-  {
-   "pieza": "700_jambo_baja_del_telefono",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 139.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
   },
   {
    "pieza": "705_jambo_curso_de_hipnosis",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 187.0,
-   "motivo": "esperando al ciclo (descarga del vídeo externo)",
-   "regla": "R4"
-  },
-  {
-   "pieza": "695_jambo_dejado_en_visto",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 211.0,
+   "horas_para_salir": 186.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -194,7 +176,7 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 235.0,
+   "horas_para_salir": 234.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   },
@@ -203,19 +185,19 @@
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 0,
-   "horas_para_salir": 283.0,
+   "horas_para_salir": 282.7,
    "motivo": "esperando al ciclo (descarga del vídeo externo)",
    "regla": "R4"
   }
  ],
  "piezas": {
-  "paradas": 11,
+  "paradas": 9,
   "por_tipo": {
    "rechazada": 1,
    "sin_nota": 5,
-   "sin_render": 5
+   "sin_render": 3
   },
-  "con_accion_auto": 10,
+  "con_accion_auto": 8,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -224,7 +206,7 @@
   "aprobadas": 10
  },
  "cola": {
-  "neo_futuros": 7,
+  "neo_futuros": 6,
   "guiones_pendientes": 0,
   "montadas": []
  },
