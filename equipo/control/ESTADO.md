@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 22:56 UTC · semáforo: VERDE · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 22:57 UTC · semáforo: ÁMBAR · reserva: OK (9 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| (ninguna) | | | | |
+| 707_jambo_hipnosis_reloj | sin_nota | Calidad | -0.0 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
