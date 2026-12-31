@@ -1,0 +1,30 @@
+{
+  "aprobado": true,
+  "nota": 94,
+  "motivos": [],
+  "como_arreglarlo": "",
+  "comentario": "Excelente episodio en formato HISTORIA (39,6 s). La primera frase ('¿Tu padre también mira tu ubicación?') habla al espectador de tú en el segundo cero sin saludos, con cara y ojos de Rosa totalmente despejados. La trama escala orgánicamente y el remate del Nene revelando que el padre ya era su cliente cierra la historia de forma brillante. Audio perfecto (-14,85 LUFS, pico -1,34 dBFS) y cierre con la insignia oficial 2026.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Joder, Nene, me has puesto en el bingo! - Perdona, es mi ubicación favorita.",
+      "mecanismo": "desvergüenza con respuesta absurda"
+    },
+    {
+      "frase": "¿Tú no te estabas muriendo, coño? - Porque estoy yo, hija, y no estás.",
+      "mecanismo": "verdad que nadie quería oír / pillado en la mentira"
+    },
+    {
+      "frase": "Tranquila, es cliente: su ubicación sigue en la cama.",
+      "mecanismo": "el que saca tajada y le da la vuelta a la premisa inicial"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase habla directamente al espectador de tú desde el primer fotograma sin preámbulos y plantea la situación del control de ubicación paterno que desencadena la historia."
+  },
+  "fecha": "2026-12-31T00:19:50Z",
+  "revisor": "Calidad (Gemini respaldo)",
+  "respaldo": {
+    "modelo": "gemini-3.6-flash"
+  }
+}
