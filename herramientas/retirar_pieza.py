@@ -203,7 +203,9 @@ def main():
     redes["tiktok"] = tiktok(nombre, borrar)
     if any(not d.get("retirado") for d in redes.values()):
         res["permisos_tokens"] = permisos()
-    res["retirada"] = {"cuando": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "solo_comprobacion": not borrar, "redes": redes}
+    # una comprobación posterior no pisa el registro de la retirada
+    res["retirada" if borrar else "comprobacion_posterior"] = {"cuando": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                                             "solo_comprobacion": not borrar, "redes": redes}
     with open(ruta, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
     destino = os.path.join(RAIZ, "retirados", nombre)
