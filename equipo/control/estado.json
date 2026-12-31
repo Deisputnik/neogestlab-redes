@@ -1,11 +1,11 @@
 {
- "hora_utc": "2026-12-31 02:04 UTC",
+ "hora_utc": "2026-12-31 02:07 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 14 min (mínimo 25))",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 3 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -123,7 +123,7 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 66.4,
-   "motivo": "renderizada hace 0.9 h sin calidad.json vigente",
+   "motivo": "renderizada hace 1.0 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -141,7 +141,7 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 114.4,
-   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.8 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -168,8 +168,8 @@
    "rol": "Supervisor",
    "urgencia": 0,
    "horas_para_salir": 186.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   }
  ],
  "piezas": {
@@ -187,7 +187,7 @@
   "aprobadas": 11
  },
  "cola": {
-  "neo_futuros": 5,
+  "neo_futuros": 6,
   "guiones_pendientes": 0,
   "montadas": []
  },
