@@ -1,109 +1,170 @@
 {
- "set": "cocina3d",
- "hora": 19,
- "_bucle": true,
- "_historia": true,
- "_guion_v11": true,
- "generado": "2026-12-31T18:28:26Z",
- "slug": "taper_alquiler_bucle",
- "protagonista": "jambo",
- "capitulo": 225,
- "titulo_capitulo": "El táper",
- "titulo_fijo": "CUANDO NO DEVUELVES EL TÁPER",
- "juego": "El Nene no devuelve el táper a Concha y encima intenta cobrarle una suscripción por él",
- "premisa_una_frase": "Concha quiere recuperar su táper y el Nene se lo ofrece como una suscripción de dos euros al mes",
- "giro": "Concha le cobra las croquetas con su misma tarifa",
- "resumen": "El Nene cobra por un táper ajeno y Concha le devuelve la jugada cobrándole las croquetas",
- "moraleja": "Alquiló una fiambrera ajena y ahora paga por cenar.",
- "bucle": "Tras el dato del táper vuelve la pregunta de si tú los devuelves",
- "fuente_sabias": {
-  "dato": "El recipiente de plástico hermético lleva el nombre de su inventor, Earl Tupper",
-  "fuente": "Lemelson-MIT, «Earl Tupper»",
-  "url": "https://lemelson.mit.edu/resources/earl-tupper"
- },
- "comentario": "¿Cuántos táperes ajenos tienes en casa?",
- "escenas": [
-  {
-   "e": "gancho",
-   "h": "jambo",
-   "emo": "ironia",
-   "t": "¿Tú devuelves los táperes? Mira lo que hago yo.",
-   "p": [
-    "jambo"
-   ],
-   "plano": "primerplano"
+  "set": "cocina3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "generado": "2026-12-31T18:28:26Z",
+  "slug": "taper_alquiler_bucle",
+  "protagonista": "jambo",
+  "capitulo": 225,
+  "titulo_capitulo": "El táper",
+  "titulo_fijo": "CUANDO NO DEVUELVES EL TÁPER",
+  "juego": "El Nene no devuelve el táper a Concha y encima intenta cobrarle una suscripción por él",
+  "premisa_una_frase": "Concha quiere recuperar su táper y el Nene se lo ofrece como una suscripción de dos euros al mes",
+  "giro": "Concha le cobra las croquetas con su misma tarifa",
+  "resumen": "El Nene cobra por un táper ajeno y Concha le devuelve la jugada cobrándole las croquetas",
+  "moraleja": "Alquiló una fiambrera ajena y ahora paga por cenar.",
+  "bucle": "Tras el dato del táper vuelve la pregunta de si tú los devuelves",
+  "fuente_sabias": {
+    "dato": "El recipiente de plástico hermético lleva el nombre de su inventor, Earl Tupper",
+    "fuente": "Lemelson-MIT, «Earl Tupper»",
+    "url": "https://lemelson.mit.edu/resources/earl-tupper"
   },
-  {
-   "e": "gag",
-   "h": "conchaqueton",
-   "emo": "cansado",
-   "t": "Hijo, devuélveme mi táper, coño.",
-   "p": [
-    "conchaqueton",
-    "jambo"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "chulea",
-   "t": "Precio de amigo, señora: dos euros al mes y lo sigue usando.",
-   "p": [
-    "jambo",
-    "conchaqueton"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "conchaqueton",
-   "emo": "seco",
-   "t": "Vale. Hoy he hecho croquetas. Para ti no hay.",
-   "p": [
-    "conchaqueton",
-    "jambo"
-   ],
-   "risa": true
-  },
-  {
-   "e": "gag",
-   "h": "jambo",
-   "emo": "triste",
-   "t": "Señora, que no ceno desde ayer.",
-   "p": [
-    "jambo",
-    "conchaqueton"
-   ]
-  },
-  {
-   "e": "gag",
-   "h": "conchaqueton",
-   "emo": "chulea",
-   "t": "Plan básico, hijo: dos euros la croqueta.",
-   "p": [
-    "conchaqueton",
-    "jambo"
-   ],
-   "giro": true,
-   "risa": true
-  },
-  {
-   "e": "moraleja",
-   "h": "neo",
-   "emo": "seco",
-   "t": "Alquiló una fiambrera ajena y ahora paga por cenar.",
-   "p": [
-    "neo"
-   ]
-  },
-  {
-   "e": "absurdo",
-   "h": "jambo",
-   "emo": "susurra",
-   "t": "¿Sabías que el táper se llama así por un señor apellidado Tupper?",
-   "p": [
-    "jambo"
-   ],
-   "plano": "primerplano"
+  "comentario": "¿Cuántos táperes ajenos tienes en casa?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú devuelves los táperes? Mira lo que hago yo.",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Hijo, devuélveme mi táper, coño.",
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Precio de amigo, señora: dos euros al mes y lo sigue usando.",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "seco",
+      "t": "Vale. Hoy he hecho croquetas. Para ti no hay.",
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ],
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "triste",
+      "t": "Señora, que no ceno desde ayer.",
+      "p": [
+        "jambo",
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "chulea",
+      "t": "Plan básico, hijo: dos euros la croqueta.",
+      "p": [
+        "conchaqueton",
+        "jambo"
+      ],
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Alquiló una fiambrera ajena y ahora paga por cenar.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que el táper se llama así por un señor apellidado Tupper?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "f8f14b0f83c88bce",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Un joven intenta cobrarle a una mujer por devolverle su propio táper. La mujer responde negándole la comida y cobrándole por cada croqueta.",
+        "quiere": "El Nene quiere quedarse con el táper ajeno y sacar beneficio, mientras que Concha quiere recuperar su propiedad.",
+        "impide": "La actitud oportunista del Nene es frenada por la astucia de Concha, que convierte el táper en un negocio de pago por uso.",
+        "acaba": "El Nene intenta desviar la atención con un dato curioso sobre el origen de la palabra táper tras ser humillado por el robot.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 7,
+        "golpe": "La ironía de que el Nene, que pretendía sacar dinero por el táper, termina teniendo que pagar por su propia comida.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Nene intenta cobrarle un alquiler a Concha por usar su propio táper. Concha le devuelve la jugada cobrándole a él un precio por cada croqueta que quiera cenar.",
+        "quiere": "El Nene quiere sacarle dinero a Concha alquilándole su propio táper.",
+        "impide": "Concha le niega la cena gratis y le aplica su misma lógica comercial.",
+        "acaba": "El Nene termina teniendo que pagar un 'plan básico' de dos euros por croqueta para poder cenar.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "Concha le devuelve la jugada usando su jerga comercial ('plan básico') para cobrarle a dos euros la croqueta.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Un joven intenta cobrarle a una mujer por el uso de su propio táper. La mujer responde negándole la comida y cobrándole por cada croqueta.",
+        "quiere": "El Nene quiere obtener comida gratis o dinero por los táperes, y Concha quiere recuperar su táper o vengarse.",
+        "impide": "La actitud egoísta de ambos y el intercambio de condiciones absurdas.",
+        "acaba": "El Nene intenta desviar el tema con un dato curioso tras haber perdido la negociación.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La mujer utiliza la misma lógica de 'precio de amigo' y suscripciones del chico para cobrarle individualmente por cada croqueta.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "golpe": {
+      "golpe_replica": 7,
+      "golpe": "La ironía de que el Nene, que pretendía sacar dinero por el táper, termina teniendo que pagar por su propia comida."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Un joven intenta cobrarle a una mujer por devolverle su propio táper. La mujer responde negándole la comida y cobrándole por cada croqueta.",
+      "quiere": "El Nene quiere quedarse con el táper ajeno y sacar beneficio, mientras que Concha quiere recuperar su propiedad.",
+      "impide": "La actitud oportunista del Nene es frenada por la astucia de Concha, que convierte el táper en un negocio de pago por uso.",
+      "acaba": "El Nene intenta desviar la atención con un dato curioso sobre el origen de la palabra táper tras ser humillado por el robot."
+    },
+    "fecha": "2026-12-31T18:52:56Z"
   }
- ]
 }

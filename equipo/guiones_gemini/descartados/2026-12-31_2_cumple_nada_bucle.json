@@ -1,0 +1,182 @@
+{
+  "set": "salon3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "generado": "2026-12-31T18:35:26Z",
+  "slug": "cumple_nada_bucle",
+  "protagonista": "felipe",
+  "capitulo": 234,
+  "titulo_capitulo": "El regalo",
+  "titulo_fijo": "CUANDO DICES QUE NO QUIERES NADA",
+  "juego": "Vanesa dice que no quiere nada por su cumpleaños y Felipe le regala un día sin hacer nada",
+  "premisa_una_frase": "Vanesa dice que no quiere nada por su cumpleaños esperando un regalazo y Felipe le da un día sin tareas",
+  "giro": "Vanesa decide cumplir años todos los días",
+  "resumen": "Vanesa se enfada por no tener regalo, descubre que Felipe ha hecho las tareas y decide que sea siempre su cumpleaños",
+  "moraleja": "Regaló un día libre y firmó cadena perpetua de plancha.",
+  "bucle": "Tras el dato de la canción vuelve la pregunta de si dices que no quieres nada",
+  "fuente_sabias": {
+    "dato": "Hasta 2016 Warner cobraba derechos en Estados Unidos por usar la canción Cumpleaños feliz en grabaciones y películas",
+    "fuente": "ClickOnDetroit, resolución del juez sobre Happy Birthday",
+    "url": "https://www.clickondetroit.com/news/2016/06/28/happy-birthday-song-becomes-public-domain-judge-rules"
+  },
+  "comentario": "¿Qué dices tú cuando no quieres nada?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Oye, jefa, ¿tú dices «nada» esperando un regalazo?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "seco",
+      "t": "Felipe, por mi cumple no quiero nada. Y punto.",
+      "p": [
+        "novia",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Perdona, perdona… Lo vi en Tok Tok. Hecho.",
+      "p": [
+        "felipe",
+        "novia"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "grita",
+      "t": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "triste",
+      "t": "Perdona: hoy tú nada. Planché yo.",
+      "p": [
+        "felipe",
+        "novia"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "chulea",
+      "t": "Felipe, a partir de hoy es mi cumple cada día.",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Regaló un día libre y firmó cadena perpetua de plancha.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "Secretito: ¿sabías que hasta 2016 «Cumpleaños feliz» en el cine se pagaba?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_coherencia": {
+    "aprobado": false,
+    "motivos": [
+      "lectura 1: depende de algo no visto: ['Lo vi en Tok Tok']",
+      "lectura 2: depende de algo no visto: ['Lo vi en Tok Tok']",
+      "lectura 3: depende de algo no visto: ['Lo vi en Tok Tok']",
+      "con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su arquetipo: Felipe es inseguro y seguidor de tendencias, Vanesa es autoritaria y directa, y Jambo utiliza su labia callejera para manipular la situación."
+    ],
+    "avisos": [],
+    "huella": "b2beb6f95cf51cc5",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Felipe intenta interpretar el deseo de su novia sobre no querer regalos, pero termina comprometiéndose a planchar siempre. La situación escala cuando ella decide que será su cumpleaños todos los días para mantener el beneficio.",
+        "quiere": "La novia quiere evitar la plancha y Felipe quiere evitar un conflicto por su cumpleaños.",
+        "impide": "La interpretación literal de Felipe sobre 'no querer nada' y la posterior exigencia de ella.",
+        "acaba": "La novia sentencia que será su cumpleaños a diario, obligando a Felipe a planchar indefinidamente.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [
+          "Lo vi en Tok Tok"
+        ],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La novia convierte una excepción puntual en una regla permanente y abusiva para el protagonista.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Felipe intenta interpretar el deseo de no recibir nada de su novia para su cumpleaños regalándole el trabajo de planchar. Ella aprovecha la situación para establecer que su cumpleaños será todos los días, condenando a Felipe a planchar siempre.",
+        "quiere": "La novia de Felipe quiere que él entienda que su petición de 'no querer nada' es una indirecta para recibir un regalo, mientras Felipe intenta ser literal.",
+        "impide": "La comunicación ambigua de la novia y la interpretación literal de Felipe.",
+        "acaba": "La novia declara que su cumpleaños es diario, obligando a Felipe a planchar permanentemente.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [
+          "Lo vi en Tok Tok"
+        ],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La novia convierte una excepción de un día en una obligación perpetua para Felipe tras su intento de quedar bien.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Felipe intenta interpretar el deseo de su novia sobre no querer regalos, pero termina comprometiéndose a planchar siempre. La situación escala cuando ella decide que su cumpleaños será todos los días para mantener el beneficio.",
+        "quiere": "El Nene quiere saber si la novia usa la psicología inversa y Felipe intenta cumplir con la expectativa de 'nada'.",
+        "impide": "La insistencia de la novia en recibir un regalo a pesar de haber dicho lo contrario.",
+        "acaba": "La novia aprovecha la confusión de Felipe para convertir su cumpleaños en un evento diario y perpetuar la tarea de planchar de él.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [
+          "Lo vi en Tok Tok"
+        ],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La ironía de que la novia transforma una supuesta negativa de regalo en una servidumbre permanente para Felipe.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "golpe": {
+      "golpe_replica": 6,
+      "golpe": "La novia convierte una excepción puntual en una regla permanente y abusiva para el protagonista."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Felipe intenta interpretar el deseo de su novia sobre no querer regalos, pero termina comprometiéndose a planchar siempre. La situación escala cuando ella decide que será su cumpleaños todos los días para mantener el beneficio.",
+      "quiere": "La novia quiere evitar la plancha y Felipe quiere evitar un conflicto por su cumpleaños.",
+      "impide": "La interpretación literal de Felipe sobre 'no querer nada' y la posterior exigencia de ella.",
+      "acaba": "La novia sentencia que será su cumpleaños a diario, obligando a Felipe a planchar indefinidamente."
+    },
+    "fecha": "2026-12-31T18:55:10Z"
+  },
+  "_motivo_descarte": "coherencia: lectura 1: depende de algo no visto: ['Lo vi en Tok Tok'] | lectura 2: depende de algo no visto: ['Lo vi en Tok Tok'] | lectura 3: depende de algo no visto: ['Lo vi en Tok Tok'] | con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su arquetipo: Felipe es inseguro y seguidor de tendencias, Vanesa es autoritaria y directa, y Jambo utiliza su labia callejera para manipular la situación."
+}
