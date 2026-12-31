@@ -1,12 +1,11 @@
 {
- "hora_utc": "2026-12-31 01:49 UTC",
+ "hora_utc": "2026-12-31 01:50 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 20 min (mínimo 25))",
-  "R4 ciclo.yml: no se lanza (la última se lanzó hace 4 min (mínimo 20))",
-  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R4 ciclo.yml: no se lanza (la última se lanzó hace 5 min (mínimo 20))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: ya hay 8 rehechos en cola (objetivo 8)"
  ],
@@ -115,8 +114,8 @@
    "rol": "Supervisor",
    "urgencia": 2,
    "horas_para_salir": 18.7,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
+   "motivo": "esperando al ciclo (descarga del vídeo externo)",
+   "regla": "R4"
   },
   {
    "pieza": "688_sabias_que_pildoras_de_tomate",
@@ -151,7 +150,7 @@
    "rol": "Calidad",
    "urgencia": 1,
    "horas_para_salir": 90.7,
-   "motivo": "renderizada hace 0.6 h sin calidad.json vigente",
+   "motivo": "renderizada hace 0.7 h sin calidad.json vigente",
    "regla": "R2"
   },
   {
@@ -224,7 +223,7 @@
   "aprobadas": 11
  },
  "cola": {
-  "neo_futuros": 4,
+  "neo_futuros": 5,
   "guiones_pendientes": 0,
   "montadas": []
  },
