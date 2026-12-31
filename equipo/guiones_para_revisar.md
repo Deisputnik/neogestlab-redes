@@ -2,6 +2,169 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:19 UTC · texto a165674e23c780e6
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar una multa a un vecino por romper un ascensor. El vecino se niega a pagar y le cobra al inspector por abrirle la puerta.",
+  "quiere": "El Inspector quiere cobrar una multa y el Nene quiere evitar pagar.",
+  "impide": "La actitud evasiva y la picaresca del Nene.",
+  "acaba": "El Nene le cobra al inspector por abrir la puerta y luego menciona un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "¿Tú pagarías por subir en ascensor? Mis vecinos sí."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle final sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar una multa a un vecino por romper un ascensor. El vecino se niega a pagar y le cobra al inspector por abrirle la puerta.",
+  "quiere": "El Inspector quiere cobrar una multa y el Nene quiere evitar pagar.",
+  "impide": "La actitud evasiva y la picaresca del Nene.",
+  "acaba": "El Nene le cobra al inspector por abrir la puerta y luego menciona un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "¿Tú pagarías por subir en ascensor? Mis vecinos sí."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle final sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar una multa a un vecino por romper un ascensor. El vecino se niega a pagar y le cobra al inspector por abrirle la puerta.",
+  "quiere": "El Inspector quiere cobrar una multa y el Nene quiere evitar pagar.",
+  "impide": "La actitud evasiva y la picaresca del Nene.",
+  "acaba": "El Nene le cobra al inspector por abrir la puerta y luego menciona un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "¿Tú pagarías por subir en ascensor? Mis vecinos sí."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al cobrador por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle final sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:19 UTC · texto 62e6d2176eb05c74
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (0 de 3): La estructura refleja la personalidad de Concha como alguien que consulta sus problemas, Felipe como el ingenuo que sigue consejos de redes y Jambo como el estafador que ofrece soluciones creativas y callejeras.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar varios métodos absurdos, decide poner el contrato a nombre de su gato.",
+  "quiere": "Concha quiere cancelar su contrato de telefonía.",
+  "impide": "La compañía telefónica, que sigue cobrándole incluso si fallece o cambia de titular.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda ahora recaerá sobre el animal.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La compañía: los muertos también pagan."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la burocracia telefónica es tan implacable que ni siquiera un gato puede escapar de sus cobros.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la deuda del gato que no está en la descripción original del autor."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar varios métodos absurdos, decide poner el contrato a nombre de su gato.",
+  "quiere": "Concha quiere cancelar su contrato de telefonía.",
+  "impide": "La compañía telefónica, que sigue cobrándole incluso si fallece o cambia de titular.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda ahora recaerá sobre el animal.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La compañía: los muertos también pagan."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la burocracia telefónica es tan implacable que ni siquiera un gato puede escapar de sus cobros.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la deuda del gato que no está en la descripción original del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta desesperadamente dar de baja su línea telefónica sin éxito. Tras probar varios métodos absurdos, decide poner el contrato a nombre de su gato.",
+  "quiere": "Concha quiere cancelar su contrato de telefonía.",
+  "impide": "La compañía telefónica, que sigue cobrándole incluso si fallece o cambia de titular.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero Neo advierte que la deuda ahora recaerá sobre el animal.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La compañía: los muertos también pagan."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la burocracia telefónica es tan implacable que ni siquiera un gato puede escapar de sus cobros.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle sobre la deuda del gato que no está en la descripción original del autor."
+ }
+}
+```
+
 ## Controles · `ubicacion_bingo_bucle` · 31/12/2026 19:11 UTC · texto 58484531e293eca9
 Resultado: RECHAZADO  
 
