@@ -1,18 +1,15 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 02:38 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2026-12-31 02:42 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 705_jambo_curso_de_hipnosis | sin_nota | Calidad | 17.9 | R2 |
-| 686_jambo_salir_del_grupo_familiar | sin_nota | Calidad | 41.9 | R2 |
-| 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 113.9 | R2 |
-| 691_jambo_foto_con_filtro | sin_nota | Calidad | 137.9 | R2 |
-| 700_jambo_baja_del_telefono | sin_nota | Calidad | 161.9 | R2 |
-| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 185.9 | R2 |
-| 695_jambo_dejado_en_visto | sin_nota | Calidad | 209.9 | R2 |
-| 706_jambo_no_quiero_nada | sin_nota | Calidad | 233.9 | R2 |
-| 698_jambo_permiso_para_la_cana | sin_nota | Calidad | 281.9 | R2 |
+| 691_jambo_foto_con_filtro | sin_nota | Calidad | 137.8 | R2 |
+| 700_jambo_baja_del_telefono | sin_nota | Calidad | 161.8 | R2 |
+| 693_jambo_escondido_tras_la_puerta | sin_nota | Calidad | 185.8 | R2 |
+| 695_jambo_dejado_en_visto | sin_nota | Calidad | 209.8 | R2 |
+| 706_jambo_no_quiero_nada | sin_nota | Calidad | 233.8 | R2 |
+| 698_jambo_permiso_para_la_cana | sin_nota | Calidad | 281.8 | R2 |
 
 ## Acciones de esta pasada
 - (ninguna)
