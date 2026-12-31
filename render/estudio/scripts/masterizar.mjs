@@ -5,7 +5,7 @@
 // comando ya fija la frecuencia de salida; ese filtro repetido hacía fallar el máster en este sandbox
 // y afectó a 7 de 9 piezas de un lote reciente, que hubo que arreglar a mano).
 import { execSync } from "node:child_process";
-import { statSync, renameSync } from "node:fs";
+import { statSync, renameSync, unlinkSync } from "node:fs";
 
 export function ffmpegBin() {
   for (const c of ["ffmpeg", "/tmp/ffmpeg"]) {
@@ -43,10 +43,20 @@ export function masterizar(entrada, salida, maxMB = 19) {
   }
   // 31/12/2026: con voces más expresivas (susurros y gritos) una sola pasada de loudnorm puede quedarse fuera (687: −15,1 LUFS y Calidad lo rechazó).
   // Se corrige la ganancia del audio ya masterizado (sin tocar el vídeo) hasta quedar a menos de 0,7 LU de −14.
-  for (let i = 0; i < 2 && (Math.abs(m.lufs + 14) > 0.7 || m.pico > -1.2); i++) {
-    execSync(`${ff} -v error -y -i ${salida} -c:v copy -af "volume=${(-14 - m.lufs).toFixed(2)}dB,alimiter=limit=${[0.708, 0.562][i]}:attack=2:release=40:level=disabled" -c:a aac -b:a 192k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
-    renameSync(`${salida}.tmp.mp4`, salida);
-    m = { ...medir(ff, salida), MB: m.MB };
+  // La ganancia se aplica siempre sobre el mismo primer máster (no se encadenan recodificaciones). El limitador solo baja si el pico se pasa,
+  // y la ganancia compensa lo que el limitador resta (705: bajando solo el techo el volumen caía a −15,6 LUFS).
+  if (Math.abs(m.lufs + 14) > 0.7 || m.pico > -1.2) {
+    execSync(`cp ${salida} ${salida}.base.mp4`);
+    let ganancia = -14 - m.lufs, lim = 0.75;
+    for (let i = 0; i < 4; i++) {
+      execSync(`${ff} -v error -y -i ${salida}.base.mp4 -c:v copy -af "volume=${ganancia.toFixed(2)}dB,alimiter=limit=${lim.toFixed(3)}:attack=2:release=40:level=disabled" -c:a aac -b:a 192k -ar 48000 -movflags +faststart ${salida}.tmp.mp4`);
+      renameSync(`${salida}.tmp.mp4`, salida);
+      m = { ...medir(ff, salida), MB: m.MB };
+      if (Math.abs(m.lufs + 14) <= 0.7 && m.pico <= -1.2) break;
+      if (m.pico > -1.2) lim -= 0.08;
+      ganancia += -14 - m.lufs;
+    }
+    unlinkSync(`${salida}.base.mp4`);
   }
   return m;
 }
