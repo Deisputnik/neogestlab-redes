@@ -9,7 +9,7 @@ on:
         description: "rutas de guiones separadas por espacios"
         required: true
       modo:
-        description: "probar (normal) | transicion (tres lecturas + cierre de Neo, para capítulos ya grabados)"
+        description: "probar (normal) | transicion (capítulos ya grabados) | lecturas (tres lecturas sin canon, solo informa)"
         default: probar
 
 permissions: { contents: write }

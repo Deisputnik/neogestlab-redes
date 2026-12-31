@@ -336,10 +336,11 @@ Responde SOLO un objeto JSON: {{"respeta_canon": true/false, "fallos": ["qué re
 "avisos_sutileza": ["alguien dice con palabras la relación o el motivo, o hay tonteo con el padre mirando"]}}"""
 
 
-def evaluar_bucle(ep, preguntar=None):
+def evaluar_bucle(ep, preguntar=None, sin_canon=False):
+    """sin_canon=True solo para informar (modo «lecturas»): qué entienden las tres lecturas de un guion que el canon ya ha rechazado."""
     import canon
-    fallos, avisos = canon.errores(ep), canon.avisos(ep)
-    if not fallos:
+    fallos, avisos = ([], []) if sin_canon else (canon.errores(ep), canon.avisos(ep))
+    if not fallos and not sin_canon:
         c = _json_de((preguntar or _gemini())(prompt_canon(ep)))
         if c.get("respeta_canon") is False:
             fallos = [f"canon (crítico): {x}" for x in c.get("fallos") or ["no respeta la serie"]]
@@ -503,6 +504,12 @@ entregues ni uses nada que no esté; cuéntalo como algo que pasó o que está e
 """ + ("\n## Últimos devueltos (no repitas el fallo)\n" + "\n".join(fallos[-3:]) + "\n" if fallos else "")
 
 
+def solo_lecturas(ep, _=None):
+    v = evaluar_bucle(ep, sin_canon=True)
+    v["lectura"] = {f"lectura_{n}": {k: l.get(k) for k in ("historia_en_dos_frases", "se_entiende", "golpe_funciona", "explicacion")} for n, l in enumerate(v["lecturas"], 1)}
+    return v
+
+
 def probar(salida, rutas, preguntar=None, juez=None):
     """Informe sobre guiones ya hechos. No mueve ni cambia nada."""
     preguntar = preguntar or _gemini()
@@ -540,6 +547,8 @@ def main(argv):
         return 0
     if argv[:1] == ["transicion"] and len(argv) > 2:
         return probar(argv[1], argv[2:], juez=evaluar_transicion)
+    if argv[:1] == ["lecturas"] and len(argv) > 2:
+        return probar(argv[1], argv[2:], juez=solo_lecturas)
     if argv[:1] == ["probar"] and len(argv) > 2:
         return probar(argv[1], argv[2:])
     print(__doc__)
