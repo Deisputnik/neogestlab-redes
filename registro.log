@@ -1,23 +1,3 @@
-        "reason": "ACCES
-2026-12-28 22:10  comentario con resumen falló (rosendo:i0yPHqESCxo):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
-2026-12-28 23:10  comentario con resumen falló (rosendo:9hTpdS_4th8):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
-2026-12-29 01:48  rec573_rn_gimnasio_socio_del_mes: publicando…
-2026-12-29 01:48  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
-2026-12-29 01:49  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
 2026-12-29 01:50  subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta con video_url
 2026-12-29 01:51  rec573_rn_gimnasio_socio_del_mes: YouTube publicado https://youtube.com/shorts/2wUiZog9E2U
 2026-12-29 01:52  rec573_rn_gimnasio_socio_del_mes: Facebook publicado https://www.facebook.com/reel/944512252006975
@@ -598,3 +578,23 @@
 2026-12-31 12:14  comentario con resumen publicado: instagram:17934530892181015
 2026-12-31 12:14  comentario con resumen publicado: youtube:gfcqMBuoXyY
 2026-12-31 13:10  705_jambo_curso_de_hipnosis: RELEVO — aprobada adelantada al hueco 13:40 (sale 2026-12-31T13:52:14+01:00; original 2027-01-07T21:30:00+01:00)
+2026-12-31 14:11  705_jambo_curso_de_hipnosis: publicando…
+2026-12-31 14:12  705_jambo_curso_de_hipnosis: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
+2026-12-31 14:12  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
+2026-12-31 14:13  705_jambo_curso_de_hipnosis: YouTube publicado https://youtube.com/shorts/DxqYvIIV_T8
+2026-12-31 14:14  705_jambo_curso_de_hipnosis: Facebook publicado https://www.facebook.com/reel/1713547350452098
+2026-12-31 14:15  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
+2026-12-31 14:15  historia: subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se prueba por URL
+2026-12-31 14:17  historia de Instagram publicada (17915818626670846)
+2026-12-31 14:17  705_jambo_curso_de_hipnosis: publicado https://www.instagram.com/reel/DhnTq-1PCxm/
+2026-12-31 14:17  comentario con resumen publicado: instagram:18122388482275015
+2026-12-31 14:17  comentario con resumen publicado: youtube:DxqYvIIV_T8
+2026-12-31 14:17  comentario con resumen publicado: tiktok:6b364646ba06088e24ebe704
+2026-12-31 14:17  comentario con resumen falló (rosendo:bo-0jAsv1-4):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
