@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 00:12 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2026-12-31 00:13 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -8,7 +8,7 @@
 | 687_jambo_padre_sigue_tu_ubicacion | sin_render | Supervisor | 44.3 | R7 |
 
 ## Acciones de esta pasada
-- 2026-12-31T00:12:50Z · R8 · lanzar guionista_gemini.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2026-12-30T11:46:16Z · R10 · lanzar aprendizaje.yml · lanzado
