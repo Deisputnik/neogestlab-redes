@@ -2,6 +2,169 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `derrama_peaje_puerta_bucle` · 31/12/2026 19:28 UTC · texto 4e792b2a2e2a7cb9
+Resultado: RECHAZADO  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar a sus vecinos por usar el ascensor, pero al romperlo, un inspector viene a multarlo. El hombre intenta evadir el pago cobrándole al inspector por abrir la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar pagar y ganar dinero.",
+  "impide": "La actitud evasiva y oportunista del Nene.",
+  "acaba": "El Nene intenta cobrarle al inspector por abrir la puerta, seguido de un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La multa de noventa euros por romper el ascensor se asume como un hecho sin ver el acto de rotura."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al inspector por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un dato curioso sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar a sus vecinos por usar el ascensor, pero al romperlo, un inspector viene a multarlo. El hombre intenta evadir el pago cobrándole al inspector por abrir la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar pagar y ganar dinero.",
+  "impide": "La actitud evasiva y oportunista del Nene.",
+  "acaba": "El Nene intenta cobrarle al inspector por abrir la puerta, seguido de un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La multa de noventa euros por romper el ascensor se asume como un hecho sin ver el acto de rotura."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al inspector por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un dato curioso sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta cobrar a sus vecinos por usar el ascensor, pero al romperlo, un inspector viene a multarlo. El hombre intenta evadir el pago cobrándole al inspector por abrir la puerta.",
+  "quiere": "El inspector quiere cobrar una multa y el Nene quiere evitar pagar y ganar dinero.",
+  "impide": "La actitud evasiva y oportunista del Nene.",
+  "acaba": "El Nene intenta cobrarle al inspector por abrir la puerta, seguido de un dato curioso sobre ascensores.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "La multa de noventa euros por romper el ascensor se asume como un hecho sin ver el acto de rotura."
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 6,
+  "golpe": "El Nene le da la vuelta a la situación cobrándole al inspector por el servicio de abrir la puerta.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un dato curioso sobre ascensores que no estaba en la descripción original del autor."
+ }
+}
+```
+
+## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:28 UTC · texto 2f15ebafa05d5130
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su esencia: Felipe es el ingenuo que cita redes sociales, Concha es la señora dramática que habla con sus objetos y Jambo es el buscavidas con labia callejera.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica sin éxito tras recibir consejos absurdos de Felipe. Finalmente, decide poner el contrato a nombre de su gato para intentar librarse de la compañía.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio y le exige seguir pagando incluso después de fallecer.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero un robot llamado Neo advierte que la deuda persistirá.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la compañía no me da la baja"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle falso sobre un robot llamado Neo que no aparece en la descripción original."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica sin éxito tras recibir consejos absurdos de Felipe. Finalmente, decide poner el contrato a nombre de su gato para intentar librarse de la compañía.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio y le exige seguir pagando incluso después de fallecer.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero un robot llamado Neo advierte que la deuda persistirá.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la compañía no me da la baja"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle falso sobre un robot llamado Neo que no aparece en la descripción original."
+ }
+}
+```
+
+Lectura 3, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Concha intenta dar de baja su línea telefónica sin éxito tras recibir consejos absurdos de Felipe. Finalmente, decide poner el contrato a nombre de su gato para intentar librarse de la compañía.",
+  "quiere": "Concha quiere dar de baja su línea telefónica.",
+  "impide": "La compañía telefónica no le permite cancelar el servicio y le exige seguir pagando incluso después de fallecer.",
+  "acaba": "Concha pone el contrato a nombre de su gato, pero un robot llamado Neo advierte que la deuda persistirá.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "la compañía no me da la baja"
+  ],
+  "neo_sale_de_la_historia": true,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que ni siquiera siendo un gato o estando muerto se puede escapar de la burocracia de la compañía telefónica.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade un detalle falso sobre un robot llamado Neo que no aparece en la descripción original."
+ }
+}
+```
+
 ## Controles · `baja_telefono_ramon_bucle` · 31/12/2026 19:25 UTC · texto 91cee9bf4456b64e
 Resultado: RECHAZADO  
 Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Cada personaje mantiene su esencia: Felipe es el ingenuo que sigue consejos de redes, Concha es la señora dramática que habla con sus objetos y Jambo es el buscavidas con labia que ofrece soluciones creativas.  
