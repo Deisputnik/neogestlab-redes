@@ -24,7 +24,7 @@
     "media_id": "17915818626670846"
   },
   "retirada": {
-    "cuando": "2026-12-31T14:01:20Z",
+    "cuando": "2026-12-31T14:03:01Z",
     "solo_comprobacion": false,
     "redes": {
       "instagram_reel": {
@@ -32,7 +32,7 @@
         "id": "18122388482275015",
         "antes_existia": true,
         "pedido_ok": false,
-        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZJx8I2aBgcI-tlm_F9MnlH\"}}",
+        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Afl4v_D5I5TAuOhTcsBlSxy\"}} | con el token de la página: Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avdcizm4YpTcF6bPqFLq8s2\"}}",
         "retirado": false,
         "comprobacion": "SIGUE existiendo",
         "detalle": "{'id': '18122388482275015'}"
@@ -42,7 +42,7 @@
         "id": "17915818626670846",
         "antes_existia": true,
         "pedido_ok": false,
-        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHQ9W0ev8Fwb70pccBSJWw-\"}}",
+        "respuesta": "Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AteoHNBjt36U1g9Oqjs4H9Y\"}} | con el token de la página: Instagram HTTP 400: {\"error\":{\"message\":\"(#10) Insufficient permissions to access this data\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWze6EvV-YFoGRAqZWwhKIh\"}}",
         "retirado": false,
         "comprobacion": "SIGUE existiendo",
         "detalle": "{'id': '17915818626670846'}"
@@ -52,17 +52,15 @@
         "id": "DxqYvIIV_T8",
         "pedido_ok": true,
         "respuesta": "privado pedido",
-        "retirado": false,
-        "comprobacion": "estado en YouTube: public"
+        "retirado": true,
+        "comprobacion": "estado en YouTube: private"
       },
       "facebook_reel": {
         "accion": "borrar",
         "id": "1713547350452098",
-        "antes_existia": true,
-        "pedido_ok": true,
-        "respuesta": {
-          "success": true
-        },
+        "antes_existia": false,
+        "pedido_ok": false,
+        "respuesta": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '1713547350452098' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\"",
         "retirado": true,
         "comprobacion": "la red ya no lo devuelve",
         "detalle": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '1713547350452098' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/d"
@@ -70,12 +68,25 @@
       "facebook_historia": {
         "accion": "borrar",
         "id": "1441252204750491",
-        "antes_existia": false,
-        "pedido_ok": false,
-        "respuesta": "Facebook HTTP 400: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '1441252204750491' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\"",
+        "antes": {
+          "post_id": "1441252204750491",
+          "status": "published",
+          "creation_time": "1798722845",
+          "media_type": "video",
+          "url": "https://facebook.com/stories/122108806347536765/UzpfSVNDOjE0NDEyNTIyMTgwODM4MjM=/?view_single=1",
+          "media_id": "2544083302750833"
+        },
+        "intentos": [
+          {
+            "id": "2544083302750833",
+            "ok": true,
+            "respuesta": {
+              "success": true
+            }
+          }
+        ],
         "retirado": true,
-        "comprobacion": "la red ya no lo devuelve",
-        "detalle": "Facebook HTTP 400: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (id)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A7Az7F2rKLNZUlO8e3LTOKM\"}}"
+        "comprobacion": "no está en la lista de historias de la página"
       },
       "tiktok": {
         "accion": "nada",
@@ -83,5 +94,37 @@
         "comprobacion": "no se había mandado a TikTok; la pieza apartada ya no se manda"
       }
     }
+  },
+  "permisos_tokens": {
+    "PAGE_TOKEN": [
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "instagram_manage_comments",
+      "instagram_manage_insights",
+      "instagram_manage_messages",
+      "pages_manage_engagement",
+      "pages_manage_posts",
+      "pages_read_engagement",
+      "pages_read_user_content",
+      "pages_show_list",
+      "public_profile",
+      "read_insights"
+    ],
+    "FACEBOOK_PAGE_TOKEN": [
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "instagram_manage_comments",
+      "instagram_manage_insights",
+      "instagram_manage_messages",
+      "pages_manage_engagement",
+      "pages_manage_posts",
+      "pages_read_engagement",
+      "pages_read_user_content",
+      "pages_show_list",
+      "public_profile",
+      "read_insights"
+    ]
   }
 }
