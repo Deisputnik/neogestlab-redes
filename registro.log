@@ -5,14 +5,6 @@
       {
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
-2026-12-28 19:56  comentario con resumen falló (rosendo:zRHmnEL3XJw):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
 2026-12-28 19:58  comentario con resumen falló (rosendo:zRHmnEL3XJw):     "reason": "insufficientPermissions"
       }
     ],
@@ -600,3 +592,9 @@
 2026-12-31 03:07  695_jambo_dejado_en_visto: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
 2026-12-31 02:08 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
 2026-12-31 02:15 UTC  AVISO CALIDAD: Anthropic no disponible (modo forzar); evaluando con el respaldo de Gemini
+2026-12-31 03:22  Control de audio: OK; duración 39.6 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 11 palabras, ahora 2)', "voz distinta del guion: faltan ['mio', 'a'], sobran ['nio'] (rehacer esas frases)"]
+2026-12-31 03:22  705_jambo_curso_de_hipnosis: control de audio del vídeo externo: aprobado=True LUFS=-14.6 pico=-1.7
+2026-12-31 03:22  705_jambo_curso_de_hipnosis: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2026-12-31 03:22  Control de audio: OK; duración 42.3 s; avisos: ['el VAD de Whisper omitió voz real; segunda lectura sin VAD (faltaban 7 palabras, ahora 0)']
+2026-12-31 03:22  706_jambo_no_quiero_nada: control de audio del vídeo externo: aprobado=True LUFS=-14.6 pico=-2.7
+2026-12-31 03:23  706_jambo_no_quiero_nada: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
