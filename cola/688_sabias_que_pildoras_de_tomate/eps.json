@@ -1,0 +1,141 @@
+[
+  {
+    "slug": "688_sabias_que_pildoras_de_tomate",
+    "set": "cocina3d",
+    "hora": 14,
+    "moraleja": "Quien promete curarlo todo, solo cura su bolsillo.",
+    "titulo_fijo": "VENDÍAN PÍLDORAS DE TOMATE QUE CURABAN DE TODO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¿Sabías que vendían píldoras de tomate milagrosas?",
+        "t": "¿Sabías que vendían píldoras de tomate milagrosas?",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "El tomate arregla hasta la caldera. Lo vi en Tok Tok.",
+        "t": "El tomate arregla hasta la caldera. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "neo",
+        "v": "Dato: En mil ochocientos treinta, John Cook Bennett promocionó el tomate y vendieron píldoras curalotodo.",
+        "t": "Dato: En mil ochocientos treinta, John Cook Bennett promocionó el tomate y vendieron píldoras curalotodo.",
+        "p": [
+          "neo",
+          "sindy"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "fiesta"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Saqué estos tomates de la basura para hacerme unas.",
+        "t": "Saqué estos tomates de la basura para hacerme unas.",
+        "p": [
+          "felipe",
+          "neo"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "cono_obra"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Si te tragas eso, el milagro es salir del baño.",
+        "t": "Si te tragas eso, el milagro es salir del baño.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "flores"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Confirmado: esas píldoras de tomate no son milagrosas.",
+        "t": "Confirmado: esas píldoras de tomate no son milagrosas.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "Quien promete curarlo todo, solo cura su bolsillo.",
+        "t": "Quien promete curarlo todo, solo cura su bolsillo.",
+        "p": [
+          "neo",
+          "sindy"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "¿Si echo píldoras de tomate al agua, sale gazpacho instantáneo?",
+        "t": "¿Si echo píldoras de tomate al agua, sale gazpacho instantáneo?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "casa_pos": 1,
+    "casa_dur": 0.7
+  }
+]
