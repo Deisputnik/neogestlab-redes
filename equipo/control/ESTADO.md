@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2026-12-31 01:11 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
+Última pasada: 2026-12-31 01:13 UTC · semáforo: ÁMBAR · reserva: OK (10 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -9,10 +9,10 @@
 | 687_jambo_padre_sigue_tu_ubicacion | sin_nota | Calidad | 43.3 | R2 |
 | 689_jambo_taper_con_suscripcion | sin_nota | Calidad | 67.3 | R2 |
 | 699_jambo_gimnasio_por_turnos | sin_nota | Calidad | 91.3 | R2 |
-| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.3 | R7 |
-| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.3 | R7 |
-| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.3 | R7 |
-| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.3 | R7 |
+| 691_jambo_foto_con_filtro | sin_render | Supervisor | 115.3 | R4 |
+| 700_jambo_baja_del_telefono | sin_render | Supervisor | 139.3 | R4 |
+| 693_jambo_escondido_tras_la_puerta | sin_render | Supervisor | 163.3 | R4 |
+| 705_jambo_curso_de_hipnosis | sin_render | Supervisor | 187.3 | R4 |
 | 695_jambo_dejado_en_visto | sin_render | Supervisor | 211.3 | R7 |
 | 706_jambo_no_quiero_nada | sin_render | Supervisor | 235.3 | R7 |
 | 698_jambo_permiso_para_la_cana | sin_render | Supervisor | 283.3 | R7 |
@@ -48,10 +48,10 @@
 - 2026-12-22T06:10:43Z · 671_jambo_zona_bajas_emisiones_portal · 2026-12-22T08:30:00+01:00 -> 2026-12-22T21:30:00+01:00 · sin vídeo: sale en 1.3 h
 
 ## Capacidad de voz de Gemini (hoy / mañana)
-- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 55 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
-- Por clave (libres hoy): clave 1: 20, clave 2: 15, clave 3: 20
+- Hoy (hasta el reinicio de cuota, 2026-12-31 08:00 UTC): 54 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
+- Por clave (libres hoy): clave 1: 20, clave 2: 14, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 82142 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.95 días al ciclo siguiente · caben ≈ 117 capítulos enteros (≈ 8.4 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 80247 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 13.95 días al ciclo siguiente · caben ≈ 114 capítulos enteros (≈ 8.2 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
