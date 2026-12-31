@@ -62,6 +62,20 @@ class Estructura(unittest.TestCase):
         with mock.patch.object(BU, "vetos", return_value={"prueba": "no me gusta"}):
             self.assertEqual(BU.puerta(GUION, ahora), ("veto", "no me gusta"))
 
+    def test_leido_por_el_dueno(self):
+        ahora = dt.datetime(2027, 1, 2, 12, tzinfo=dt.timezone.utc)
+        g = {**GUION, "generado": "2027-01-02T11:00:00Z"}
+        with mock.patch.object(BU, "horas_de_espera", return_value=6.0), mock.patch.object(BU, "vetos", return_value={}):
+            with mock.patch.object(BU, "leidos_por_el_dueno", return_value={g["slug"]: BU.huella_texto(g)}):
+                self.assertEqual(BU.puerta(g, ahora)[0], "ok")          # el dueño ya leyó ESTE texto: no espera
+                otro = {**g, "escenas": [dict(e) for e in g["escenas"]]}
+                otro["escenas"][0]["t"] = str(otro["escenas"][0].get("t", "")) + " cambiado"
+                self.assertEqual(BU.puerta(otro, ahora)[0], "espera")   # una palabra distinta: la lectura ya no vale
+            with mock.patch.object(BU, "leidos_por_el_dueno", return_value={}):
+                self.assertEqual(BU.puerta(g, ahora)[0], "espera")
+        with mock.patch.object(BU, "vetos", return_value={g["slug"]: "no"}), mock.patch.object(BU, "leidos_por_el_dueno", return_value={g["slug"]: BU.huella_texto(g)}):
+            self.assertEqual(BU.puerta(g, ahora)[0], "veto")            # el veto manda sobre la lectura
+
 
 class Filtro(unittest.TestCase):
     BUENA = {"historia_en_dos_frases": "x", "se_entiende": True, "replicas_que_no_se_entienden": [], "depende_de_algo_no_visto": [],

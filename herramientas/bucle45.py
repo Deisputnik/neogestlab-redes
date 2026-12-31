@@ -238,11 +238,27 @@ def horas_de_espera():
     return float(c.get("horas", 6)) if c.get("activo") else 0.0
 
 
+def huella_texto(ep):
+    """Huella del texto exacto de las réplicas (para atar una lectura del dueño a ESE texto y no a otro)."""
+    import hashlib
+    return hashlib.sha256("\n".join(str(e.get("t", "")) for e in (ep.get("escenas") or []) if isinstance(e, dict)).encode("utf-8")).hexdigest()[:16]
+
+
+def leidos_por_el_dueno():
+    """Guiones que el dueño ya leyó y mandó grabar sin esperar (equipo/control/revision_guiones.json -> leidos_por_el_dueno).
+    Cada entrada lleva su frase literal y la huella del texto: si el guion cambia una palabra, la lectura deja de valer."""
+    c = _j(os.path.join(CONTROL, "revision_guiones.json"), {}) or {}
+    return {str(x.get("slug")): str(x.get("huella") or "") for x in (c.get("leidos_por_el_dueno") or []) if isinstance(x, dict)}
+
+
 def puerta(ep, ahora=None):
     """('ok'|'espera'|'veto', motivo) para un guion pendiente antes de grabarlo."""
     v = vetos().get(str(ep.get("slug")))
     if v is not None:
         return "veto", v or "rechazado por el dueño"
+    hl = leidos_por_el_dueno().get(str(ep.get("slug")))
+    if hl and hl == huella_texto(ep):   # 31/12/2026: el dueño ya lo leyó; la espera es para que lo lea, así que no hace falta
+        return "ok", "leído por el dueño"
     h = horas_de_espera()
     if not h:
         return "ok", ""

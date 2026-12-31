@@ -2,5 +2,16 @@
   "_nota": "El dueño lee cada guion antes de grabar (orden del 31/12/2026, unos días). Mientras activo=true: un guion nuevo no se graba hasta «horas» después de escrito, y si está en equipo/control/vetos.json no se graba y vuelve al guionista con el motivo.",
   "activo": true,
   "desde": "2026-12-31",
-  "horas": 6
+  "horas": 6,
+  "leidos_por_el_dueno": [
+    {
+      "slug": "hipnosis_reloj",
+      "huella": "9eed21694c67a686",
+      "pregunta": "¿Quieres que se grabe ya la hipnosis sin esperar las seis horas, o la dejamos para las 02:34 y te la envío mañana por la mañana?",
+      "frase_del_dueno": "Pública ya",
+      "cuando": "2026-12-31, noche (hora de Madrid), en el chat del proyecto",
+      "nota": "El guion final de 71 palabras se le enseñó completo en el mensaje anterior a su respuesta. Vale solo para este texto exacto."
+    }
+  ],
+  "_nota_leidos": "leidos_por_el_dueno: guiones que el dueño ya leyó y mandó grabar sin esperar. Solo se apunta con su frase literal; la huella ata la lectura al texto exacto."
 }
