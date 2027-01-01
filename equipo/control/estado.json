@@ -1,5 +1,5 @@
 {
- "hora_utc": "2027-01-01 17:10 UTC",
+ "hora_utc": "2027-01-01 18:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -103,18 +103,28 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "rec634_rn_sabias_que_velcro_de_perro",
+   "tipo": "aprobada_vencida",
+   "rol": "Supervisor",
+   "urgencia": 3,
+   "horas_para_salir": -1.5,
+   "motivo": "aprobada y con la hora pasada sin publicar",
+   "regla": "ninguna"
+  },
+  {
    "pieza": "716_jambo_cumple_nada_bucle",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 75.3,
+   "horas_para_salir": 74.3,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 2,
   "por_tipo": {
+   "aprobada_vencida": 1,
    "rechazada": 1
   },
   "con_accion_auto": 0,
