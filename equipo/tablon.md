@@ -3079,4 +3079,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2027-01-01 16:10 UTC · Creador (API, piloto texto) · revisadas 1 de 1 piezas rechazadas: 716_jambo_cumple_nada_bucle sin arreglo de texto: Los motivos del rechazo son exclusivamente de render y montaje de vídeo: el empalme del bucle no coincide visualmente (la pose, expresión, gota de sudor y mano del Jambo en el plano final t=32.4-33.35s difieren de la postura de apertura en t=0.3-1.0s). No hay ningún motivo de rechazo relacionado con · Calidad: reevaluar; Creador (Claude Code): sigue siendo quien renderiza de nuevo lo que necesite vídeo
 2027-01-01 16:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (13 al día, 0 sin render todavía) · nada
 
-2027-01-01 16:50 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño
+2027-01-01 16:50 UTC · Comunidad (API) · redactadas 0 respuestas de Facebook/YouTube (10 comentarios tratados), 0 leads nuevos · nada · nada del dueño2027-01-01 17:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
