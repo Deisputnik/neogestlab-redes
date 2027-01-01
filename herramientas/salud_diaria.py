@@ -15,7 +15,7 @@ import urllib.request
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UTC = dt.timezone.utc
-REPOS = ("Deisputnik/neogestlab-redes", "Deisputnik/moneybaby")
+REPOS = ("Deisputnik/neogestlab-redes",)  # moneybaby en pausa desde 01/01/2027 (orden del dueño)
 SALIDA = os.path.join(RAIZ, "equipo", "salud_diaria.md")
 TABLON = os.path.join(RAIZ, "equipo", "tablon.md")
 DIAS, PARADO_H, RETRASO_H = 30, 48, 3
@@ -24,7 +24,7 @@ DATOS = {"datos/aprendizaje.json": r'"generado":\s*"([^"]+)"', "datos/retencion.
          "datos/sin_vistas.json": r'"generado":\s*"([^"]+)"', "estadisticas.json": r'"actualizado":\s*"([^"]+)"',
          "rosendo/estadisticas.json": r'"actualizado":\s*"([^"]+)"', "equipo/formula/estado.json": r'"_ultima":\s*"([^"]+)"',
          "equipo/motor_crecimiento.md": r"datos: (\d{4}-\d\d-\d\d)", "equipo/retencion_semana.md": r"Generado (\d\d/\d\d/\d{4} \d\d:\d\d)"}
-REMOTOS = {"moneybaby: analiticas/ultimo.json": ("https://raw.githubusercontent.com/Deisputnik/moneybaby/main/analiticas/ultimo.json", r'"generado":\s*"([^"]+)"')}
+REMOTOS = {}  # moneybaby en pausa
 CON_CUPO = ("rosendo.yml", "rosendo_estadisticas.yml", "youtube_guardia.yml")
 
 

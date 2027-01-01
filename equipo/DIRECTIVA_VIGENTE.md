@@ -1,6 +1,9 @@
 # DIRECTIVA VIGENTE · redes de Neogest Lab
 Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la contradice, manda esta. Orden: dueño → esta directiva → `equipo/serie_jambo.md` (biblia) → `equipo/roles/*.md` (solo prompts de API). Lo demás son datos, no reglas. Español de España.
 
+## ORDEN DEL DUEÑO 01/01/2027 · Moneybaby PARADO
+- Canal, repo, flujos, tareas y agentes de Moneybaby en pausa: no producir, publicar, revisar su fórmula ni relanzar nada, y no tratar la parada como fallo. No se ha borrado nada. Manda sobre cualquier mención a Moneybaby en este documento o en las tareas.
+
 ## LO QUE MANDA HOY (31/12/2026; si algo de abajo dice otra cosa, está DEROGADO)
 - **Capítulos nuevos de El Jambo** (`herramientas/bucle45.py`, `equipo/control/estructura.json`): menos de 45 s; gancho al espectador de tú en el segundo 1; historia corta con 2 personajes como máximo; moraleja de Neo (visible, dibujo nuevo); «¿Sabías que?» del Nene, cierto y con fuente; bucle (sin fundido, sin logo de cierre, sin silencio). Sin título en pantalla, sin plano de la casa, sin tarjeta de marca; la marca de agua se queda. TikTok recibe el vídeo entero. 45-72 palabras.
 - **CANON antes que nada** (`herramientas/canon.py`, `equipo/guionista_claude/canon.json`, se mantiene a mano; el crítico juzga el sentido):
