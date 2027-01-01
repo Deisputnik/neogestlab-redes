@@ -1,31 +1,12 @@
 {
- "hora_utc": "2027-01-01 09:03 UTC",
+ "hora_utc": "2027-01-01 10:10 UTC",
  "modo": "real",
- "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2027-01-01T09:03:17Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "712_jambo_taper_alquiler_bucle"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2027-01-01T09:03:17Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "716_jambo_cumple_nada_bucle"
-   ],
-   "resultado": "montado"
-  }
- ],
+ "semaforo": "VERDE",
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1087 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1154 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -122,46 +103,22 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [
-  {
-   "pieza": "712_jambo_taper_alquiler_bucle",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 59.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "716_jambo_cumple_nada_bucle",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 0,
-   "horas_para_salir": 83.4,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  }
- ],
+ "atascos": [],
  "piezas": {
-  "paradas": 2,
-  "por_tipo": {
-   "sin_render": 2
-  },
-  "con_accion_auto": 2,
+  "paradas": 0,
+  "por_tipo": {},
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 11
  },
  "cola": {
   "neo_futuros": 4,
   "guiones_pendientes": 2,
-  "montadas": [
-   "712_jambo_taper_alquiler_bucle",
-   "716_jambo_cumple_nada_bucle"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -437,7 +394,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 20,
+    "libres_hoy": 19,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
@@ -467,7 +424,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 60,
+   "peticiones_libres": 59,
    "episodios": 6
   },
   "manana": {
