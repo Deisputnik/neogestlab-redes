@@ -25,25 +25,26 @@ Estructura del Short: gancho (0-3 s) · historia real · la idea · tú hoy · r
 ## Qué dicen las métricas (léelo antes de escribir)
 Castellano e inglés tienen públicos distintos: cada guion usa solo su apartado.
 ### Guiones en castellano
-Base: 78 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 90 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
-PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 1 de 6.
+PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 2 de 6.
 LOS QUE MÁS: «Tira ya esos cables: Diógenes tiró hasta el vaso. Diógenes v» (5,4×) · «El edredón te está ganando (y a Marco Aurelio también). Suen» (5,0×) · «Tu memoria está en el móvil (Platón lo vio venir). La escrit» (2,9×)
-LOS QUE MENOS: «Te están robando la tarde: aviso de Séneca. Guardamos nuestr» (0,12×) · «¿A que no aguantas cinco minutos sin móvil? Toda la desgraci» (0,12×) · «Saludas y ni caso: lo que respondió Sócrates. Saludas y no t» (0,12×)
+LOS QUE MENOS: «Cuatro visitas y te escuece: la pregunta de Confucio. Confuc» (0,12×) · «Te están robando la tarde: aviso de Séneca. Guardamos nuestr» (0,12×) · «¿A que no aguantas cinco minutos sin móvil? Toda la desgraci» (0,12×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
-- acierto: Arrancar interpelando al espectador con un problema físico cotidiano y concreto, como la mudanza del sofá en el vídeo de los contactos.
-- acierto: Usar llamadas de atención agresivas y directas en la primera frase para enganchar inmediatamente, como la apelación al gimnasio en el vídeo del propósito.
-- acierto: Conectar una tensión moderna urgente con la cita filosófica justo tras el gancho inicial, como al frenar el audio en el vídeo del mensaje.
-- error que no hay que repetir: Publicar resúmenes esquemáticos con citas bibliográficas en lugar de un guion narrado, como ocurre en las versiones peor valoradas del propósito de enero.
-- error que no hay que repetir: Enredarse en discusiones internas y reflexiones largas antes de lanzar la enseñanza principal, como se observa en el guion sobre Marco Aurelio y madrugar.
-- idea: Probar aperturas que detengan en seco una acción cotidiana impulsiva mediante una orden directa, imitando el patrón del vídeo de la nota de voz.
-- idea: Introducir la filosofía moral partiendo de dilemas de conveniencia material entre amigos, replicando la estructura del guion de los contactos y el sofá.
+- acierto: Arrancar con un conflicto físico y cotidiano muy claro, como en «El edredón te está ganando», que engancha y se comprende al instante.
+- acierto: Conectar un objeto actual y tangible con una anécdota visual potente, tal como ocurre con los cables en «Tira ya esos cables».
+- acierto: Rematar con un giro emocional reflexivo que transforma la queja inicial, como se muestra en «Ese bar ya no es lo que era».
+- error que no hay que repetir: Empezar con conceptos abstractos y lecciones morales en vez de acciones claras, como sucede en «Te están robando la tarde».
+- error que no hay que repetir: Plantear ganchos confusos o crípticos que dificultan entender la situación a la primera, como en «Cuatro visitas y te escuece».
+- error que no hay que repetir: Abrir con preguntas retóricas que juzgan al espectador sin ofrecer un golpe narrativo, como en «¿A que no aguantas cinco minutos sin móvil?».
+- idea: Abrir con una molestia física inmediata y saltar sin rodeos a la anécdota filosófica, emulando la fórmula de «Feliz con un queso».
+- idea: Cerrar con una reinterpretación personal que descoloque al espectador justo antes de terminar, siguiendo la estructura de «Tu memoria está en el móvil».
 ### Guiones en inglés
-Base: 24 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
+Base: 27 vídeos de los últimos 60 días valorados contra los de su canal en esas fechas. Son datos, no órdenes: mandan las reglas del dueño y el formato.
 HAZ (demostrado): nada todavía.
-PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 0 de 6.
-LOS QUE MÁS: «800 contacts and nobody to carry your couch» (8,0×) · «Plutarch and the friend who agrees with everything you say» (8,0×) · «Nobody complains about their good sense (Descartes)» (6,0×)
-LOS QUE MENOS: «That bar isn't what it used to be (and Heraclitus knows why)» (0,20×) · «Zhuangzi and the butterfly who wasn't sure» (0,20×) · «Few people saw your story? Confucius has a better question» (0,40×)
+PRUEBA EN MARCHA: Con arranque «pulla al espectador» se ve más de lo normal. Al menos 1 de cada 2 guiones nuevos debe llevar arranque «pulla al espectador» (valor interno: pulla al espectador). Van 2 de 6.
+LOS QUE MÁS: «800 contacts and nobody to carry your couch» (8,0×) · «Nobody complains about their good sense (Descartes)» (8,0×) · «Plutarch and the friend who agrees with everything you say» (8,0×)
+LOS QUE MENOS: «Zhuangzi and the butterfly who wasn't sure» (0,18×) · «The guy who tells you his whole life in the checkout line» (0,31×) · «That bar isn't what it used to be (and Heraclitus knows why)» (0,33×)
 AL LEER LOS GUIONES (hipótesis de una IA, sin medir):
 - acierto: Arrancar con una imagen cotidiana hiperconcreta, como en el vídeo del sofá y los contactos, conecta al instante con el espectador.
 - acierto: Usar una orden directa en el primer segundo, como en el vídeo del audio de WhatsApp, frena el avance y da claridad.
