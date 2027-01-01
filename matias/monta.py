@@ -37,7 +37,7 @@ def spec(g, voz, carpeta):
         words = [{"w": p["w"], "s": round(p["a"] - ini, 3), "e": round(p["b"] - ini, 3)} for p in pal]
         textos = [{"id": f"h{n}", "text": t, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.11 + 0.075 * n, "scale": 0.85, "inmediato": True}
                   for n, t in enumerate(g["gancho"])] if k == 0 else []
-        escenas.append({"id": f"s{k}", "duration": dur, "transition": "none", "shot": PLANOS[i], "emo": EMOS[i],
+        escenas.append({"id": f"s{k}", "duration": dur, "transition": "none", "shot": PLANOS[i], "plano": PLANOS[i], "emo": EMOS[i],
                         "background": {"type": "set", "set": "salon3d", "hour": 11, "night": False},
                         "characters": [{"who": "matias", "x": 0.5, "expr": CARAS[i]}], "texts": textos,
                         "voice": {"text": g["frases"][k], "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0}})
