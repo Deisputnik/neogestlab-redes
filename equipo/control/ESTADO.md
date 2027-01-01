@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-01 02:42 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
+Última pasada: 2027-01-01 02:43 UTC · semáforo: ÁMBAR · reserva: OK (8 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -8,11 +8,9 @@
 | 709_jambo_derrama_peaje_puerta_bucle | sin_render | Supervisor | 41.8 | R7 |
 
 ## Acciones de esta pasada
-- 2027-01-01T02:42:09Z · R6 · montar_episodio.py · montado
-- 2027-01-01T02:42:09Z · R6 · montar_episodio.py · montado
+- (ninguna)
 
 ## Últimas 10 acciones
-- 2026-12-31T02:20:42Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-31T06:11:26Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-31T11:10:53Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2026-12-31T11:10:53Z · R10 · lanzar aprendizaje.yml · lanzado
