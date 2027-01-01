@@ -1,9 +1,10 @@
 {
- "hora_utc": "2027-01-01 15:40 UTC",
+ "hora_utc": "2027-01-01 15:55 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
@@ -104,30 +105,49 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
+   "pieza": "717_jambo_aplazar_cumple_concha",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 100.6,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "718_jambo_proposito_decir_no_permiso",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 124.6,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
    "pieza": "716_jambo_cumple_nada_bucle",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 76.8,
+   "horas_para_salir": 76.6,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 1,
+  "paradas": 3,
   "por_tipo": {
-   "rechazada": 1
+   "rechazada": 1,
+   "sin_nota": 2
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 10
+  "aprobadas": 12
  },
  "cola": {
-  "neo_futuros": 5,
+  "neo_futuros": 3,
   "guiones_pendientes": 1,
   "montadas": []
  },
