@@ -22,3 +22,4 @@
 - Calidad en respaldo Gemini (29/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (30/12/2026): revisar saldo/clave de Anthropic.
 - Calidad en respaldo Gemini (31/12/2026): revisar saldo/clave de Anthropic.
+- Requiere decisión (01/01/2027): Instagram tiene dos reels con el mismo texto («Cuando haces un curso de hipnosis», 36 s) publicados el 31/12 a las 22:58 y a las 23:15 UTC (https://www.instagram.com/reel/DhoWpI-hOGt/ y https://www.instagram.com/reel/DhoYibCty6L/); solo el segundo consta en registro.log (pieza 707). Decide si se borra uno (el borrado lo haces tú).
