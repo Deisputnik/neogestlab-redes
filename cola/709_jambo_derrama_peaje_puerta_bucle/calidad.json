@@ -1,7 +1,7 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 92,
-  "comentario": "Formato BUCLE correcto. Seg. 0-1: cara y ojos del Jambo Reseco libres, pregunta directa «¿Tú cobrarías a tus vecinos por usar el ascensor?» habla de tú al espectador desde el arranque, sin saludo. Historia de 2 personajes (Jambo Reseco/Inspector), autoconclusiva: rompe el ascensor cobrando peajes, se esconde del inspector que viene a cobrarle la avería, y remata cobrándole a él por abrirle la puerta — giro que da la vuelta a la primera frase. Neo aparece dibujado, visible, con un dato que cierra esa misma historia («el moroso ha puesto peaje a quien venía a cobrarle»). El Nene cierra con «¿Sabías que…?» a cámara en primer plano. Último plano (Jambo en el recibidor) empalma con el arranque, sin fundido ni silencio perceptible; ffprobe no detecta silencios. Audio: -14.74 LUFS y pico -2.08 dBFS, dentro de tolerancia, sin distorsión. Insignia NEOGESTLAB correcta (coincide con el oficial) en todos los fotogramas; no hay logo NL neón. Duración 35.8 s, cumple <45s. Peor defecto encontrado: el tramo del segundo 3 al 9 se queda bastante estático en el mismo plano del recibidor sin cambio de plano ni chiste nuevo (aire algo muerto), y es mejorable, pero no rompe la comprensión ni el ritmo general de la pieza.",
+  "comentario": "Formato BUCLE correcto, misma pieza ya revisada (y reaprobada tras recaducar por resubida del vídeo, sin cambios de fondo). Seg. 0-1: cara y ojos del Jambo Reseco libres de rótulo, pregunta directa «¿Tú cobrarías a tus vecinos por usar el ascensor?» habla de tú al espectador desde el arranque, sin saludo. Historia de 2 personajes (Jambo Reseco/Inspector), autoconclusiva: rompe el ascensor cobrando peajes, se esconde del inspector que viene a cobrarle la avería, y remata cobrándole a él por abrirle la puerta — giro que da la vuelta a la primera frase. Neo aparece dibujado, visible, con un dato que cierra esa misma historia («el moroso ha puesto peaje a quien venía a cobrarle»). El Nene cierra con «¿Sabías que…?» a cámara en primer plano (Otis y el freno del ascensor). Último plano (Jambo en el recibidor, mano en la cara) empalma con el plano de arranque sin fundido ni silencio perceptible; ffprobe no detecta silencios. Audio: -14.74 LUFS y pico -2.08 dBFS, dentro de tolerancia, sin distorsión. Insignia NEOGESTLAB correcta (coincide con el oficial) en todos los fotogramas; no hay logo NL neón. Duración 35.8 s, cumple <45s. Peor defecto encontrado: el tramo intermedio (seg. 3-9 aprox.) se queda bastante estático en el mismo plano del recibidor sin cambio de plano ni chiste nuevo (aire algo muerto), mejorable pero no rompe la comprensión ni el ritmo general.",
   "se_entiende_solo_video": true,
   "historia_en_dos_frases": "El Jambo Reseco cobraba a sus vecinos por usar el ascensor y lo ha roto, así que se esconde del inspector que viene a cobrarle la reparación. Cuando el inspector logra que le abra la puerta, el Jambo le cobra a él por el gesto de abrírsela.",
   "risas_detectadas": [
@@ -19,10 +19,7 @@
     "por_que": "La primera frase, «¿Tú cobrarías a tus vecinos por usar el ascensor?», habla de tú, plantea un dilema concreto con dinero de por medio y solo se resuelve al ver el golpe final (que sí cobra, y además le cobra al propio inspector)."
   },
   "motivos": [],
-  "fecha": "2027-01-01T03:17:16Z",
+  "fecha": "2027-01-01T06:13:08Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 92,
-  "caducado": "2027-01-01T06:12:01+00:00",
-  "motivo_caducidad": "vídeo externo subido 2027-01-01T06:12:01+00:00"
+  "render": "2027-01-01T06:12:01+00:00"
 }
