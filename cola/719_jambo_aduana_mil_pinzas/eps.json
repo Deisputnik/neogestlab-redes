@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "719_jambo_aduana_mil_pinzas",
+    "set": "portal",
+    "hora": 19,
+    "moraleja": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+    "titulo_fijo": "CUANDO PAGAS MÁS ADUANA QUE CHORRADA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú también pagas aduana por chorradas de un euro?",
+        "t": "¿Tú también pagas aduana por chorradas de un euro?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!",
+        "t": "¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!",
+        "p": [
+          "padre",
+          "ruskis"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "ruskis",
+        "v": "Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.",
+        "t": "Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.",
+        "p": [
+          "ruskis",
+          "padre"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "padre",
+        "v": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!",
+        "t": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!",
+        "p": [
+          "padre",
+          "ruskis"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+        "t": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?",
+        "t": "¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

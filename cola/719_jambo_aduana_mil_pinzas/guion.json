@@ -3,7 +3,7 @@
   "set": "portal",
   "hora": 19,
   "protagonista": "padre",
-  "capitulo": 241,
+  "capitulo": 243,
   "titulo_capitulo": "Mil pinzas por una aduana",
   "titulo_fijo": "CUANDO PAGAS MÁS ADUANA QUE CHORRADA",
   "juego": "El padre de Rosa quiere ahorrarse la aduana de sus chorradas y acaba pidiendo mil iguales.",
@@ -27,7 +27,9 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Tú también pagas aduana por chorradas de un euro?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -37,7 +39,9 @@
       "p": [
         "padre",
         "ruskis"
-      ]
+      ],
+      "v": "¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -47,7 +51,9 @@
       "p": [
         "ruskis",
         "padre"
-      ]
+      ],
+      "v": "Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -55,11 +61,12 @@
       "emo": "chulea",
       "giro": true,
       "risa": true,
-      "t": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro doce!",
+      "t": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!",
       "p": [
         "padre",
         "ruskis"
-      ]
+      ],
+      "v": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!"
     },
     {
       "e": "moraleja",
@@ -68,7 +75,9 @@
       "t": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
       "p": [
         "neo"
-      ]
+      ],
+      "v": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+      "risa": false
     },
     {
       "e": "absurdo",
@@ -78,14 +87,14 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?",
+      "risa": false
     }
   ],
   "_bucle": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2027-01-01T13:42:07Z",
   "_coherencia": {
     "aprobado": true,
     "motivos": [],
@@ -177,5 +186,7 @@
       "acaba": "El hombre realiza una compra masiva e inútil para ahorrarse una pequeña cantidad de dinero."
     },
     "fecha": "2027-01-01T14:15:06Z"
-  }
+  },
+  "_fuente": "claude",
+  "_generado": "2027-01-01T13:42:07Z"
 }

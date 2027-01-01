@@ -1,0 +1,183 @@
+{
+  "slug": "aduana_mil_pinzas",
+  "set": "portal",
+  "hora": 19,
+  "protagonista": "padre",
+  "capitulo": 241,
+  "titulo_capitulo": "Mil pinzas por una aduana",
+  "titulo_fijo": "CUANDO PAGAS MÁS ADUANA QUE CHORRADA",
+  "juego": "El padre de Rosa quiere ahorrarse la aduana de sus chorradas y acaba pidiendo mil iguales.",
+  "premisa_una_frase": "El padre protesta porque cinco chorradas de un euro le cuestan quince de aduana; el Ruskis le dice que pida cinco iguales y él, para ahorrar doce, pide mil.",
+  "giro": "El padre pide mil pinzas iguales para ahorrarse doce euros de aduana.",
+  "resumen": "Quince euros de aduana por cinco chorradas llevan al padre a pedir mil iguales al consejo del Ruskis, para ahorrar doce euros.",
+  "moraleja": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+  "bucle": "El Nene abre preguntando si pagas aduana por chorradas de un euro y cierra con el dato de los 3 euros por producto distinto, que vuelve a esa pregunta.",
+  "fuente_sabias": {
+    "dato": "Desde el 1 de julio de 2026 la UE aplica un derecho de aduana de 3 euros por artículo (mercancías con la misma clasificación arancelaria) en envíos de comercio electrónico de hasta 150 euros.",
+    "fuente": "Comisión Europea, Access to Markets: La UE aplica un derecho de aduana de 3 EUR por artículo a los envíos de comercio electrónico de bajo valor",
+    "url": "https://trade.ec.europa.eu/access-to-markets/es/news/la-ue-aplica-un-derecho-de-aduana-de-3-eur-por-articulo-los-envios-de-comercio-electronico-de-bajo"
+  },
+  "comentario": "¿Cuál es la mayor tontería que has comprado por ahorrar unos euros?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú también pagas aduana por chorradas de un euro?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!",
+      "p": [
+        "padre",
+        "ruskis"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "ruskis",
+      "emo": "seco",
+      "t": "Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.",
+      "p": [
+        "ruskis",
+        "padre"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro doce!",
+      "p": [
+        "padre",
+        "ruskis"
+      ]
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-01T13:42:07Z",
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [
+      "voces: con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa un seseo explícito y se obsesiona con el ahorro como el padre, B llama a A por su nombre (Ruskis), y C ofrece el truco o apaño característico del Nene."
+    ],
+    "huella": "b8a781a8901e0944",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Un hombre se queja ante unos vendedores rusos por los altos costes de aduana en sus compras online. Para evitar pagar de más, decide comprar mil unidades del mismo producto, ignorando que ha gastado dinero innecesario.",
+        "quiere": "El Padre de Rosa quiere evitar pagar tasas de aduana excesivas por sus compras.",
+        "impide": "La normativa de la UE que cobra una tasa por cada producto distinto en paquetes baratos.",
+        "acaba": "El hombre realiza una compra masiva e inútil para ahorrarse una pequeña cantidad de dinero.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": false,
+        "golpe_replica": 5,
+        "golpe": "La ironía de gastar mucho más dinero en productos innecesarios solo para ahorrarse una pequeña tasa de aduana.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Padre de Rosa se queja de haber pagado quince euros de aduana por cinco productos distintos de un euro. Al enterarse de que los productos iguales pagan una sola aduana, decide pedir mil unidades iguales para ahorrarse doce euros.",
+        "quiere": "El Padre de Rosa quiere pagar menos gastos de aduana en sus compras.",
+        "impide": "La norma de aduanas cobra por cada tipo de producto distinto que viene en el paquete.",
+        "acaba": "Decide comprar novecientas noventa y cinco cosas de más que no necesita con tal de ahorrarse doce euros de aduana.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 4,
+        "golpe": "El personaje decide comprar mil productos iguales creyendo que hace un gran negocio al ahorrarse doce euros de aduana, sin darse cuenta del enorme gasto inútil que hace al comprar mil unidades.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Padre de Rosa se queja de pagar aduanas por cinco artículos distintos y ruskis le explica que los productos iguales solo pagan aduana una vez. Para ahorrarse doce euros de aduana, decide comprar mil unidades iguales del mismo producto.",
+        "quiere": "El Padre de Rosa quiere ahorrarse costes de aduanas en sus compras baratas.",
+        "impide": "La aduana cobra por cada artículo diferente que viene en el paquete.",
+        "acaba": "Decide comprar mil productos iguales para pagar la aduana solo una vez, gastando muchísimo más.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 4,
+        "golpe": "Comprar mil chorradas inútiles para ahorrarse doce euros de aduana, gastando infinitamente más.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [
+      {
+        "n": 1,
+        "motivos": [
+          "lectura 1: el cierre de Neo no sale de la historia"
+        ],
+        "lectura": {
+          "historia_en_dos_frases": "Un hombre se queja ante unos vendedores rusos por los altos costes de aduana en sus compras online. Para evitar pagar de más, decide comprar mil unidades del mismo producto, ignorando que ha gastado dinero innecesario.",
+          "quiere": "El Padre de Rosa quiere evitar pagar tasas de aduana excesivas por sus compras.",
+          "impide": "La normativa de la UE que cobra una tasa por cada producto distinto en paquetes baratos.",
+          "acaba": "El hombre realiza una compra masiva e inútil para ahorrarse una pequeña cantidad de dinero.",
+          "se_entiende": true,
+          "replicas_que_no_se_entienden": [],
+          "depende_de_algo_no_visto": [],
+          "neo_sale_de_la_historia": false,
+          "golpe_replica": 5,
+          "golpe": "La ironía de gastar mucho más dinero en productos innecesarios solo para ahorrarse una pequeña tasa de aduana.",
+          "golpe_funciona": true,
+          "explicacion": "nada"
+        },
+        "comparacion": {
+          "grado": "parecida",
+          "diferencia": "El espectador resume la historia añadiendo el detalle de la normativa de la UE y omitiendo el matiz de que el producto concreto eran mil pinzas."
+        }
+      }
+    ],
+    "voces": [
+      "con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa un seseo explícito y se obsesiona con el ahorro como el padre, B llama a A por su nombre (Ruskis), y C ofrece el truco o apaño característico del Nene."
+    ],
+    "golpe": {
+      "golpe_replica": 5,
+      "golpe": "La ironía de gastar mucho más dinero en productos innecesarios solo para ahorrarse una pequeña tasa de aduana."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Un hombre se queja ante unos vendedores rusos por los altos costes de aduana en sus compras online. Para evitar pagar de más, decide comprar mil unidades del mismo producto, ignorando que ha gastado dinero innecesario.",
+      "quiere": "El Padre de Rosa quiere evitar pagar tasas de aduana excesivas por sus compras.",
+      "impide": "La normativa de la UE que cobra una tasa por cada producto distinto en paquetes baratos.",
+      "acaba": "El hombre realiza una compra masiva e inútil para ahorrarse una pequeña cantidad de dinero."
+    },
+    "fecha": "2027-01-01T14:15:06Z"
+  },
+  "_montado_como": "719_jambo_aduana_mil_pinzas",
+  "_montado": "2027-01-01T19:44Z"
+}
