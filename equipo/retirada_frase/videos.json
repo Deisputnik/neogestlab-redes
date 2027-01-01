@@ -255,39 +255,47 @@
    "pieza": "570_jambo_whatsapp_comunidad_trastos",
    "metodo": "tarjeta",
    "estado": "publicado",
-   "sustituto": "rec570_rn_whatsapp_comunidad_trastos"
+   "sustituto": "rec570_rn_whatsapp_comunidad_trastos",
+   "borrados": {
+    "youtube": "2027-01-01T11:10:26+00:00",
+    "facebook": "2027-01-01T11:10:26+00:00"
+   },
+   "error_instagram": "(#10) Insufficient permissions to access this data (código 10, subcódigo None)"
   },
   {
    "pieza": "635_jambo_bombona_estufa_balcon_precinto",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "intentos": 1,
-   "motivo": "audio fuera de norma: {'lufs': -14.1, 'pico_dbfs': -0.1, 'duracion_s': 57.0, 'ancho': 1080, 'alto': 1920}",
-   "sustituto": "rec635_rn_bombona_estufa_balcon_precinto"
+   "estado": "pendiente",
+   "intentos": 2,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "609_jambo_armario_empotrado_alquiler",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec609_rn_armario_empotrado_alquiler"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "579_jambo_cita_previa_revendida",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec579_rn_cita_previa_revendida"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "588_jambo_permanencia_trampa_baja_imposible",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec588_rn_permanencia_trampa_baja_imposible"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "647_jambo_cartas_banco_sin_abrir",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec647_rn_cartas_banco_sin_abrir"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "634_sabias_que_velcro_de_perro",
@@ -298,8 +306,9 @@
   {
    "pieza": "601_jambo_embargo_bocadillo_nomina",
    "metodo": "tarjeta",
-   "estado": "en_cola",
-   "sustituto": "rec601_rn_embargo_bocadillo_nomina"
+   "estado": "pendiente",
+   "intentos": 1,
+   "motivo": "el sustituto no llegó a publicarse"
   },
   {
    "pieza": "615_jambo_parte_falso_seguro_gotera",
