@@ -1,12 +1,12 @@
 {
-  "aprobado": false,
-  "nota": 93,
-  "comentario": "Segundo 0-1: Jambo Reseco en primer plano (cara y ojos libres de rótulo) habla directo al espectador de tú: «¿Tú también prometes cosas el uno de enero?». Historia de 2 personajes (Felipe y su novia), autoconclusiva: Felipe promete aprender a decir que no, su novia le ordena hacer la cena, él intenta negarse pidiendo permiso, ella responde «No.» seco, y él cede y cocina — la última réplica da la vuelta irónica a la primera promesa. Neo aparece dibujado (robot turquesa) y remata con dato frío que cierra exactamente esta historia: «Pidió permiso para negarse a quien manda. Le salió una cena.». El Nene cierra a cámara con el «¿Sabías que enero es el mes de Jano…?» tal como exige el formato BUCLE. Primer y último plano son el mismo personaje en el mismo salón, sin fundido ni silencio, cumpliendo el empalme de bucle. Audio correcto (-14.73 LUFS, pico -1.7 dB), sin silencios largos, sin texto ilegible, insignia coincide con el logo oficial 2026 en todos los fotogramas. Duración 29.4s, dentro de lo exigido. Peor defecto encontrado: el chiste es sencillo (obediencia sumisa) y no añade un segundo golpe de humor negro más crudo, pero cumple sobradamente el formato BUCLE vigente y hace gracia por la desvergüenza y el giro seco de «No.».",
+  "aprobado": true,
+  "nota": 92,
+  "comentario": "Segundo 0-1: Jambo Reseco en primer plano, cara y ojos libres de rótulo, habla directo al espectador de tú: «¿Tú también prometes cosas el uno de enero?». Cumple los 6 puntos del formato BUCLE: (1) habla de tú en el segundo 1; (2) historia corta y autoconclusiva entre Felipe y su novia (se entiende sin contexto externo); (3) Neo aparece dibujado (robot turquesa) con comentario visible que cierra esta misma historia: «Pidió permiso para negarse a quien manda. Le salió una cena.»; (4) el Nene cierra a cámara con «¿Sabías que enero es el mes de Jano, dios romano de los comienzos?»; (5) el primer fotograma (t=0.3s) y el último (t=29.15s) muestran al mismo personaje, mismo plano y mismo salón, sin fundido ni silencio (silencios=[]), empalme de bucle correcto; (6) dura 29.4s, bien por debajo de 45s. Audio correcto (-14.73 LUFS, pico -1.7 dB). Insignia coincide con el logo oficial 2026 en todos los fotogramas, incluido el robot de Neo. Sin texto ilegible, subtítulos palabra a palabra correctos. Historia: Felipe se propone aprender a decir que no; cuando su novia le ordena hacer la cena, se acobarda y le pide permiso para negarse; ella responde «No» seco y él acaba cocinando igual — la última réplica da la vuelta irónica a la primera promesa, cumpliendo la exigencia de consecuencia causal. Peor defecto encontrado: el chiste depende de un solo mecanismo (sumisión/desvergüenza) sin un segundo golpe de humor negro más crudo, y el gancho de la pregunta es algo genérico (año nuevo) más que un lío concreto con dinero o plazo estricto; aun así cumple de sobra el formato vigente y genera dos risas con mecanismo reconocible más un remate de Neo que cierra exactamente esta historia.",
   "se_entiende_solo_video": true,
   "historia_en_dos_frases": "Felipe se propone aprender a decir que no, pero en cuanto su novia le ordena hacer la cena, se acobarda y le pide permiso para negarse. Ella le dice «No» y él acaba cocinando de todas formas.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase, «¿Tú también prometes cosas el uno de enero?», habla directo al espectador de tú y plantea una situación reconocible cuyo remate (si cumplirá o no el propósito) solo se resuelve al final con el giro de sumisión."
+    "por_que": "La primera frase, «¿Tú también prometes cosas el uno de enero?», habla directo al espectador de tú y plantea si el personaje cumplirá o no su propósito, pregunta que solo se resuelve al final con el giro de sumisión ante el 'No' de la novia."
   },
   "risas_detectadas": [
     {
@@ -19,14 +19,11 @@
     },
     {
       "frase": "Pidió permiso para negarse a quien manda. Le salió una cena.",
-      "mecanismo": "remate de Neo con dato frío en dos tiempos que resume y ridiculiza la sumisión de Felipe, dejándolo en evidencia sin aconsejar ni explicar el chiste"
+      "mecanismo": "remate de Neo con dato frío en dos tiempos que resume y deja en evidencia la sumisión de Felipe sin aconsejar ni explicar el chiste"
     }
   ],
   "motivos": [],
-  "fecha": "2027-01-01T15:16:35Z",
+  "fecha": "2027-01-01T15:56:21Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 93,
-  "caducado": "2027-01-01T15:54:47+00:00",
-  "motivo_caducidad": "vídeo externo subido 2027-01-01T15:54:47+00:00"
+  "render": "2027-01-01T15:54:47+00:00"
 }
