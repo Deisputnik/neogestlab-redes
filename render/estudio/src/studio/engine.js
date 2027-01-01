@@ -876,6 +876,24 @@ function drawChapterTitle(ctx, c, lt, dur, W, H) {
   ctx.restore();
 }
 
+/** Llamada entrante (Matías, 02/01/2027): aviso que entra en el primer fotograma y cierra el bucle. `scene.llamada` = {t0, quien}. */
+function drawLlamada(ctx, ll, lt, W, H) {
+  const t = lt - Number(ll.t0 || 0); if (t < 0) return;
+  const w = W * 0.86, h = H * 0.115, x = (W - w) / 2, y = H * 0.655, r = h * 0.3;
+  const vibra = Math.sin(t * 48) * W * 0.006 * (t % 0.8 < 0.45 ? 1 : 0);
+  ctx.save(); ctx.translate(x + vibra, y);
+  ctx.shadowColor = "rgba(0,0,0,0.55)"; ctx.shadowBlur = W * 0.03; ctx.fillStyle = "#101522"; ctx.beginPath(); ctx.roundRect(0, 0, w, h, r); ctx.fill(); ctx.shadowBlur = 0;
+  ctx.lineWidth = W * 0.005; ctx.strokeStyle = "#5fe0d2"; ctx.stroke();
+  ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = "#9fb0c8"; ctx.font = `600 ${Math.round(h * 0.2)}px ${FONT}, sans-serif`; ctx.fillText("Llamada entrante…", w * 0.07, h * 0.3);
+  ctx.fillStyle = "#ffffff"; ctx.font = `800 ${Math.round(h * 0.34)}px ${FONT}, sans-serif`; ctx.fillText(ll.quien || "HIJO", w * 0.07, h * 0.66);
+  [["#ff4d4f", w - h * 1.35, 2.35], ["#2fd06a", w - h * 0.55, 0]].forEach(([c, cx, giro]) => {
+    const p = 1 + 0.09 * Math.sin(t * 9 + giro);
+    ctx.save(); ctx.translate(cx, h / 2); ctx.scale(p, p); ctx.fillStyle = c; ctx.beginPath(); ctx.arc(0, 0, h * 0.32, 0, Math.PI * 2); ctx.fill();
+    ctx.rotate(giro); ctx.strokeStyle = "#fff"; ctx.lineWidth = h * 0.085; ctx.lineCap = "round"; ctx.beginPath(); ctx.arc(h * 0.1, -h * 0.1, h * 0.22, Math.PI * 0.55, Math.PI * 0.98); ctx.stroke(); ctx.restore();
+  });
+  ctx.restore();
+}
+
 function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   const { scene, dur } = item;
   if (scene.kind === "intro") { drawIntro(ctx, lt, dur, W, H, cache); return; }
@@ -890,6 +908,7 @@ function drawScene(ctx, item, lt, W, H, cache, spec, absT) {
   (scene.texts || []).forEach((tx) => { if (!(tx.sfx === "risas" && sinRisa)) drawTextBlock(ctx, tx, lt, dur, W, H, marca); });
   if (!limpio) drawCaptionEmoji(ctx, scene, lt, W, H, spec.subtitles);
   drawSubtitles(ctx, scene, lt, W, H, limpio && scene._subsY ? { ...spec.subtitles, y: scene._subsY } : spec.subtitles);
+  if (scene.llamada) drawLlamada(ctx, scene.llamada, lt, W, H);
 }
 
 export class Renderer {

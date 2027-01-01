@@ -4,8 +4,8 @@ import base64, difflib, json, os, struct, subprocess, sys, time, urllib.error, u
 D = os.path.dirname(os.path.abspath(__file__))
 VOZ = "voice_8cpbu1bdppu8"   # voz diseñada de Felipe (equipo/voz_gemini.json); solo existe en el proyecto de GEMINI_API_KEY
 MODELOS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts")
-ESTILO = ("very expressive and emphatic, like a confident cybersecurity expert urgently warning a friend: punch the key words, vivid intonation, "
-          "rising tension, European Spanish from Spain, talks straight to the listener, fast, no long pauses")
+ESTILO = ("extremely expressive and animated, like a passionate cybersecurity expert warning a friend right now: huge intonation swings, punch the key words, "
+          "surprise and urgency, very fast pace, European Spanish from Spain, talks straight to the listener, no pauses")
 norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
 
 
@@ -67,7 +67,7 @@ def main(slug):
     os.makedirs(f"{D}/voces", exist_ok=True)
     open("/tmp/matias_voz.wav", "wb").write(b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
     mp3 = f"{D}/voces/{slug}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.wav", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.wav", "-af", "atempo=1.12,loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
     pcm16 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
     segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(np.frombuffer(pcm16, np.int16).astype(np.float32) / 32768.0, language="es", word_timestamps=True)
     oidas = [{"w": w.word.strip(), "a": w.start, "b": w.end} for s in segs for w in s.words]

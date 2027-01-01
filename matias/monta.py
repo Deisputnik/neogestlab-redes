@@ -5,11 +5,14 @@ import json, os, subprocess, sys
 D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(D)
 
-# por frase: plano y expresión; la primera es el segundo uno (primer plano + rótulo dirigido al espectador)
-# la última repite plano y cara de la primera: el bucle no se nota
-PLANOS = ["primerplano", "medio", "primerplano", "medio", "primerplano", "medio", "primerplano"]
-CARAS = ["sorprendido", "neutral", "enfadado", "neutral", "feliz", "neutral", "sorprendido"]
-EMOS = ["sorpresa", "normal", "seco", "normal", "normal", "normal", "sorpresa"]
+# dos planos por frase (corte cada pocos segundos): (plano, cara, emoción, gesto). El primero y el último son iguales: bucle.
+INICIO = ("primerplano", "sorprendido", "sorpresa", "arriba")
+PLANOS = [INICIO, ("medio", "enfadado", "seco", "aparta"),
+          ("medio", "neutral", "normal", "explica"), ("primerplano", "sorprendido", "sorpresa", "senala"),
+          ("medio", "enfadado", "seco", "senala"), ("primerplano", "feliz", "normal", "palma"),
+          ("primerplano", "neutral", "normal", "explica"), ("medio", "feliz", "normal", "pecho"),
+          ("medio", "enfadado", "seco", "aparta"), ("primerplano", "sorprendido", "sorpresa", "arriba"),
+          ("medio", "neutral", "normal", "palma"), ("primerplano", "feliz", "normal", "senala")]
 MUSICA = "sneaky_snitch.mp3"
 
 
@@ -29,26 +32,46 @@ def tramos(frases, palabras):
     return total
 
 
+def mitades(ini, fin, pal):
+    """Parte una frase en dos cortes por la palabra central (si es larga)."""
+    if len(pal) < 8:
+        return [(ini, fin, pal)]
+    m = len(pal) // 2
+    corte = (pal[m - 1]["b"] + pal[m]["a"]) / 2
+    return [(ini, corte, pal[:m]), (corte, fin, pal[m:])]
+
+
 def spec(g, voz, carpeta):
+    cortes = [(k, *c) for k, t in enumerate(tramos(g["frases"], voz["palabras"])) for c in mitades(*t)]
+    gancho = lambda t0: [{"id": f"h{n}-{t0}", "text": x, "style": "hook", "anim": "pop", "start": t0, "y": 0.11 + 0.075 * n, "scale": 0.85, "inmediato": True}
+                         for n, x in enumerate(g["gancho"])]
     escenas = []
-    for k, (ini, fin, pal) in enumerate(tramos(g["frases"], voz["palabras"])):
-        i = min(k, len(PLANOS) - 1)
-        mp3 = f"{carpeta}/f{k}.mp3"
+    for n, (k, ini, fin, pal) in enumerate(cortes):
+        ultima = n == len(cortes) - 1
+        plano, cara, emo, gesto = INICIO if n == 0 or ultima else PLANOS[n % len(PLANOS)]
+        mp3 = f"{carpeta}/f{n}.mp3"
         dur = round(fin - ini, 3)
         words = [{"w": p["w"], "s": round(p["a"] - ini, 3), "e": round(p["b"] - ini, 3)} for p in pal]
-        textos = [{"id": f"h{n}", "text": t, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.11 + 0.075 * n, "scale": 0.85, "inmediato": True}
-                  for n, t in enumerate(g["gancho"])] if k == 0 else []
         cartel = (g.get("carteles") or [])[k:k + 1]
-        if cartel and cartel[0]:
-            textos.append({"id": f"c{k}", "text": cartel[0], "style": "hook", "anim": "pop", "start": 0.0, "y": 0.13, "scale": 0.8})
-        escenas.append({"id": f"s{k}", "duration": dur, "transition": "none", "shot": PLANOS[i], "plano": PLANOS[i], "emo": EMOS[i],
-                        "background": {"type": "set", "set": "cyber", "hour": 11, "night": False},
-                        "characters": [{"who": "matias", "x": 0.5, "expr": CARAS[i]}], "texts": textos,
-                        "voice": {"text": g["frases"][k], "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0}})
-        escenas[-1]["_corte"] = (ini, dur)
+        textos = gancho(0.0) if k == 0 else []
+        llamada = {"t0": 0.0} if k == 0 else None
+        if ultima:   # vuelve la llamada y el rótulo: enlaza con el primer fotograma
+            t0 = round(max(0.0, dur - 0.9), 2)
+            textos, llamada = [{**x, "end": dur + 1} for x in gancho(t0)], {"t0": t0}
+        elif cartel and cartel[0]:
+            textos.append({"id": f"c{n}", "text": cartel[0], "style": "hook", "anim": "pop", "start": 0.0, "y": 0.13, "scale": 0.8})
+        e = {"id": f"s{n}", "duration": dur, "transition": "none", "shot": plano, "plano": plano, "emo": emo,
+             "background": {"type": "set", "set": "cyber", "hour": 11, "night": False},
+             "characters": [{"who": "matias", "x": 0.5, "expr": cara, "gestos": [{"desde": 0, "que": gesto}]}], "texts": textos,
+             "voice": {"text": " ".join(p["w"] for p in pal), "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0},
+             "_corte": (ini, dur)}
+        if llamada:
+            e["llamada"] = llamada
+            e["overlays"] = [{"type": "ring", "start": llamada["t0"], "sfx": "notificacion"}]
+        escenas.append(e)
     return {"version": 1, "format": "9:16", "fps": 30, "dibujo": "pulido", "music": {"track": "kmacleod:" + MUSICA, "url": "/musica/" + MUSICA},
             "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": False, "size": 0.058},
-            "brand": {"watermark": False, "progress": True}, "sfx": {"enabled": True, "volume": 0.5}, "sinMarcaCasa": True, "scenes": escenas}
+            "brand": {"watermark": False, "progress": False}, "sfx": {"enabled": True, "volume": 0.6}, "sinMarcaCasa": True, "scenes": escenas}
 
 
 def main(slug):
@@ -61,7 +84,7 @@ def main(slug):
         ini, dur = e.pop("_corte")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{D}/voces/{slug}.mp3", "-ss", str(ini), "-t", str(dur), "-b:a", "192k", e["voice"]["url"]], check=True)
     json.dump(s, open(f"{carpeta}/spec.json", "w", encoding="utf-8"), ensure_ascii=False)
-    subprocess.run(["node", f"{R}/render/estudio/scripts/render.mjs", f"{carpeta}/spec.json", f"/tmp/{slug}.mp4", "--hoja"], check=True)
+    subprocess.run(["node", f"{R}/render/estudio/scripts/render.mjs", f"{carpeta}/spec.json", f"/tmp/{slug}.mp4", "--calidad", "maxima", "--hoja"], check=True)
 
 
 if __name__ == "__main__":

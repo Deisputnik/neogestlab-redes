@@ -39,6 +39,7 @@ const perfilDe = (c, quien) => PERFIL[quien] || {
 let LUZ = 1;   // +1: luz por la izquierda del lienzo local; -1 con el personaje volteado, para que la luz no cambie de lado
 function P(d) { const p = new Path2D(); d(p); return p; }
 /** Pieza con relleno, sombra plana en el lado contrario a la luz y contorno fino. */
+let GRUESO = 1;   // personajes con `perfilado`: contorno más marcado
 function forma(ctx, u, path, fill, { lw = 0.62, sombra = 2.2, color = SOMBRA } = {}) {
   ctx.fillStyle = fill; ctx.fill(path);
   if (sombra) {
@@ -47,7 +48,7 @@ function forma(ctx, u, path, fill, { lw = 0.62, sombra = 2.2, color = SOMBRA } =
     s.addPath(path, new DOMMatrix().translate(-LUZ * sombra * u, -sombra * 0.72 * u));
     ctx.fillStyle = color; ctx.fill(s, "evenodd"); ctx.restore();
   }
-  if (lw) { ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.strokeStyle = INK; ctx.lineWidth = lw * u; ctx.stroke(path); }
+  if (lw) { ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.strokeStyle = INK; ctx.lineWidth = lw * u * GRUESO; ctx.stroke(path); }
 }
 function trazo(ctx, u, color, lw, pts) {   // [x0,y0,x1,y1] · [x0,y0,cx,cy,x1,y1] · [x0,y0,c1x,c1y,c2x,c2y,x1,y1], en unidades u
   const q = pts.map((v) => v * u);
@@ -816,6 +817,7 @@ function conContorno(ctx, u, dibujar) {
 
 /** Dibuja un humano completo. El contexto ya está en los pies del personaje (y volteado si hace falta). */
 export function dibujarPro(ctx, c, u, st, quien, modo) {
+  GRUESO = c.perfilado ? 1.4 : 1;
   const K = PRO[modo], pf = perfilDe(c, quien), e = emocionDe(st), soc = socialDe(st, e), o = postura(c, pf, K, st, e, soc);
   // anticipación al empezar la escena: un pequeño agachón antes de la pose; y al reír, el cuerpo entero rebota
   if (st.lt < 0.2) o.hundido += Math.sin(Math.PI * clamp(st.lt / 0.2)) * 3;
