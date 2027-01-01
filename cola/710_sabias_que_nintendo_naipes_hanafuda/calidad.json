@@ -1,25 +1,21 @@
 {
   "aprobado": true,
-  "nota": 90,
-  "comentario": "Primeros 3s: título \"NINTENDO EMPEZÓ HACIENDO NAIPES EN JAPÓN\" legible desde el fotograma 0, caras y ojos de Felipe y Sindy libres de rótulo, primera frase \"¿Sabías que Nintendo empezó fabricando naipes?\" habla de tú y engancha sin saludo. Historia en tres frases: empieza con el dato sorpresa de Nintendo y naipes; se complica cuando Felipe se ilusiona y va a buscar su baraja vieja a la basura pensando que vale algo; acaba con Neo dando el dato frío, la moraleja de bar y el cierre con la pregunta tonta del Jambo (\"Sin créditos de uso.\"). Se sigue sola sin depender de nada externo. Peor fallo de la pieza: el gag de Felipe (Tok Tok / buscar la baraja en la basura / \"el mando de la consola\") es correcto pero previsible, con ironía simple que no llega a ningún mecanismo fuerte del manual (ni regla de tres, ni comparación imposible, ni recuperación); hace sonreír, no reír, y es lo único que impide una nota más alta. Dato verificado y coincide con _fuentes/_comprobado (Nintendo, naipes hanafuda, Kioto, 1889, Fusajiro Yamauchi), sin cifras sueltas sin respaldo. Técnica correcta: 1080x1920, 44.3s (dentro de 38-70s), -13.67 LUFS, pico -1.23dB, sin silencios largos. Marca correcta en todos los planos (insignia 2026) y en la tarjeta de cierre (logo completo + \"Todo un mundo de apps, hecho para ti.\", sin \"By Neogest Lab\", conforme a la orden del 22/12); coincide con la referencia oficial. Post con estructura correcta (situación/destinatario/pregunta con palabra), hashtags en rango, sin \"moraleja\" escrita, música atribuida una sola vez sin duplicar. No suena a IA ni a anuncio. Publicable, justo en el mínimo por el humor flojo.",
-  "historia_en_dos_frases": "Nintendo empezó fabricando naipes en Kioto en 1889, y al enterarse Felipe se ilusiona pensando que su baraja vieja de casa puede tener algún valor o llevarle a encontrar el mando de la consola perdida. Sindy le baja los humos con ironía, Neo remata con el dato frío y una moraleja tonta, y el episodio cierra con la pregunta absurda del Jambo sobre ganar al tute con cartas de Nintendo.",
+  "nota": 91,
+  "comentario": "Primeros 3s: título \"NINTENDO EMPEZÓ HACIENDO NAIPES EN JAPÓN\" legible desde el fotograma 0, caras y ojos de Felipe y Sindy libres de rótulo, primera frase \"¿Sabías que Nintendo empezó fabricando naipes?\" habla de tú y engancha como curiosidad (no es un gancho con dinero/culpa/plazo, pero el formato \"¿Sabías que?\" no lo exige). Peor fallo de la pieza: el gag de Felipe (Tok Tok / buscar la baraja en la basura) es previsible y flojo, sin mecanismo fuerte; el remate de Sindy (\"ahí seguro que encuentras el mando de la consola\") sí tiene ironía con mecanismo claro. El conjunto hace sonreír más que reír a carcajadas. Dato verificado y coincide con _fuentes/_comprobado (Nintendo, naipes hanafuda, Kioto, 1889, Fusajiro Yamauchi): sin cifras ni afirmaciones sin respaldo. Técnica correcta: 1080x1920, 44.3s (dentro de 38-70s), -13.67 LUFS, pico -1.23dB, sin silencios largos. Marca correcta: insignia 2026 en todos los planos y tarjeta de cierre con logo completo + \"Todo un mundo de apps, hecho para ti.\", sin \"By Neogest Lab\". Se entiende solo con el vídeo: Nintendo nació de los naipes, Felipe intenta sacar partido ridículo de la anécdota, Sindy le baja los humos, Neo remata con el dato y la enseñanza de bar, cierre con la pregunta tonta del Jambo y \"Sin créditos de uso.\" Post con estructura correcta (situación/destinatario/pregunta con palabra), hashtags dentro de rango, sin \"moraleja\" escrita, música atribuida sin duplicar. Publicable pero sin margen para más: el humor es el punto flojo.",
+  "historia_en_dos_frases": "Nintendo empezó fabricando naipes en Kioto en 1889, y Felipe, al enterarse, se ilusiona pensando que su baraja vieja de casa puede valer algo. Sindy le baja los humos con ironía, Neo cierra con el dato frío y una enseñanza de bar, y el Jambo remata preguntando una tontería sobre ganar al tute con cartas de Nintendo.",
   "se_entiende_solo_video": true,
-  "gancho_segundo_cero": {
-    "cumple": true,
-    "por_que": "La primera frase, \"¿Sabías que Nintendo empezó fabricando naipes?\", plantea una pregunta concreta en 6 palabras que engancha desde el segundo 0 y se responde con el dato que da Neo más adelante; no es un saludo ni una queja suelta."
-  },
   "risas_detectadas": [
     {
       "frase": "Ya, y yo empecé siendo astronauta en Marte.",
-      "mecanismo": "comparación imposible / verdad que nadie quería oír (Sindy desmonta la incredulidad de Felipe con una exageración absurda)"
+      "mecanismo": "verdad que nadie quería oír / comparación imposible ante la incredulidad del dato"
     },
     {
       "frase": "Claro, Felipe, ahí seguro que encuentras el mando de la consola.",
-      "mecanismo": "ironía seca que remata el despiste de Felipe buscando la baraja en la basura, aunque es un chiste previsible y de mecanismo flojo"
+      "mecanismo": "ironía seca que deja en evidencia el entusiasmo absurdo de Felipe"
     }
   ],
   "motivos": [],
-  "fecha": "2027-01-01T08:12:49Z",
+  "fecha": "2027-01-01T08:14:09Z",
   "revisor": "Calidad (API)",
   "render": "2027-01-01T07:11:34+00:00"
 }
