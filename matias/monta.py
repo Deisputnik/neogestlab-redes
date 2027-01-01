@@ -6,9 +6,10 @@ D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(D)
 
 # por frase: plano y expresión; la primera es el segundo uno (primer plano + rótulo dirigido al espectador)
-PLANOS = ["primerplano", "medio", "primerplano", "medio", "primerplano", "medio"]
-CARAS = ["sorprendido", "neutral", "enfadado", "neutral", "feliz", "feliz"]
-EMOS = ["sorpresa", "normal", "seco", "normal", "normal", "normal"]
+# la última repite plano y cara de la primera: el bucle no se nota
+PLANOS = ["primerplano", "medio", "primerplano", "medio", "primerplano", "medio", "primerplano"]
+CARAS = ["sorprendido", "neutral", "enfadado", "neutral", "feliz", "neutral", "sorprendido"]
+EMOS = ["sorpresa", "normal", "seco", "normal", "normal", "normal", "sorpresa"]
 MUSICA = "sneaky_snitch.mp3"
 
 
@@ -23,7 +24,7 @@ def tramos(frases, palabras):
     total = []
     for k, t in enumerate(salida):
         ini = max(0.0, t[0]["a"] - 0.05) if k == 0 else (salida[k - 1][-1]["b"] + t[0]["a"]) / 2
-        fin = t[-1]["b"] + 0.35 if k == len(salida) - 1 else (t[-1]["b"] + salida[k + 1][0]["a"]) / 2
+        fin = t[-1]["b"] + 0.08 if k == len(salida) - 1 else (t[-1]["b"] + salida[k + 1][0]["a"]) / 2
         total.append((ini, fin, t))
     return total
 
@@ -37,13 +38,16 @@ def spec(g, voz, carpeta):
         words = [{"w": p["w"], "s": round(p["a"] - ini, 3), "e": round(p["b"] - ini, 3)} for p in pal]
         textos = [{"id": f"h{n}", "text": t, "style": "hook", "anim": "pop", "start": 0.0, "y": 0.11 + 0.075 * n, "scale": 0.85, "inmediato": True}
                   for n, t in enumerate(g["gancho"])] if k == 0 else []
+        cartel = (g.get("carteles") or [])[k:k + 1]
+        if cartel and cartel[0]:
+            textos.append({"id": f"c{k}", "text": cartel[0], "style": "hook", "anim": "pop", "start": 0.0, "y": 0.13, "scale": 0.8})
         escenas.append({"id": f"s{k}", "duration": dur, "transition": "none", "shot": PLANOS[i], "plano": PLANOS[i], "emo": EMOS[i],
-                        "background": {"type": "set", "set": "salon3d", "hour": 11, "night": False},
+                        "background": {"type": "set", "set": "cyber", "hour": 11, "night": False},
                         "characters": [{"who": "matias", "x": 0.5, "expr": CARAS[i]}], "texts": textos,
                         "voice": {"text": g["frases"][k], "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0}})
         escenas[-1]["_corte"] = (ini, dur)
     return {"version": 1, "format": "9:16", "fps": 30, "dibujo": "pulido", "music": {"track": "kmacleod:" + MUSICA, "url": "/musica/" + MUSICA},
-            "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": False, "size": 0.07},
+            "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": False, "size": 0.058},
             "brand": {"watermark": False, "progress": True}, "sfx": {"enabled": True, "volume": 0.5}, "sinMarcaCasa": True, "scenes": escenas}
 
 

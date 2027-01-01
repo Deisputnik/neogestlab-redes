@@ -7,7 +7,7 @@ const TAU = Math.PI * 2;
 const SOMBRA = "rgba(58,28,82,0.2)";
 const ESCALA = 2;
 
-const SALAS = { salon: "salon", salon2: "salon", salon3d: "salon", salonreal: "salon", cocina: "cocina", cocina2: "cocina", cocina3d: "cocina", cocinareal: "cocina", dormitorio: "dormitorio", dormitorio3d: "dormitorio", dormitorioreal: "dormitorio", bano3d: "bano", banoreal: "bano", pasillo3d: "pasillo", pasilloreal: "pasillo", portal: "portal", portal3d: "portal", portalreal: "portal", calle: "calle", callereal: "calle", terraza: "terraza", bar: "bar" };
+const SALAS = { salon: "salon", salon2: "salon", salon3d: "salon", salonreal: "salon", cocina: "cocina", cocina2: "cocina", cocina3d: "cocina", cocinareal: "cocina", dormitorio: "dormitorio", dormitorio3d: "dormitorio", dormitorioreal: "dormitorio", bano3d: "bano", banoreal: "bano", pasillo3d: "pasillo", pasilloreal: "pasillo", portal: "portal", portal3d: "portal", portalreal: "portal", calle: "calle", callereal: "calle", terraza: "terraza", bar: "bar", cyber: "cyber" };
 export const tieneDecoradoLinea = (set) => !!SALAS[set];
 
 function P(d) { const p = new Path2D(); d(p); return p; }
@@ -367,7 +367,36 @@ function bar(g, noche) {
   if (noche) { g.fillStyle = "rgba(20,16,70,0.18)"; g.fillRect(-20, -20, 1120, 1960); }
 }
 function oscurecer(g) { g.fillStyle = "rgba(20,16,70,0.32)"; g.fillRect(-20, -20, 1120, 1960); }
-const PINTAR = { salon, cocina, dormitorio, bano, pasillo, portal, calle, terraza, bar };
+/** Sala de ciberseguridad (02/01/2027): el despacho de un experto. Sin marca de ninguna empresa. */
+function cyber(g) {
+  const fondo = g.createLinearGradient(0, 0, 0, SUELO); fondo.addColorStop(0, "#1c3354"); fondo.addColorStop(1, "#34607f");
+  rect(g, -20, -20, 1120, SUELO + 20, fondo);
+  for (let x = 0; x <= 1080; x += 90) linea(g, [x, 0, x, SUELO], "rgba(140,230,255,0.08)", 2);
+  for (let y = 60; y < SUELO; y += 90) linea(g, [0, y, 1080, y], "rgba(140,230,255,0.08)", 2);
+  const pantalla = (x, y, w, h, dibujo) => {
+    const m = rr(x, y, w, h, 14); arrojada(g, m, 12, 12); pieza(g, m, "#171c2c", 6);
+    g.save(); const i = rr(x + 12, y + 12, w - 24, h - 24, 6); g.fillStyle = "#0b2236"; g.fill(i); g.clip(i); dibujo(x + 12, y + 12, w - 24, h - 24); g.restore();
+  };
+  pantalla(150, 250, 780, 500, (x, y, w, h) => {   // mapa de amenazas con escudo central
+    for (let i = 0; i < 150; i++) { const px = x + ((i * 97) % w), py = y + 40 + ((i * 53) % (h - 80)); if (Math.sin(px / 90) + Math.cos(py / 60) > 0.1) pieza(g, ov(px, py, 4, 4), "#1f6f86", 0); }
+    [[60, 90, 300, 30], [660, 110, 470, 20], [110, 380, 330, 300], [640, 360, 450, 420]].forEach(([a, b, c, d]) => { linea(g, [x + a, y + b, x + c, y + d, x + w / 2, y + h / 2], "rgba(255,120,110,0.75)", 3); pieza(g, ov(x + a, y + b, 11, 11), "#ff6b5e", 3); });
+    const cx = x + w / 2, cy = y + h / 2;
+    g.save(); g.shadowColor = "#7ffff6"; g.shadowBlur = 40;
+    pieza(g, P((p) => { p.moveTo(cx, cy - 120); p.quadraticCurveTo(cx + 60, cy - 84, cx + 104, cy - 86); p.bezierCurveTo(cx + 104, cy + 30, cx + 60, cy + 90, cx, cy + 126); p.bezierCurveTo(cx - 60, cy + 90, cx - 104, cy + 30, cx - 104, cy - 86); p.quadraticCurveTo(cx - 60, cy - 84, cx, cy - 120); p.closePath(); }), "#1f8c93", 6);
+    g.restore(); linea(g, [cx - 44, cy, cx - 10, cy + 36, cx + 50, cy - 34], "#eaffff", 18);
+  });
+  const codigo = (x, y, w) => { for (let i = 0; i < 11; i++) linea(g, [x + 18 + (i % 3) * 16, y + 24 + i * 22, x + 40 + ((i * 67) % (w - 60)), y + 24 + i * 22], ["#5fe0d2", "#8fb8ff", "#f4c24e"][i % 3], 7); };
+  const grafica = (x, y, w, h) => { [0.4, 0.65, 0.5, 0.85, 0.7, 0.95].forEach((k, i) => rect(g, x + 20 + i * ((w - 30) / 6), y + h - 16 - k * (h - 40), (w - 30) / 6 - 10, k * (h - 40), i > 3 ? "#ff6b5e" : "#5fe0d2")); };
+  pantalla(30, 820, 300, 280, codigo); pantalla(750, 820, 300, 280, grafica);
+  [[-40, 0], [980, 1]].forEach(([x, n]) => {   // armarios de servidores
+    pieza(g, rr(x, 130, 140, 640, 10), "#222a3d", 6);
+    for (let i = 0; i < 11; i++) { pieza(g, rr(x + 16, 156 + i * 54, 108, 40, 6), "#2f3a52", 3); pieza(g, ov(x + 36, 176 + i * 54, 5, 5), (i + n) % 3 ? "#5fe0d2" : "#f4c24e", 0); }
+  });
+  g.save(); g.shadowColor = "#5fe0d2"; g.shadowBlur = 26; linea(g, [130, 190, 950, 190], "#8ffcf4", 8); g.restore();
+  rect(g, -20, SUELO, 1120, 560, "#17233a"); for (let y = SUELO + 70; y < 1920; y += 110) linea(g, [0, y, 1080, y], "rgba(140,230,255,0.1)", 3);
+  linea(g, [0, SUELO, 1080, SUELO], INK, 6);
+}
+const PINTAR = { salon, cocina, dormitorio, bano, pasillo, portal, calle, terraza, bar, cyber };
 function oscuridad(g, noche, pintar) {   // estancias con ventana: la noche baja la luz de toda la habitación
   pintar(g, noche); if (noche && [cocina, dormitorio, bano].includes(pintar)) oscurecer(g);
 }

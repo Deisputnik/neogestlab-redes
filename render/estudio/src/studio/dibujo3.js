@@ -359,7 +359,13 @@ function troncoPro(ctx, u, c, K, pf, o, st) {
     banda(c.scruffy ? (st.nene >= 2 ? 3.6 : 7.6) : 3, tono(c.shirt, -0.2));
     if (c.barba) { trazo(ctx, u, "rgba(20,8,35,0.5)", 0.45, [hx, hy + 6, hx, hy + 15]); [8.4, 12.4].forEach((d) => forma(ctx, u, P((p) => p.arc(hx * u, (hy + d) * u, 0.9 * u, 0, TAU)), "#f1ede2", { sombra: 0, lw: 0.35 })); }
   }
-  if ((c.barba && !c.sudadera) || c.tie) forma(ctx, u, P((p) => { p.moveTo((hx + 5) * u, Y(0.34) * u); p.lineTo((hx + 12) * u, Y(0.34) * u); p.lineTo((hx + 11.6) * u, Y(0.5) * u); p.lineTo((hx + 8.5) * u, Y(0.55) * u); p.lineTo((hx + 5.4) * u, Y(0.5) * u); p.closePath(); }), tela, { sombra: 0.9, lw: 0.45 });
+  if (c.acreditacion) {   // acreditación con cordón y escudo: el experto
+    const ax = hx + H * 0.5, ay = Y(0.42);
+    trazo(ctx, u, "#2fb9bd", 1.3, [hx + 6, hy - 1, ax - 3, Y(0.28), ax, ay - 1]);
+    forma(ctx, u, P((p) => p.roundRect((ax - 5) * u, (ay - 1) * u, 10 * u, 13 * u, 1.4 * u)), "#ffffff", { sombra: 0.8, lw: 0.55 });
+    forma(ctx, u, curvas(u, [ax, ay + 1.4], [[ax + 1.4, ay + 2.4, ax + 2.4, ay + 2.4, ax + 3, ay + 2.4], [ax + 3, ay + 5.6, ax + 1.8, ay + 7.2, ax, ay + 8.2], [ax - 1.8, ay + 7.2, ax - 3, ay + 5.6, ax - 3, ay + 2.4], [ax - 2.4, ay + 2.4, ax - 1.4, ay + 2.4, ax, ay + 1.4]]), "#2fb9bd", { sombra: 0, lw: 0.4 });
+    trazo(ctx, u, "#1f2a4a", 0.7, [ax - 3, ay + 10, ax + 3, ay + 10]);
+  } else if ((c.barba && !c.sudadera) || c.tie) forma(ctx, u, P((p) => { p.moveTo((hx + 5) * u, Y(0.34) * u); p.lineTo((hx + 12) * u, Y(0.34) * u); p.lineTo((hx + 11.6) * u, Y(0.5) * u); p.lineTo((hx + 8.5) * u, Y(0.55) * u); p.lineTo((hx + 5.4) * u, Y(0.5) * u); p.closePath(); }), tela, { sombra: 0.9, lw: 0.45 });
   // accesorios del torso (cordones, gafas colgando, riñonera…): se escriben con el origen en la cadera y hombros en -40
   ctx.save(); ctx.translate(x * u, bajo * u); ctx.scale((H * K.ancho) / 20, alto / 41);
   accTorso(ctx, u, c.belly || 1, c);

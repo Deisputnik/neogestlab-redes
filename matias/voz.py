@@ -4,7 +4,8 @@ import base64, difflib, json, os, struct, subprocess, sys, time, urllib.error, u
 D = os.path.dirname(os.path.abspath(__file__))
 VOZ = "voice_8cpbu1bdppu8"   # voz diseñada de Felipe (equipo/voz_gemini.json); solo existe en el proyecto de GEMINI_API_KEY
 MODELOS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts")
-ESTILO = "warm, clear and energetic, European Spanish from Spain, talks straight to the listener, fast, no pauses"
+ESTILO = ("very expressive and emphatic, like a confident cybersecurity expert urgently warning a friend: punch the key words, vivid intonation, "
+          "rising tension, European Spanish from Spain, talks straight to the listener, fast, no long pauses")
 norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
 
 
