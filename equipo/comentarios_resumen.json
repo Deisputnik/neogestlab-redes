@@ -404,5 +404,10 @@
  "tiktok:6b36e2adc84d59b0914d7bec": {
   "estado": "publicado",
   "cuando": "2026-12-31T23:54:45+00:00"
+ },
+ "rosendo:YYI1jFz78Rk": {
+  "estado": "error",
+  "intentos": 1,
+  "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  }
 }
