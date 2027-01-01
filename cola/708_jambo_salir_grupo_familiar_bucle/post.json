@@ -19,7 +19,7 @@
   },
   "musica_atribucion_requerida": true,
   "motor": "estudio-actions",
-  "motor_voz": "voz_disenada",
+  "motor_voz": "voz_eleven",
   "texto": "Cuando te sales del grupo familiar\nMándaselo a ese de tu casa que siempre lo lía.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: cuando dices que no quieres nada. Sigue @neogestlab para no perdértelo.\n#vidadecasa #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Fluffing a Duck\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
   "cuando": "2027-01-01T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
@@ -48,5 +48,10 @@
   "_bucle": true,
   "_avisos_montaje": [
     "capítulo 223 ya usado: renumerado como 237"
-  ]
+  ],
+  "_reparto_voz": "eleven",
+  "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 367 caracteres)",
+  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/708_jambo_salir_grupo_familiar_bucle.mp4",
+  "_duracion_s": 35.4,
+  "voz_neo": "elevenlabs"
 }
