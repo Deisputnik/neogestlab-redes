@@ -3051,3 +3051,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2027-01-01 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (11 al día, 0 sin render todavía) · nada
 2027-01-01 07:49 UTC · Guionista Claude (tarea programada) · 2 guardados, 0 rechazados por el validador
 2027-01-01 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
+2027-01-01 08:12 UTC · Calidad (API) · evaluadas 1 piezas: 710_sabias_que_nintendo_naipes_hanafuda aprobada (90): Primeros 3s: título "NINTENDO EMPEZÓ HACIENDO NAIPES EN JAPÓN" legible desde el fotograma 0, caras y ojos de Felipe y Sindy libres de rótulo, primera frase "¿Sabías que Nintendo empezó fabricando naipes?" habla de tú y engancha sin saludo. Historia en tres frases: empieza con el dato sorpresa de Nin · Creador/Remasterizador: ver motivos arriba; necesito: nada del dueño
