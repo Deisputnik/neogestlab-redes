@@ -2,6 +2,34 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `aduana_mil_pinzas` · 01/01/2027 14:15 UTC · texto b8a781a8901e0944
+Resultado: APROBADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa un seseo explícito y se obsesiona con el ahorro como el padre, B llama a A por su nombre (Ruskis), y C ofrece el truco o apaño característico del Nene.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre se queja ante unos vendedores rusos por los altos costes de aduana en sus compras online. Para evitar pagar de más, decide comprar mil unidades del mismo producto, ignorando que ha gastado dinero innecesario.",
+  "quiere": "El Padre de Rosa quiere evitar pagar tasas de aduana excesivas por sus compras.",
+  "impide": "La normativa de la UE que cobra una tasa por cada producto distinto en paquetes baratos.",
+  "acaba": "El hombre realiza una compra masiva e inútil para ahorrarse una pequeña cantidad de dinero.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [],
+  "neo_sale_de_la_historia": false,
+  "golpe_replica": 5,
+  "golpe": "La ironía de gastar mucho más dinero en productos innecesarios solo para ahorrarse una pequeña tasa de aduana.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador resume la historia añadiendo el detalle de la normativa de la UE y omitiendo el matiz de que el producto concreto eran mil pinzas."
+ }
+}
+```
+
 ## Tanda del 01/01/2027 13:42 UTC
 
 ### CUANDO PAGAS MÁS ADUANA QUE CHORRADA

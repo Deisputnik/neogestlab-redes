@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "718_jambo_proposito_decir_no_permiso",
+    "set": "salon3d",
+    "hora": 21,
+    "moraleja": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+    "titulo_fijo": "CUANDO TU PROPÓSITO DE AÑO NUEVO ES DECIR QUE NO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú también prometes cosas el uno de enero?",
+        "t": "¿Tú también prometes cosas el uno de enero?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Este año aprendo a decir que no. Ya practico.",
+        "t": "Este año aprendo a decir que no. Ya practico.",
+        "p": [
+          "felipe",
+          "novia"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "Pues practica. ¡Felipe, tengo hambre: haz la cena!",
+        "t": "Pues practica. ¡Felipe, tengo hambre: haz la cena!",
+        "p": [
+          "novia",
+          "felipe"
+        ],
+        "emo": "enfado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "No… digo… te pido disculpas. ¿Puedo decir que no?",
+        "t": "No… digo… te pido disculpas. ¿Puedo decir que no?",
+        "p": [
+          "felipe",
+          "novia"
+        ],
+        "emo": "susurra",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "felipe",
+            "que": "mano_al_pelo"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "No.",
+        "t": "No.",
+        "p": [
+          "novia",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Vale. Cena en veinte minutos.",
+        "t": "Vale. Cena en veinte minutos.",
+        "p": [
+          "felipe",
+          "novia"
+        ],
+        "emo": "seco",
+        "risa": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+        "t": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que enero es el mes de Jano, dios romano de los comienzos?",
+        "t": "¿Sabías que enero es el mes de Jano, dios romano de los comienzos?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

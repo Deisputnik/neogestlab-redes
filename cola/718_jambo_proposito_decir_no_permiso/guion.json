@@ -3,7 +3,7 @@
   "set": "salon3d",
   "hora": 21,
   "protagonista": "felipe",
-  "capitulo": 239,
+  "capitulo": 242,
   "titulo_capitulo": "El propósito de Felipe",
   "titulo_fijo": "CUANDO TU PROPÓSITO DE AÑO NUEVO ES DECIR QUE NO",
   "juego": "Felipe quiere aprender a decir que no, pero necesita el permiso de su novia hasta para eso",
@@ -27,7 +27,9 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Tú también prometes cosas el uno de enero?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -37,7 +39,9 @@
       "p": [
         "felipe",
         "novia"
-      ]
+      ],
+      "v": "Este año aprendo a decir que no. Ya practico.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -47,7 +51,9 @@
       "p": [
         "novia",
         "felipe"
-      ]
+      ],
+      "v": "Pues practica. ¡Felipe, tengo hambre: haz la cena!",
+      "risa": false
     },
     {
       "e": "gag",
@@ -63,7 +69,9 @@
           "quien": "felipe",
           "que": "mano_al_pelo"
         }
-      ]
+      ],
+      "v": "No… digo… te pido disculpas. ¿Puedo decir que no?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -75,7 +83,8 @@
         "felipe"
       ],
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "No."
     },
     {
       "e": "gag",
@@ -86,7 +95,8 @@
         "felipe",
         "novia"
       ],
-      "risa": true
+      "risa": true,
+      "v": "Vale. Cena en veinte minutos."
     },
     {
       "e": "moraleja",
@@ -95,7 +105,9 @@
       "t": "Pidió permiso para negarse a quien manda. Le salió una cena.",
       "p": [
         "neo"
-      ]
+      ],
+      "v": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+      "risa": false
     },
     {
       "e": "absurdo",
@@ -105,14 +117,14 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Sabías que enero es el mes de Jano, dios romano de los comienzos?",
+      "risa": false
     }
   ],
   "_bucle": true,
   "_historia": true,
   "_guion_v11": true,
-  "fuente": "claude",
-  "generado": "2027-01-01T07:49:40Z",
   "_coherencia": {
     "aprobado": true,
     "motivos": [],
@@ -175,5 +187,7 @@
       "acaba": "Felipe cede y promete tener la cena lista en veinte minutos."
     },
     "fecha": "2027-01-01T08:21:09Z"
-  }
+  },
+  "_fuente": "claude",
+  "_generado": "2027-01-01T07:49:40Z"
 }

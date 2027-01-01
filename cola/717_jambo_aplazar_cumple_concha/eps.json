@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "717_jambo_aplazar_cumple_concha",
+    "set": "portal",
+    "hora": 21,
+    "moraleja": "Quien aplaza a todos, protesta el día que la aplazan.",
+    "titulo_fijo": "CUANDO TE APLAZAN COMO TÚ APLAZAS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú también lo dejas todo para mañana?",
+        "t": "¿Tú también lo dejas todo para mañana?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Concha, mi cumple es el sábado. ¿Vienes, sí o no?",
+        "t": "Concha, mi cumple es el sábado. ¿Vienes, sí o no?",
+        "p": [
+          "sindy",
+          "conchaqueton"
+        ],
+        "emo": "grita",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Eso lo hablamos la semana que viene, hija.",
+        "t": "Eso lo hablamos la semana que viene, hija.",
+        "p": [
+          "conchaqueton",
+          "sindy"
+        ],
+        "emo": "cansado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "Vale. Yo te invito la semana que viene. Como haces tú.",
+        "t": "Vale. Yo te invito la semana que viene. Como haces tú.",
+        "p": [
+          "sindy",
+          "conchaqueton"
+        ],
+        "emo": "seco",
+        "risa": true,
+        "giro": true,
+        "gesto": [
+          {
+            "quien": "sindy",
+            "que": "senala"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "¡Aplazarme a mí! Me ofendo… pero la semana que viene.",
+        "t": "¡Aplazarme a mí! Me ofendo… pero la semana que viene.",
+        "p": [
+          "conchaqueton",
+          "sindy"
+        ],
+        "emo": "enfado",
+        "risa": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Quien aplaza a todos, protesta el día que la aplazan.",
+        "t": "Quien aplaza a todos, protesta el día que la aplazan.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?",
+        "t": "¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

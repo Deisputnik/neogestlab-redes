@@ -1,0 +1,181 @@
+{
+  "slug": "aplazar_cumple_concha",
+  "set": "portal",
+  "hora": 21,
+  "protagonista": "sindy",
+  "capitulo": 241,
+  "titulo_capitulo": "El cumple de Sindy",
+  "titulo_fijo": "CUANDO TE APLAZAN COMO TÚ APLAZAS",
+  "juego": "Concha, que lo deja todo para la semana que viene, recibe su propia medicina de Sindy",
+  "premisa_una_frase": "Sindy exige a Concha un sí o un no para su cumpleaños y, harta de oír «la semana que viene», le devuelve la jugada.",
+  "giro": "Sindy aplaza la invitación a Concha con la frase de Concha.",
+  "resumen": "Concha aplaza la respuesta al cumpleaños de Sindy; Sindy la invita «la semana que viene» y Concha se ofende, pero lo deja para luego.",
+  "moraleja": "Quien aplaza a todos, protesta el día que la aplazan.",
+  "bucle": "El Nene abre preguntando si lo dejas todo para mañana y cierra con el dato de que procrastinar viene de «cras», mañana, que vuelve a esa pregunta.",
+  "fuente_sabias": {
+    "dato": "Procrastinar viene del latín procrastinare, formado con pro- («hacia delante») y crastinus («de mañana»), que a su vez viene de cras, «mañana».",
+    "fuente": "Merriam-Webster, «procrastinate» (etimología)",
+    "url": "https://www.merriam-webster.com/dictionary/procrastinate"
+  },
+  "comentario": "¿Qué llevas dejando para la semana que viene?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú también lo dejas todo para mañana?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Tú también lo dejas todo para mañana?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Concha, mi cumple es el sábado. ¿Vienes, sí o no?",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "v": "Concha, mi cumple es el sábado. ¿Vienes, sí o no?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo hablamos la semana que viene, hija.",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ],
+      "v": "Eso lo hablamos la semana que viene, hija.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "Vale. Yo te invito la semana que viene. Como haces tú.",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "giro": true,
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "sindy",
+          "que": "senala"
+        }
+      ],
+      "v": "Vale. Yo te invito la semana que viene. Como haces tú."
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "t": "¡Aplazarme a mí! Me ofendo… pero la semana que viene.",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ],
+      "risa": true,
+      "v": "¡Aplazarme a mí! Me ofendo… pero la semana que viene."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Quien aplaza a todos, protesta el día que la aplazan.",
+      "p": [
+        "neo"
+      ],
+      "v": "Quien aplaza a todos, protesta el día que la aplazan.",
+      "risa": false
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?",
+      "risa": false
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "c341910e61a18b0a",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Sindy le pregunta a Concha si irá a su cumpleaños este sábado, pero Concha posterga la respuesta para la semana siguiente. Sindy responde aplazando la invitación y Concha decide posponer también su indignación.",
+        "quiere": "Sindy quiere que Concha confirme si irá a su cumpleaños.",
+        "impide": "Concha lo aplaza todo y no quiere responder hasta la semana que viene.",
+        "acaba": "Sindy le dice que entonces la invitará la semana que viene y Concha deja su enfado también para más adelante.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 5,
+        "golpe": "Concha lleva su hábito de procrastinar al extremo de posponer incluso el acto de ofenderse.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Sindy invita a Concha a su cumpleaños para este sábado, pero Concha lo pospone para la semana que viene. Sindy responde aplazando la propia invitación y Concha se indigna, pero decide ofenderse también la semana que viene.",
+        "quiere": "Sindy quiere que Concha confirme si asistirá a su cumpleaños el sábado.",
+        "impide": "Concha pospone hablar de la asistencia hasta la semana que viene.",
+        "acaba": "Sindy le dice a Concha que entonces la invitará la semana que viene, y Concha aplaza su indignación para la semana que viene.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 5,
+        "golpe": "Concha se ofende por sufrir su propia medicina (el aplazamiento), pero termina aplazando su propia indignación para la semana siguiente.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Sindy intenta confirmar la asistencia de Concha a su cumpleaños, pero esta pospone la respuesta. Sindy le devuelve la misma actitud, dejando a Concha ofendida por ser tratada con su propia medicina.",
+        "quiere": "Sindy quiere que Concha confirme si irá a su cumpleaños.",
+        "impide": "La costumbre de Concha de posponer todas sus decisiones y compromisos.",
+        "acaba": "Concha se siente ofendida al ser aplazada, mientras Neo y el Nene comentan la ironía y el origen etimológico de la procrastinación.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 5,
+        "golpe": "La hipocresía de Concha al ofenderse por recibir el mismo trato dilatorio que ella aplica sistemáticamente a los demás.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [],
+    "golpe": {
+      "golpe_replica": 5,
+      "golpe": "Concha lleva su hábito de procrastinar al extremo de posponer incluso el acto de ofenderse."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Sindy le pregunta a Concha si irá a su cumpleaños este sábado, pero Concha posterga la respuesta para la semana siguiente. Sindy responde aplazando la invitación y Concha decide posponer también su indignación.",
+      "quiere": "Sindy quiere que Concha confirme si irá a su cumpleaños.",
+      "impide": "Concha lo aplaza todo y no quiere responder hasta la semana que viene.",
+      "acaba": "Sindy le dice que entonces la invitará la semana que viene y Concha deja su enfado también para más adelante."
+    },
+    "fecha": "2027-01-01T08:17:44Z"
+  },
+  "_fuente": "claude",
+  "_generado": "2027-01-01T07:49:40Z"
+}

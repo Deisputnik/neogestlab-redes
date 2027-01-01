@@ -1,0 +1,181 @@
+{
+  "slug": "proposito_decir_no_permiso",
+  "set": "salon3d",
+  "hora": 21,
+  "protagonista": "felipe",
+  "capitulo": 239,
+  "titulo_capitulo": "El propósito de Felipe",
+  "titulo_fijo": "CUANDO TU PROPÓSITO DE AÑO NUEVO ES DECIR QUE NO",
+  "juego": "Felipe quiere aprender a decir que no, pero necesita el permiso de su novia hasta para eso",
+  "premisa_una_frase": "Felipe quiere aprender a decir que no este año, pero tras negarse a hacer la cena pide permiso a su novia para negarse y acaba cocinando.",
+  "giro": "Vanesa contesta «No» a su permiso para negarse a hacer la cena.",
+  "resumen": "Felipe promete aprender a decir que no, se niega a hacer la cena, se asusta y pide permiso para negarse; Vanesa dice que no y él cocina.",
+  "moraleja": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+  "bucle": "El Nene abre preguntando si prometes cosas el uno de enero y cierra con el dato de enero, el mes de Jano, que vuelve a esa pregunta.",
+  "fuente_sabias": {
+    "dato": "La palabra enero viene del latín Ianuarius, «mes de Jano», dios romano de las puertas y de los comienzos, y el mes le estaba consagrado por ser el principio del año.",
+    "fuente": "Online Etymology Dictionary, «January» y «Janus»",
+    "url": "https://www.etymonline.com/word/january"
+  },
+  "comentario": "¿Cuál es tu propósito de año nuevo?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú también prometes cosas el uno de enero?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Este año aprendo a decir que no. Ya practico.",
+      "p": [
+        "felipe",
+        "novia"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "enfado",
+      "t": "Pues practica. ¡Felipe, tengo hambre: haz la cena!",
+      "p": [
+        "novia",
+        "felipe"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "susurra",
+      "t": "No… digo… te pido disculpas. ¿Puedo decir que no?",
+      "p": [
+        "felipe",
+        "novia"
+      ],
+      "gesto": [
+        {
+          "quien": "felipe",
+          "que": "mano_al_pelo"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "seco",
+      "t": "No.",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "giro": true,
+      "risa": true
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "Vale. Cena en veinte minutos.",
+      "p": [
+        "felipe",
+        "novia"
+      ],
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Pidió permiso para negarse a quien manda. Le salió una cena.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que enero es el mes de Jano, dios romano de los comienzos?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-01T07:49:40Z",
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "47e45f2be95ae916",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Felipe intenta cumplir su propósito de año nuevo de aprender a decir que no ante la orden de su novia de hacer la cena. Sin embargo, termina pidiendo permiso para negarse, ella le dice que no y él acata sumisamente.",
+        "quiere": "Felipe quiere aprender a decir que no.",
+        "impide": "Su propia falta de carácter al pedir permiso para negarse y la autoridad de su novia.",
+        "acaba": "Felipe cede y promete tener la cena lista en veinte minutos.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La ironía de querer aprender a decir que no pero terminar pidiendo permiso para hacerlo y ceder de inmediato a hacer la cena.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Felipe intenta cumplir su propósito de año nuevo de aprender a decir que no a su novia. Ella le ordena preparar la cena y él termina cediendo inmediatamente.",
+        "quiere": "Felipe quiere aprender a decir que no.",
+        "impide": "La autoridad y exigencia de su novia.",
+        "acaba": "Felipe acepta preparar la cena a pesar de su intención inicial.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 7,
+        "golpe": "La ironía de que Felipe pida permiso para negarse, lo cual es una contradicción que garantiza su derrota.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Felipe intenta cumplir su propósito de año nuevo de aprender a decir que no a su novia. Ella le ordena preparar la cena y él termina cediendo inmediatamente.",
+        "quiere": "Felipe quiere aprender a decir que no.",
+        "impide": "La autoridad y exigencia de su novia.",
+        "acaba": "Felipe acepta preparar la cena a pesar de su intención inicial.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 7,
+        "golpe": "La ironía de que Felipe pida permiso para negarse, lo cual es una contradicción que garantiza su derrota.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [],
+    "golpe": {
+      "golpe_replica": 6,
+      "golpe": "La ironía de querer aprender a decir que no pero terminar pidiendo permiso para hacerlo y ceder de inmediato a hacer la cena."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Felipe intenta cumplir su propósito de año nuevo de aprender a decir que no ante la orden de su novia de hacer la cena. Sin embargo, termina pidiendo permiso para negarse, ella le dice que no y él acata sumisamente.",
+      "quiere": "Felipe quiere aprender a decir que no.",
+      "impide": "Su propia falta de carácter al pedir permiso para negarse y la autoridad de su novia.",
+      "acaba": "Felipe cede y promete tener la cena lista en veinte minutos."
+    },
+    "fecha": "2027-01-01T08:21:09Z"
+  },
+  "_montado_como": "718_jambo_proposito_decir_no_permiso",
+  "_montado": "2027-01-01T14:15Z"
+}
