@@ -21,7 +21,7 @@
   "motor": "estudio-actions",
   "motor_voz": "voz_eleven",
   "texto": "Cuando pagas más aduana que chorrada\nMándaselo a ese de tu casa que siempre lo lía.\n¿Te ha pasado algo parecido? Cuéntalo con un número del uno al diez.\nSiguiente: otro lío en casa de Rosa. Episodio nuevo cada día en @neogestlab.\n#vidadecasa #humornegro #serieeljambo\nTodo un mundo de apps, hecho para ti → https://neogestlab.com/?src=instagram\nHumor negro de ficción; los personajes son inventados. Voz y personajes generados por IA\n\nMúsica: \"Life of Riley\" de Kevin MacLeod (incompetech.com), licencia CC BY 4.0",
-  "cuando": "2027-01-07T21:30:00+01:00",
+  "cuando": "2027-01-02T21:30:00+01:00",
   "formula": "El Jambo que sabe v5.3",
   "_fuentes": [],
   "_comprobado": "Episodio de humor sin cifras verificables; el giro es de ficción.",
@@ -43,7 +43,7 @@
   },
   "capitulo": 243,
   "titulo_capitulo": "Mil pinzas por una aduana",
-  "renderizado": false,
+  "renderizado": "2027-01-01T20:11:45+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_bucle": true,
   "_avisos_montaje": [
@@ -51,7 +51,10 @@
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/719_jambo_aduana_mil_pinzas.mp4",
   "_duracion_s": 30.6,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "cuando_original": "2027-01-07T21:30:00+01:00",
+  "prioridad_padre": true,
+  "asset": "719_jambo_aduana_mil_pinzas.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/719_jambo_aduana_mil_pinzas.mp4"
 }
