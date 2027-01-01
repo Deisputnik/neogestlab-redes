@@ -2,6 +2,20 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 01/01/2027 13:42 UTC
+
+### CUANDO PAGAS MÁS ADUANA QUE CHORRADA
+Personajes: Padre de Rosa, el Ruskis (más Neo y el Nene en el cierre) · `aduana_mil_pinzas`
+
+el Nene: ¿Tú también pagas aduana por chorradas de un euro?  
+Padre de Rosa: ¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!  
+el Ruskis: Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.  
+Padre de Rosa: ¡Mil iguales! ¡Una aduana, tres euros, y me ahorro doce!  
+Neo: Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.  
+el Nene: ¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?  
+
+Fuente del «¿Sabías que?»: Comisión Europea, Access to Markets: La UE aplica un derecho de aduana de 3 EUR por artículo a los envíos de comercio electrónico de bajo valor — https://trade.ec.europa.eu/access-to-markets/es/news/la-ue-aplica-un-derecho-de-aduana-de-3-eur-por-articulo-los-envios-de-comercio-electronico-de-bajo
+
 ## Tanda del 01/01/2027 07:49 UTC
 
 ### CUANDO TU PROPÓSITO DE AÑO NUEVO ES DECIR QUE NO

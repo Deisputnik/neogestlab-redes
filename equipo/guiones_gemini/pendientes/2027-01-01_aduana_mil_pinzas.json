@@ -1,0 +1,89 @@
+{
+  "slug": "aduana_mil_pinzas",
+  "set": "portal",
+  "hora": 19,
+  "protagonista": "padre",
+  "capitulo": 241,
+  "titulo_capitulo": "Mil pinzas por una aduana",
+  "titulo_fijo": "CUANDO PAGAS MÁS ADUANA QUE CHORRADA",
+  "juego": "El padre de Rosa quiere ahorrarse la aduana de sus chorradas y acaba pidiendo mil iguales.",
+  "premisa_una_frase": "El padre protesta porque cinco chorradas de un euro le cuestan quince de aduana; el Ruskis le dice que pida cinco iguales y él, para ahorrar doce, pide mil.",
+  "giro": "El padre pide mil pinzas iguales para ahorrarse doce euros de aduana.",
+  "resumen": "Quince euros de aduana por cinco chorradas llevan al padre a pedir mil iguales al consejo del Ruskis, para ahorrar doce euros.",
+  "moraleja": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+  "bucle": "El Nene abre preguntando si pagas aduana por chorradas de un euro y cierra con el dato de los 3 euros por producto distinto, que vuelve a esa pregunta.",
+  "fuente_sabias": {
+    "dato": "Desde el 1 de julio de 2026 la UE aplica un derecho de aduana de 3 euros por artículo (mercancías con la misma clasificación arancelaria) en envíos de comercio electrónico de hasta 150 euros.",
+    "fuente": "Comisión Europea, Access to Markets: La UE aplica un derecho de aduana de 3 EUR por artículo a los envíos de comercio electrónico de bajo valor",
+    "url": "https://trade.ec.europa.eu/access-to-markets/es/news/la-ue-aplica-un-derecho-de-aduana-de-3-eur-por-articulo-los-envios-de-comercio-electronico-de-bajo"
+  },
+  "comentario": "¿Cuál es la mayor tontería que has comprado por ahorrar unos euros?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú también pagas aduana por chorradas de un euro?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "grita",
+      "t": "¡Ruskis, quinse euros de aduana por sinco chorradas de un euro!",
+      "p": [
+        "padre",
+        "ruskis"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "ruskis",
+      "emo": "seco",
+      "t": "Cada cosa distinta paga aparte. Pide cinco iguales y pagas una.",
+      "p": [
+        "ruskis",
+        "padre"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "padre",
+      "emo": "chulea",
+      "giro": true,
+      "risa": true,
+      "t": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro doce!",
+      "p": [
+        "padre",
+        "ruskis"
+      ]
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que desde julio la UE cobra 3 euros por cada producto distinto en paquetes baratos?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-01T13:42:07Z"
+}
