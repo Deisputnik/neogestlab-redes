@@ -1,13 +1,5 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
-2026-12-29 23:24  comentario con resumen falló (rosendo:jv5CdsBBOVM):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
 2026-12-30 00:28  rec622_rn_resguardo_tinte_bata_reclamacion: publicando…
 2026-12-30 00:29  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
 2026-12-30 00:30  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
@@ -591,6 +583,14 @@
 2027-01-01 14:12  comentario con resumen publicado: youtube:BL4s8dsH11E
 2027-01-01 14:12  comentario con resumen publicado: tiktok:6b3797c61ba085e36dd4482f
 2027-01-01 14:12  comentario con resumen falló (rosendo:theafXPvZwE):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
+2027-01-01 15:21  comentario con resumen falló (rosendo:theafXPvZwE):     "reason": "insufficientPermissions"
       }
     ],
     "status": "PERMISSION_DENIED",
