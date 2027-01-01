@@ -43,7 +43,7 @@
   },
   "capitulo": 240,
   "titulo_capitulo": "El regalo",
-  "renderizado": false,
+  "renderizado": "2027-01-01T10:11:55+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_bucle": true,
   "_avisos_montaje": [
@@ -51,7 +51,9 @@
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 380 caracteres)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/716_jambo_cumple_nada_bucle.mp4",
   "_duracion_s": 33.6,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "_master_ciclo": "2027-01-01T10:11:34+00:00: LUFS -14.7 / pico -1.4 -> -14.2 / -1.9",
+  "asset": "716_jambo_cumple_nada_bucle.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/716_jambo_cumple_nada_bucle.mp4"
 }

@@ -43,7 +43,7 @@
   },
   "capitulo": 239,
   "titulo_capitulo": "El táper",
-  "renderizado": false,
+  "renderizado": "2027-01-01T10:11:32+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_bucle": true,
   "_avisos_montaje": [
@@ -51,7 +51,9 @@
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "reparto de ElevenLabs (capítulo entero, ≈ 377 caracteres)",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/712_jambo_taper_alquiler_bucle.mp4",
   "_duracion_s": 34.7,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "_master_ciclo": "2027-01-01T10:10:59+00:00: LUFS -14.7 / pico -2.1 -> -14.1 / -1.7",
+  "asset": "712_jambo_taper_alquiler_bucle.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/712_jambo_taper_alquiler_bucle.mp4"
 }

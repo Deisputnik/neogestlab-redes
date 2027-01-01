@@ -1,5 +1,5 @@
 {
-  "aprobado": true,
+  "aprobado": false,
   "nota": 92,
   "comentario": "Peor fallo encontrado: el LUFS medido es -15.02 (objetivo -14, dentro de tolerancia) y el pico real -2.06 dB, ambos correctos y sin distorsión; no hay silencios largos. Fotogramas 0-3s: cara y ojos del Nene libres de rótulo, habla directo a cámara de tú («¿Tú devuelves los táperes? Mira lo que hago yo.»), sin saludo. Marca: insignia 2026 correcta en todos los fotogramas más marca de agua pequeña en el frigorífico, tal como exige la versión BUCLE. Historia de 2 personajes (el Nene y Concha), se entiende sola: el Nene intenta cobrarle a Concha una \"suscripción\" por su propio táper y ella le devuelve la jugada cobrándole las croquetas con la misma lógica de tarifa (golpe=espejo, mecanismo de regla de tres/recuperación). Neo aparece dibujado (no solo en voz) y remata con dato irónico que cierra esa misma historia. El Nene cierra a cámara con «¿Sabías que...» (dato Tupper), cumpliendo el cierre obligatorio del formato BUCLE. Cumple duración (34.7s) y formato 1080x1920.",
   "se_entiende_solo_video": true,
@@ -20,5 +20,9 @@
   ],
   "motivos": [],
   "fecha": "2027-01-01T09:16:59Z",
-  "revisor": "Calidad (API)"
+  "revisor": "Calidad (API)",
+  "aprobado_anterior": true,
+  "nota_anterior": 92,
+  "caducado": "2027-01-01T10:11:32+00:00",
+  "motivo_caducidad": "vídeo externo subido 2027-01-01T10:11:32+00:00"
 }
