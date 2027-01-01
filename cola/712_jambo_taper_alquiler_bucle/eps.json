@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "712_jambo_taper_alquiler_bucle",
+    "set": "cocina3d",
+    "hora": 19,
+    "moraleja": "Alquiló una fiambrera ajena y ahora paga por cenar.",
+    "titulo_fijo": "CUANDO NO DEVUELVES EL TÁPER",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú devuelves los táperes? Mira lo que hago yo.",
+        "t": "¿Tú devuelves los táperes? Mira lo que hago yo.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Hijo, devuélveme mi táper, coño.",
+        "t": "Hijo, devuélveme mi táper, coño.",
+        "p": [
+          "conchaqueton",
+          "jambo"
+        ],
+        "emo": "cansado",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Precio de amigo, señora: dos euros al mes y lo sigue usando.",
+        "t": "Precio de amigo, señora: dos euros al mes y lo sigue usando.",
+        "p": [
+          "jambo",
+          "conchaqueton"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Vale. Hoy he hecho croquetas. Para ti no hay.",
+        "t": "Vale. Hoy he hecho croquetas. Para ti no hay.",
+        "p": [
+          "conchaqueton",
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Señora, que no ceno desde ayer.",
+        "t": "Señora, que no ceno desde ayer.",
+        "p": [
+          "jambo",
+          "conchaqueton"
+        ],
+        "emo": "triste",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "conchaqueton",
+        "v": "Plan básico, hijo: dos euros la croqueta.",
+        "t": "Plan básico, hijo: dos euros la croqueta.",
+        "p": [
+          "conchaqueton",
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Alquiló una fiambrera ajena y ahora paga por cenar.",
+        "t": "Alquiló una fiambrera ajena y ahora paga por cenar.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que el táper se llama así por un señor apellidado Tupper?",
+        "t": "¿Sabías que el táper se llama así por un señor apellidado Tupper?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

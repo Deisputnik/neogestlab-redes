@@ -1,0 +1,196 @@
+{
+  "set": "salon3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "slug": "cumple_nada_bucle",
+  "protagonista": "felipe",
+  "capitulo": 240,
+  "titulo_capitulo": "El regalo",
+  "titulo_fijo": "CUANDO DICES QUE NO QUIERES NADA",
+  "juego": "Vanesa dice que no quiere nada por su cumpleaños y Felipe le regala un día sin hacer nada",
+  "premisa_una_frase": "Vanesa dice que no quiere nada por su cumpleaños esperando un regalazo y Felipe le da un día sin tareas",
+  "giro": "Vanesa decide cumplir años todos los días",
+  "resumen": "Vanesa se enfada por no tener regalo, descubre que Felipe ha hecho las tareas y decide que sea siempre su cumpleaños",
+  "moraleja": "Regaló un día libre y firmó cadena perpetua de plancha.",
+  "bucle": "Tras el dato de la canción vuelve la pregunta de si dices que no quieres nada",
+  "fuente_sabias": {
+    "dato": "En Estados Unidos, hasta 2016 Warner cobraba derechos por usar la canción Cumpleaños feliz en grabaciones y películas",
+    "fuente": "ClickOnDetroit, resolución del juez sobre Happy Birthday",
+    "url": "https://www.clickondetroit.com/news/2016/06/28/happy-birthday-song-becomes-public-domain-judge-rules"
+  },
+  "comentario": "¿Qué dices tú cuando no quieres nada?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "Oye, jefa, ¿tú dices «nada» esperando un regalazo?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "Oye, jefa, ¿tú dices «nada» esperando un regalazo?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "seco",
+      "t": "Felipe, por mi cumple no quiero nada. Y punto.",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "v": "Felipe, por mi cumple no quiero nada. Y punto.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Perdona, perdona… Hecho.",
+      "p": [
+        "felipe",
+        "novia"
+      ],
+      "v": "Perdona, perdona… Hecho.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "grita",
+      "t": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "risa": true,
+      "v": "Felipe, ¿ni un detalle? ¡La plancha, ya!"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "triste",
+      "t": "Perdona: hoy tú nada. Planché yo.",
+      "p": [
+        "felipe",
+        "novia"
+      ],
+      "v": "Perdona: hoy tú nada. Planché yo.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "novia",
+      "emo": "chulea",
+      "t": "Felipe, a partir de hoy es mi cumple cada día.",
+      "p": [
+        "novia",
+        "felipe"
+      ],
+      "giro": true,
+      "risa": true,
+      "v": "Felipe, a partir de hoy es mi cumple cada día."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Regaló un día libre y firmó cadena perpetua de plancha.",
+      "p": [
+        "neo"
+      ],
+      "v": "Regaló un día libre y firmó cadena perpetua de plancha.",
+      "risa": false
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que en Estados Unidos, hasta 2016, «Cumpleaños feliz» en el cine se pagaba?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Sabías que en Estados Unidos, hasta 2016, «Cumpleaños feliz» en el cine se pagaba?",
+      "risa": false
+    }
+  ],
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [
+      "voces: con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Felipe pregunta inocentemente, Vanesa exige imperativa nombrando a su pareja, y el Nene usa la labia y la picardía callejera."
+    ],
+    "huella": "4104b5c037a121a6",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "La novia de Felipe le pide que no le regale nada por su cumpleaños, pero al ver que él le hace caso, se enfada y le exige que planche. Felipe decide planchar él mismo, lo que provoca que ella declare que su cumpleaños será a partir de ahora todos los días.",
+        "quiere": "La novia de Felipe quiere un regalo a pesar de haber dicho que no quería nada.",
+        "impide": "La literalidad de Felipe al tomarse en serio la petición inicial de su novia.",
+        "acaba": "La novia de Felipe impone una condición abusiva para obtener trabajo doméstico diario de él.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La novia de Felipe convierte su capricho en una norma permanente para explotar a Felipe.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "La novia de Felipe le pide que no le regale nada por su cumpleaños, pero al ver que él le hace caso, se enfada y le exige que planche. Felipe decide planchar él mismo, lo que provoca que ella declare que su cumpleaños será a partir de ahora todos los días.",
+        "quiere": "La novia de Felipe quiere un regalo a pesar de haber dicho que no quería nada.",
+        "impide": "La literalidad de Felipe al tomarse en serio la petición inicial de su novia.",
+        "acaba": "La novia de Felipe impone una condición abusiva para obtener trabajo doméstico diario de él.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La novia de Felipe convierte su capricho en una norma permanente para explotar a Felipe.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "El Nene y la novia de Felipe hablan de pedir 'nada' por el cumpleaños esperando regalos, y Felipe se lo toma al pie de la letra. Al final, tras la exigencia de la novia, Felipe decide planchar él y ella declara que su cumpleaños será todos los días.",
+        "quiere": "La novia de Felipe quiere regalos por su cumple a pesar de decir que no quiere nada.",
+        "impide": "Que Felipe le toma la palabra de no querer nada y le ofrece planchar él en su lugar.",
+        "acaba": "La novia de Felipe declara que su cumpleaños es a partir de ahora todos los días.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "La novia convierte una trampa de indirectas en una condena permanente al declarar que su cumpleaños es diario.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [
+      "con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): Felipe pregunta inocentemente, Vanesa exige imperativa nombrando a su pareja, y el Nene usa la labia y la picardía callejera."
+    ],
+    "golpe": {
+      "golpe_replica": 6,
+      "golpe": "La novia de Felipe convierte su capricho en una norma permanente para explotar a Felipe."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "La novia de Felipe le pide que no le regale nada por su cumpleaños, pero al ver que él le hace caso, se enfada y le exige que planche. Felipe decide planchar él mismo, lo que provoca que ella declare que su cumpleaños será a partir de ahora todos los días.",
+      "quiere": "La novia de Felipe quiere un regalo a pesar de haber dicho que no quería nada.",
+      "impide": "La literalidad de Felipe al tomarse en serio la petición inicial de su novia.",
+      "acaba": "La novia de Felipe impone una condición abusiva para obtener trabajo doméstico diario de él."
+    },
+    "fecha": "2026-12-31T19:06:07Z"
+  },
+  "_descarte_anulado": {
+    "motivo": "duplicado: ya hay un episodio con el título «CUANDO DICES QUE NO QUIERES NADA»",
+    "cuando": "2027-01-01T02:42Z",
+    "por_que": "falso duplicado: coincidía con el capítulo retirado sin publicar al que sustituye"
+  },
+  "_sustituye": "706_jambo_no_quiero_nada",
+  "_generado": "2026-12-31T19:03:14Z"
+}

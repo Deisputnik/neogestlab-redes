@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "716_jambo_cumple_nada_bucle",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "Regaló un día libre y firmó cadena perpetua de plancha.",
+    "titulo_fijo": "CUANDO DICES QUE NO QUIERES NADA",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "Oye, jefa, ¿tú dices «nada» esperando un regalazo?",
+        "t": "Oye, jefa, ¿tú dices «nada» esperando un regalazo?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "Felipe, por mi cumple no quiero nada. Y punto.",
+        "t": "Felipe, por mi cumple no quiero nada. Y punto.",
+        "p": [
+          "novia",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Perdona, perdona… Hecho.",
+        "t": "Perdona, perdona… Hecho.",
+        "p": [
+          "felipe",
+          "novia"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
+        "t": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
+        "p": [
+          "novia",
+          "felipe"
+        ],
+        "emo": "grita",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Perdona: hoy tú nada. Planché yo.",
+        "t": "Perdona: hoy tú nada. Planché yo.",
+        "p": [
+          "felipe",
+          "novia"
+        ],
+        "emo": "triste",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "novia",
+        "v": "Felipe, a partir de hoy es mi cumple cada día.",
+        "t": "Felipe, a partir de hoy es mi cumple cada día.",
+        "p": [
+          "novia",
+          "felipe"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Regaló un día libre y firmó cadena perpetua de plancha.",
+        "t": "Regaló un día libre y firmó cadena perpetua de plancha.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que en Estados Unidos, hasta 2016, «Cumpleaños feliz» en el cine se pagaba?",
+        "t": "¿Sabías que en Estados Unidos, hasta 2016, «Cumpleaños feliz» en el cine se pagaba?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]
