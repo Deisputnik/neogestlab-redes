@@ -1,11 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-01 10:13 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2027-01-01 10:15 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| 712_jambo_taper_alquiler_bucle | sin_nota | Calidad | 58.3 | R2 |
-| 716_jambo_cumple_nada_bucle | sin_nota | Calidad | 82.3 | R2 |
+| 716_jambo_cumple_nada_bucle | rechazada | Creador | 82.2 | ninguna |
 
 ## Acciones de esta pasada
 - (ninguna)

@@ -1,13 +1,12 @@
 {
- "hora_utc": "2027-01-01 10:13 UTC",
+ "hora_utc": "2027-01-01 10:15 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
-  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1157 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1159 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -106,30 +105,21 @@
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "712_jambo_taper_alquiler_bucle",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 58.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
-  },
-  {
    "pieza": "716_jambo_cumple_nada_bucle",
-   "tipo": "sin_nota",
-   "rol": "Calidad",
-   "urgencia": 1,
-   "horas_para_salir": 82.3,
-   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
-   "regla": "R2"
+   "tipo": "rechazada",
+   "rol": "Creador",
+   "urgencia": 0,
+   "horas_para_salir": 82.2,
+   "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
+   "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 1,
   "por_tipo": {
-   "sin_nota": 2
+   "rechazada": 1
   },
-  "con_accion_auto": 2,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -138,7 +128,7 @@
   "aprobadas": 13
  },
  "cola": {
-  "neo_futuros": 2,
+  "neo_futuros": 3,
   "guiones_pendientes": 2,
   "montadas": []
  },
