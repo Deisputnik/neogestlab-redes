@@ -9,7 +9,7 @@
 | 719_jambo_aduana_mil_pinzas | sin_render | Supervisor | 144.7 | R7 |
 
 ## Acciones de esta pasada
-- 2027-01-01T19:46:06Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2027-01-01T09:03:17Z · R6 · montar_episodio.py · montado
