@@ -44,7 +44,7 @@ def spec(g, voz, carpeta):
         escenas[-1]["_corte"] = (ini, dur)
     return {"version": 1, "format": "9:16", "fps": 30, "dibujo": "pulido", "music": {"track": "kmacleod:" + MUSICA, "url": "/musica/" + MUSICA},
             "subtitles": {"enabled": True, "words": 3, "style": "amarillo", "emojis": False, "size": 0.07},
-            "brand": {"watermark": False, "progress": True}, "sfx": {"enabled": True, "volume": 0.5}, "scenes": escenas}
+            "brand": {"watermark": False, "progress": True}, "sfx": {"enabled": True, "volume": 0.5}, "sinMarcaCasa": True, "scenes": escenas}
 
 
 def main(slug):

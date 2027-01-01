@@ -41,8 +41,10 @@ function marco(g, x, y, w, h, madera, dentro) {
 }
 
 const SUELO = 1390;
+let sinMarca = false; // personajes ajenos a la empresa (p. ej. Matías)
 /** La marca de la casa, discreta, en un objeto de la estancia. */
 function marca(g, x, y, w, h) {
+  if (sinMarca) return;
   pieza(g, rr(x - w / 2, y - h / 2, w, h, 6), "#15324f", 3);
   g.textAlign = "center"; g.font = `800 ${Math.round(w / 5.6)}px Montserrat, sans-serif`;
   g.fillStyle = "#5fe0d2"; g.fillText("NEOGEST", x, y - 1); g.fillStyle = "#fff"; g.fillText("LAB", x, y + w / 5.4);
@@ -130,7 +132,7 @@ function estante(g) {
   // calendario de la empresa, discreto
   const c = rr(886, 770, 122, 172, 5); arrojada(g, c, 9, 10); pieza(g, c, "#f8f4ea", 4);
   rect(g, 888, 772, 118, 48, "#15324f");
-  g.fillStyle = "#5fe0d2"; g.font = "800 19px Montserrat, sans-serif"; g.textAlign = "center"; g.fillText("NEOGEST", 947, 794); g.fillStyle = "#ffffff"; g.font = "700 15px Montserrat, sans-serif"; g.fillText("LAB", 947, 812);
+  if (!sinMarca) { g.fillStyle = "#5fe0d2"; g.font = "800 19px Montserrat, sans-serif"; g.textAlign = "center"; g.fillText("NEOGEST", 947, 794); g.fillStyle = "#ffffff"; g.font = "700 15px Montserrat, sans-serif"; g.fillText("LAB", 947, 812); }
   for (let f = 0; f < 4; f++) for (let k = 0; k < 5; k++) rect(g, 900 + k * 21, 836 + f * 24, 12, 11, f === 2 && k === 3 ? "#c0392b" : "#b9b2a4");
   pieza(g, ov(947, 764, 6, 6), "#8a8f9a", 3);
 }
@@ -371,10 +373,11 @@ function oscuridad(g, noche, pintar) {   // estancias con ventana: la noche baja
 }
 
 const cache = new Map();
-export function dibujarDecoradoLinea(ctx, set, W, H, noche) {
+export function dibujarDecoradoLinea(ctx, set, W, H, noche, ocultaMarca = false) {
+  sinMarca = ocultaMarca;
   const sala = SALAS[set];
   if (!sala) return false;
-  const k = `${sala}_${noche ? 1 : 0}`;
+  const k = `${sala}_${noche ? 1 : 0}_${ocultaMarca ? 1 : 0}`;
   let cv = cache.get(k);
   if (!cv) {
     cv = document.createElement("canvas"); cv.width = 1080 * ESCALA; cv.height = 1920 * ESCALA;

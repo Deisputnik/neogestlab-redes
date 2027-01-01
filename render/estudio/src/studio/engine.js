@@ -754,7 +754,7 @@ function drawStage(ctx, item, lt, W, H, cache, absT, spec) {
   // 25/12/2026: si la foto del decorado no cargó, se pinta el decorado de dibujo equivalente (`bg.respaldo`).
   const set = bg.respaldo && isSet3d(bg.set) && falloDecorado3d(bg.set, esNoche3d(bg)) ? bg.respaldo : bg.set;
   const linea = pro && spec.decorados !== "foto" && tieneDecoradoLinea(set);
-  if (linea) dibujarDecoradoLinea(ctx, set, W, H, esNoche3d(bg));
+  if (linea) dibujarDecoradoLinea(ctx, set, W, H, esNoche3d(bg), spec.sinMarcaCasa === true);
   else drawSet(ctx, set || "oficina", W, H, absT, { night: isSet3d(set) ? esNoche3d(bg) : bg.night, hour: bg.hour, logo: cache.get(LOGO_URL) });
   if (pro) {
     if (!linea) drawForeground(ctx, set || "oficina", W, H);
