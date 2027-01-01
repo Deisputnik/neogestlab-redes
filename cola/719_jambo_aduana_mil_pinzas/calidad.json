@@ -1,28 +1,25 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Segundo 0-1: Jambo Reseco en primer plano en el portal, mirando a cámara, dice \"¿Tú también pagas aduana por chorradas de un euro?\" — habla al espectador de tú desde el fotograma 0, ojos y cara libres de rótulo. Peor fallo encontrado: el cierre visual (gesto de vergüenza/susto de Jambo Reseco) se queda algo apagado para lo que pide un bucle redondo, y el empalme primer/último plano es casi idéntico pero no perfecto (posición de la mano ligeramente distinta). Aun así cumple lo exigido: habla de tú en el segundo 1, historia corta y clara entre padre y Ruskis (2 personajes) con Jambo Reseco de presentador/cierre, remate de Neo visible y dibujado que cierra esa misma historia con un dato frío (995 chorradas de más por ahorrar 12€), cierre con pregunta \"¿Sabías que...?\" de Jambo Reseco a cámara, duración 30.6s, insignia 2026 correcta en todos los fotogramas, audio limpio (-14.74 LUFS, pico -1.5dB, sin silencios). Texto del post con cierre fijo, aviso de IA, atribución musical y pregunta con cifra.",
+  "comentario": "Segundo 0-1: Jambo Reseco en primer plano en el portal, mirando a cámara, dice \"¿Tú también pagas aduana por chorradas de un euro?\" — habla al espectador de tú desde el fotograma 0, cara y ojos libres de rótulo. Peor fallo encontrado: el empalme bucle (primer plano t=0.3 vs último plano t=30.35) es muy similar pero no pixel-perfecto (ligerísima diferencia en la posición de la lágrima de sudor y el ángulo de la cabeza), así que el bucle se nota un pelín si se repite varias veces seguidas; no hay silencio ni fundido detectado, así que el corte en sí es correcto. Cumple lo exigido por la versión BUCLE: habla de tú en el segundo 1, historia corta y clara entre 2 personajes (padre y Ruskis, con Jambo Reseco de presentador/cierre) que se entiende sola, comentario final de Neo visible y dibujado que cierra esa misma historia con un dato frío (995 chorradas de más por ahorrar 12€), cierre con \"¿Sabías que...?\" de Jambo Reseco a cámara (subtítulos finales \"DISTINTO EN PAQUETES\" / \"BARATOS\" coherentes con esa frase), duración 30.6s. Insignia 2026 correcta en todos los fotogramas inspeccionados (coincide con la referencia oficial). Audio limpio: -14.74 LUFS, pico -1.5dB, sin silencios. Texto del post con cierre fijo, aviso de IA, atribución musical sin duplicar y pregunta con cifra; YouTube con #Shorts. El chiste tiene mecanismo claro (lógica absurda defendida en serio + literalidad y cifra exacta de Neo) y no suena a folleto.",
   "se_entiende_solo_video": true,
-  "historia_en_dos_frases": "El padre se queja de pagar 15€ de aduana por 5 chorradas distintas de un euro; el Ruskis le explica que agrupando productos iguales solo se paga una vez, así que el padre, para ahorrarse 12€, acaba pidiendo mil pinzas iguales.",
+  "historia_en_dos_frases": "El padre se queja ante el Ruskis de pagar 15€ de aduana por cinco chorradas de un euro cada una; cuando el Ruskis le explica que agrupando productos iguales solo se paga una vez, el padre lleva el consejo al absurdo y pide mil pinzas iguales solo para ahorrarse 12€.",
   "risas_detectadas": [
     {
       "frase": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!",
-      "mecanismo": "lógica absurda defendida en serio: el padre se cree muy listo llevando el consejo del Ruskis a un extremo disparatado (comprar 1000 pinzas) para ahorrar solo 12€"
+      "mecanismo": "lógica absurda defendida en serio: el padre lleva el consejo del Ruskis (comprar iguales para pagar una sola aduana) a un extremo disparatado, comprando mil unidades para ahorrarse solo 12 euros"
     },
     {
       "frase": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
-      "mecanismo": "literalidad y cifra exacta: Neo expone fríamente el disparate con el número concreto, dejando al padre en evidencia"
+      "mecanismo": "literalidad y cifra exacta: Neo expone con frialdad de trámite el disparate con el número concreto, dejando al padre en evidencia"
     }
   ],
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase ('¿Tú también pagas aduana por chorradas de un euro?') son 8 palabras que plantean en mitad del lío (dinero/aduana) una pregunta que engancha porque solo se resuelve con el desenlace absurdo del padre pidiendo mil pinzas; no es un saludo ni una queja suelta."
+    "por_que": "La primera frase ('¿Tú también pagas aduana por chorradas de un euro?', 9 palabras) se lanza en mitad del lío, con dinero (aduana) de por medio, y plantea una pregunta que engancha porque solo se resuelve al ver el desenlace absurdo del padre pidiendo mil pinzas; no es saludo ni queja suelta."
   },
   "motivos": [],
-  "fecha": "2027-01-01T19:52:18Z",
+  "fecha": "2027-01-01T20:13:07Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2027-01-01T20:11:45+00:00",
-  "motivo_caducidad": "vídeo externo subido 2027-01-01T20:11:45+00:00"
+  "render": "2027-01-01T20:11:45+00:00"
 }
