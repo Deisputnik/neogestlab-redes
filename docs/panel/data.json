@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T03:11:48Z",
+ "generado": "2027-01-01T10:27:16Z",
  "items": [
   {
    "id": "688_sabias_que_pildoras_de_tomate",
@@ -28,8 +28,8 @@
    ],
    "cuando": "2027-01-01T21:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 91,
    "enlaces": {}
   },
   {
@@ -43,8 +43,8 @@
    ],
    "cuando": "2027-01-02T21:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 92,
    "enlaces": {}
   },
   {
@@ -54,12 +54,43 @@
    "redes": [
     "instagram",
     "youtube",
-    "facebook"
+    "facebook",
+    "tiktok"
    ],
    "cuando": "2027-01-02T11:30:00+01:00",
    "publicado_en": "",
-   "estado": "en render",
-   "calidad": null,
+   "estado": "aprobado",
+   "calidad": 91,
+   "enlaces": {}
+  },
+  {
+   "id": "712_jambo_taper_alquiler_bucle",
+   "tipo": "episodio",
+   "titulo": "Cuando no devuelves el táper 🏠",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2027-01-03T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "aprobado",
+   "calidad": 92,
+   "enlaces": {}
+  },
+  {
+   "id": "716_jambo_cumple_nada_bucle",
+   "tipo": "episodio",
+   "titulo": "Cuando dices que no quieres nada 🏠",
+   "redes": [
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "cuando": "2027-01-04T21:30:00+01:00",
+   "publicado_en": "",
+   "estado": "rechazado",
+   "calidad": 86,
    "enlaces": {}
   },
   {
@@ -205,26 +236,6 @@
    "enlaces": {
     "instagram": "https://www.instagram.com/reel/Dgk-l70T3Ue/",
     "youtube": "https://youtube.com/shorts/boNzR6C4czA"
-   }
-  },
-  {
-   "id": "548_jambo_tupper_lentejas_congelador",
-   "tipo": "episodio",
-   "titulo": "Cuando abres un tupper y no sabes el año 🏠",
-   "redes": [
-    "instagram",
-    "youtube",
-    "facebook",
-    "tiktok"
-   ],
-   "cuando": "2026-12-02T10:07:43+01:00",
-   "publicado_en": "2026-12-02T09:10:50+00:00",
-   "estado": "publicado",
-   "calidad": 92,
-   "enlaces": {
-    "instagram": "https://www.instagram.com/reel/DgcM0-GNpJY/",
-    "youtube": "https://youtube.com/shorts/LOvQAAiN_2E",
-    "facebook": "https://www.facebook.com/reel/1091914707205350"
    }
   },
   {
@@ -4185,7 +4196,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2027-01-01 08:00 UTC",
+  "reinicio_utc": "2027-01-02 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
@@ -4193,7 +4204,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 20,
+    "libres_hoy": 19,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
@@ -4223,7 +4234,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 60,
+   "peticiones_libres": 59,
    "episodios": 6
   },
   "manana": {
