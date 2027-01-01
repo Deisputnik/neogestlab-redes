@@ -1,22 +1,24 @@
 {
- "hora_utc": "2027-01-01 03:11 UTC",
+ "hora_utc": "2027-01-01 06:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2026-12-31T11:10:53Z",
+   "hora": "2027-01-01T06:10:40Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R7 render_episodios.yml: no se lanza (ya hay una ejecución en cola o en curso)",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-31T11:10:53Z",
    "regla": "R10",
@@ -98,45 +100,36 @@
     "709_jambo_derrama_peaje_puerta_bucle"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2027-01-01T06:10:40Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
  "atascos": [
   {
-   "pieza": "708_jambo_salir_grupo_familiar_bucle",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 17.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
    "pieza": "710_sabias_que_nintendo_naipes_hanafuda",
    "tipo": "sin_render",
    "rol": "Supervisor",
    "urgencia": 1,
-   "horas_para_salir": 31.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
-  },
-  {
-   "pieza": "709_jambo_derrama_peaje_puerta_bucle",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 41.3,
+   "horas_para_salir": 28.3,
    "motivo": "pendiente de render del ciclo",
    "regla": "R7"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 1,
   "por_tipo": {
-   "sin_render": 3
+   "sin_render": 1
   },
-  "con_accion_auto": 3,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -476,7 +469,7 @@
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-31T22:53:09Z",
   "R7:render_episodios.yml": "2027-01-01T03:10:01Z",
-  "R8:guionista_gemini.yml": "2027-01-01T02:41:46Z",
+  "R8:guionista_gemini.yml": "2027-01-01T06:10:40Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-31T11:10:53Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
