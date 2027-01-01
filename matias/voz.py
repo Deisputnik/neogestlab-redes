@@ -1,84 +1,81 @@
-"""Voz de un guion de Matías con ElevenLabs (orden del dueño: los créditos de Eleven son para voces).
-Usa la clave con más saldo. Guarda matias/voces/<slug>.mp3 y .json (palabras con sus tiempos)."""
-import base64, json, os, subprocess, sys, urllib.request
+"""Voz de un guion de Matías: la voz gratuita de Felipe en El Jambo (Gemini TTS; orden del dueño 02/01/2027: «la que usa Felipe, es gratis»).
+Guarda matias/voces/<slug>.mp3 y .json (las palabras del guion con sus tiempos, medidos con Whisper)."""
+import base64, difflib, json, os, struct, subprocess, sys, time, urllib.error, urllib.request
 D = os.path.dirname(os.path.abspath(__file__))
-API = "https://api.elevenlabs.io"
-VOZ = "9ZO1spxvhrxOOrY16KSJ"   # la voz de Felipe en El Jambo (orden del dueño 02/01/2027: «utiliza a Felipe»)
-MARGEN = 2000   # caracteres que nunca se gastan de una cuenta
+VOZ = "voice_8cpbu1bdppu8"   # voz diseñada de Felipe (equipo/voz_gemini.json); solo existe en el proyecto de GEMINI_API_KEY
+MODELOS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts")
+ESTILO = "warm, clear and energetic, European Spanish from Spain, talks straight to the listener, fast, no pauses"
+norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
 
 
-def pide(ruta, clave, cuerpo=None):
-    r = urllib.request.Request(API + ruta, data=json.dumps(cuerpo).encode() if cuerpo else None,
-                               headers={"xi-api-key": clave, "Content-Type": "application/json"})
-    with urllib.request.urlopen(r, timeout=180) as x:
-        return json.loads(x.read())
-
-
-def elige_clave(hacen_falta):
-    mejor = None
-    for n in ("ELEVENLABS_API_KEY_MATIAS", "ELEVENLABS_API_KEY", "ELEVENLABS_API_KEY_2", "ELEVENLABS_API_KEY_3"):
-        c = os.environ.get(n, "").strip()
-        if not c:
+def alinea(frases, oidas):
+    """Palabras del guion {w,a,b}: las que Whisper reconoce llevan su tiempo; las demás se reparten en el hueco."""
+    guion = [w for f in frases for w in f.split()]
+    sm = difflib.SequenceMatcher(None, [norm(w) for w in guion], [norm(o["w"]) for o in oidas], autojunk=False)
+    t = [None] * len(guion)
+    for i, j, n in sm.get_matching_blocks():
+        for k in range(n):
+            t[i + k] = (oidas[j + k]["a"], oidas[j + k]["b"])
+    parecido = sum(x is not None for x in t) / len(guion)
+    i = 0
+    while i < len(guion):
+        if t[i]:
+            i += 1
             continue
+        j = i
+        while j < len(guion) and not t[j]:
+            j += 1
+        a = t[i - 1][1] if i else 0.0
+        b = t[j][0] if j < len(guion) else oidas[-1]["b"]
+        paso = max(b - a, 0.05 * (j - i)) / (j - i)
+        for k in range(i, j):
+            t[k] = (a + paso * (k - i), a + paso * (k - i + 1))
+        i = j
+    return [{"w": w, "a": round(a, 3), "b": round(b, 3)} for w, (a, b) in zip(guion, t)], parecido
+
+
+def pide(frases):
+    cuerpo = {"contents": [{"role": "user", "parts": [{"text": f, "speech_metadata": {"style": ESTILO}} for f in frases]}],
+              "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"voice": VOZ}}}}
+    for modelo in MODELOS:
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent", data=json.dumps(cuerpo).encode(),
+                                     method="POST", headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
         try:
-            s = pide("/v1/user/subscription", c)
-        except Exception as ex:
-            print(f"{n}: no sirve ({ex})")
+            with urllib.request.urlopen(req, timeout=300) as r:
+                partes = json.loads(r.read())["candidates"][0]["content"]["parts"]
+        except urllib.error.HTTPError as e:
+            print(modelo, e.code, e.read()[:200], flush=True)
+            time.sleep(5)
             continue
-        libre = s["character_limit"] - s["character_count"]
-        print(f"{n}: plan {s.get('tier')}, {libre} libres")
-        if libre - MARGEN >= hacen_falta and (not mejor or libre > mejor[0]):
-            mejor = (libre, c)
-    if not mejor:
-        raise SystemExit("Ninguna clave de ElevenLabs con saldo")
-    return mejor[1]
-
-
-def elige_voz(clave):
-    fija = os.environ.get("MATIAS_VOZ") or VOZ
-    if fija:
-        return fija
-    voces = pide("/v1/voices", clave)["voices"]
-
-    def nota(v):
-        l = v.get("labels") or {}
-        es = l.get("language") == "es" or any(i.get("language") == "es" for i in v.get("verified_languages") or [])
-        return (v["name"].lower().startswith("johnny") is False, l.get("gender") == "male", es, l.get("age") == "young")
-    v = max(voces, key=nota)
-    print("voz:", v["name"], v["voice_id"])
-    return v["voice_id"]
-
-
-def palabras(al):
-    """Agrupa las marcas por carácter en palabras {w,a,b}."""
-    salida, w, a, b = [], "", 0, 0
-    for c, i, f in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
-        if c.isspace():
-            if w:
-                salida.append({"w": w, "a": round(a, 3), "b": round(b, 3)})
-            w = ""
-            continue
-        if not w:
-            a = i
-        w, b = w + c, f
-    if w:
-        salida.append({"w": w, "a": round(a, 3), "b": round(b, 3)})
-    return salida
+        pcm = b""
+        for p in partes:
+            d = (p.get("inlineData") or p.get("inline_data") or {}).get("data")
+            if d:
+                raw = base64.b64decode(d)
+                pcm += raw[44:] if raw[:4] == b"RIFF" else raw
+        if pcm:
+            return pcm
+    raise SystemExit("Sin voz de Felipe (cuota de Gemini agotada o clave sin la voz): se reintenta más tarde, nunca con otra voz")
 
 
 def main(slug):
+    import numpy as np
+    from faster_whisper import WhisperModel
     g = json.load(open(f"{D}/guiones/{slug}.json", encoding="utf-8"))
-    texto = " ".join(g["frases"])
-    clave = elige_clave(len(texto))
-    r = pide(f"/v1/text-to-speech/{elige_voz(clave)}/with-timestamps?output_format=mp3_44100_128", clave,
-             {"text": texto, "model_id": "eleven_multilingual_v2",
-              "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.4, "speed": 1.08}})
+    pcm = pide(g["frases"])
     os.makedirs(f"{D}/voces", exist_ok=True)
-    open("/tmp/matias_voz.mp3", "wb").write(base64.b64decode(r["audio_base64"]))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.mp3", "-af", "loudnorm=I=-15:TP=-1.5",
-                    "-ar", "48000", "-b:a", "160k", f"{D}/voces/{slug}.mp3"], check=True)
-    p = palabras(r["alignment"])
-    json.dump({"segundos": p[-1]["b"], "palabras": p}, open(f"{D}/voces/{slug}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    open("/tmp/matias_voz.wav", "wb").write(b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
+    mp3 = f"{D}/voces/{slug}.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.wav", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
+    pcm16 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
+    segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(np.frombuffer(pcm16, np.int16).astype(np.float32) / 32768.0, language="es", word_timestamps=True)
+    oidas = [{"w": w.word.strip(), "a": w.start, "b": w.end} for s in segs for w in s.words]
+    palabras, parecido = alinea(g["frases"], oidas)
+    if parecido < 0.75:
+        os.remove(mp3)
+        raise SystemExit(f"{slug}: la voz no coincide con el guion ({parecido:.0%})")
+    print(f"{slug}: {len(pcm) / 48000:.1f} s, coincidencia {parecido:.0%}")
+    json.dump({"segundos": palabras[-1]["b"], "palabras": palabras}, open(f"{D}/voces/{slug}.json", "w", encoding="utf-8"), ensure_ascii=False)
 
 
 if __name__ == "__main__":

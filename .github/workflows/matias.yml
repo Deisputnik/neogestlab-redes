@@ -45,19 +45,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      ELEVENLABS_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
-      ELEVENLABS_API_KEY_3: ${{ secrets.ELEVENLABS_API_KEY_3 }}
-      ELEVENLABS_API_KEY_MATIAS: ${{ secrets.ELEVENLABS_API_KEY_MATIAS }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install --quiet numpy pillow pytest
-      - run: bash herramientas/instalar_apt.sh ffmpeg fonts-dejavu-core
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: render/estudio/package-lock.json }
+      - run: pip install --quiet faster-whisper numpy pytest
+      - run: bash herramientas/instalar_apt.sh ffmpeg fonts-montserrat fonts-noto-color-emoji
         timeout-minutes: 20
       - run: cd matias && python -m pytest -q .
+      - run: cd render/estudio && npm ci --no-audit --no-fund && npx vite build
       - name: Probar voz y montaje
         if: inputs.probar != ''
         env:
@@ -69,7 +69,7 @@ jobs:
       - name: Guardar la prueba
         if: inputs.probar != ''
         uses: actions/upload-artifact@v4
-        with: { name: prueba, path: "/tmp/${{ inputs.probar }}.mp4", retention-days: 5 }
+        with: { name: prueba, path: "/tmp/${{ inputs.probar }}.mp4*", retention-days: 5 }
       - name: Producir y programar lo pendiente
         if: ${{ !inputs.probar }}
         env:

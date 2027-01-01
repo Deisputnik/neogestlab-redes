@@ -18,7 +18,7 @@ def test_agenda_apunta_a_guiones():
     assert all(os.path.exists(f"{D}/guiones/{e['slug']}.json") for e in a["episodios"])
 
 
-def test_palabras_desde_caracteres():
-    al = {"characters": list("Hola, tú"), "character_start_times_seconds": [i / 10 for i in range(8)],
-          "character_end_times_seconds": [(i + 1) / 10 for i in range(8)]}
-    assert [p["w"] for p in voz.palabras(al)] == ["Hola,", "tú"]
+def test_alinea_rellena_lo_no_oido():
+    oidas = [{"w": "Hola,", "a": 0.0, "b": 0.4}, {"w": "sí", "a": 1.0, "b": 1.2}]
+    p, parecido = voz.alinea(["Hola, tú sí"], oidas)
+    assert [x["w"] for x in p] == ["Hola,", "tú", "sí"] and p[1]["a"] == 0.4 and p[1]["b"] == 1.0 and parecido > 0.6
