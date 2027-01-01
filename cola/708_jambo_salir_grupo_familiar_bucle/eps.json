@@ -1,0 +1,129 @@
+[
+  {
+    "slug": "708_jambo_salir_grupo_familiar_bucle",
+    "set": "salon3d",
+    "hora": 19,
+    "moraleja": "Huyó de treinta familiares y acabó a solas con su padre.",
+    "titulo_fijo": "CUANDO TE SALES DEL GRUPO FAMILIAR",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú te sales del grupo familiar a escondidas? Mira esta.",
+        "t": "¿Tú te sales del grupo familiar a escondidas? Mira esta.",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "jambo",
+            "que": "senala"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?",
+        "t": "¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "emo": "sorpresa",
+        "risa": true,
+        "gesto": [
+          {
+            "quien": "rosa",
+            "que": "ensena_movil"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Que te hackearon. Cuela siempre.",
+        "t": "Que te hackearon. Cuela siempre.",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Mi tía: «¡A mí también!». Y mi primo. ¡Se salen todos!",
+        "t": "Mi tía: «¡A mí también!». Y mi primo. ¡Se salen todos!",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "emo": "grita",
+        "risa": false,
+        "gesto": [
+          {
+            "quien": "rosa",
+            "que": "movil"
+          }
+        ]
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "¿Y tu padre?",
+        "t": "¿Y tu padre?",
+        "p": [
+          "jambo",
+          "rosa"
+        ],
+        "emo": "ironia",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "rosa",
+        "v": "Ha creado otro grupo. Él y yo.",
+        "t": "Ha creado otro grupo. Él y yo.",
+        "p": [
+          "rosa",
+          "jambo"
+        ],
+        "emo": "triste",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "Huyó de treinta familiares y acabó a solas con su padre.",
+        "t": "Huyó de treinta familiares y acabó a solas con su padre.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que en un grupo caben mil personas… y no contesta ninguna?",
+        "t": "¿Sabías que en un grupo caben mil personas… y no contesta ninguna?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

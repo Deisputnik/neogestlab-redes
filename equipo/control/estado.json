@@ -1,40 +1,43 @@
 {
- "hora_utc": "2027-01-01 00:10 UTC",
+ "hora_utc": "2027-01-01 02:41 UTC",
  "modo": "real",
- "semaforo": "VERDE",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
- ],
- "historial": [
+ "semaforo": "ÁMBAR",
+ "acciones": [
   {
-   "hora": "2026-12-31T00:57:34Z",
+   "hora": "2027-01-01T02:41:46Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "705_jambo_curso_de_hipnosis"
+    "708_jambo_salir_grupo_familiar_bucle"
    ],
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T00:57:34Z",
+   "hora": "2027-01-01T02:41:46Z",
    "regla": "R6",
    "accion": "montar_episodio.py",
    "piezas": [
-    "706_jambo_no_quiero_nada"
+    "709_jambo_derrama_peaje_puerta_bucle"
    ],
    "resultado": "montado"
   },
   {
-   "hora": "2026-12-31T02:20:42Z",
+   "hora": "2027-01-01T02:41:46Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
     "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R6 DESCARTADO 2026-12-31_1_taper_alquiler_bucle.json: duplicado: ya hay un episodio con el título «CUANDO NO DEVUELVES EL TÁPER»",
+  "R6 DESCARTADO 2026-12-31_5_cumple_nada_bucle.json: duplicado: ya hay un episodio con el título «CUANDO DICES QUE NO QUIERES NADA»",
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
+ ],
+ "historial": [
   {
    "hora": "2026-12-31T06:11:26Z",
    "regla": "R8",
@@ -97,15 +100,63 @@
     "707_jambo_hipnosis_reloj"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2027-01-01T02:41:46Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "708_jambo_salir_grupo_familiar_bucle"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2027-01-01T02:41:46Z",
+   "regla": "R6",
+   "accion": "montar_episodio.py",
+   "piezas": [
+    "709_jambo_derrama_peaje_puerta_bucle"
+   ],
+   "resultado": "montado"
+  },
+  {
+   "hora": "2027-01-01T02:41:46Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "708_jambo_salir_grupo_familiar_bucle",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 2,
+   "horas_para_salir": 17.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  },
+  {
+   "pieza": "709_jambo_derrama_peaje_puerta_bucle",
+   "tipo": "sin_render",
+   "rol": "Supervisor",
+   "urgencia": 1,
+   "horas_para_salir": 41.8,
+   "motivo": "pendiente de render del ciclo",
+   "regla": "R7"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 2,
+  "por_tipo": {
+   "sin_render": 2
+  },
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
@@ -114,9 +165,12 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 0,
-  "guiones_pendientes": 4,
-  "montadas": []
+  "neo_futuros": 2,
+  "guiones_pendientes": 0,
+  "montadas": [
+   "708_jambo_salir_grupo_familiar_bucle",
+   "709_jambo_derrama_peaje_puerta_bucle"
+  ]
  },
  "expiradas": [
   {
@@ -445,7 +499,7 @@
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-31T22:53:09Z",
   "R7:render_episodios.yml": "2026-12-31T00:33:45Z",
-  "R8:guionista_gemini.yml": "2026-12-31T22:11:37Z",
+  "R8:guionista_gemini.yml": "2027-01-01T02:41:46Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-31T11:10:53Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",

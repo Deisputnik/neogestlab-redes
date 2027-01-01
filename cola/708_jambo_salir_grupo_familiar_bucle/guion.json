@@ -1,0 +1,205 @@
+{
+  "set": "salon3d",
+  "hora": 19,
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "slug": "salir_grupo_familiar_bucle",
+  "protagonista": "rosa",
+  "capitulo": 237,
+  "titulo_capitulo": "Salir del grupo",
+  "titulo_fijo": "CUANDO TE SALES DEL GRUPO FAMILIAR",
+  "juego": "Rosa intenta salirse a escondidas del grupo de WhatsApp de la familia y acaba sola con su padre",
+  "premisa_una_frase": "Rosa quiere salirse a escondidas del grupo familiar y el Nene le da una excusa que todos acaban usando",
+  "giro": "el padre crea otro grupo solo para los dos",
+  "resumen": "Rosa sale del grupo familiar, pone que la hackearon, se salen todos y su padre crea un grupo para ellos dos",
+  "moraleja": "Huyó de treinta familiares y acabó a solas con su padre.",
+  "bucle": "Tras el dato de los grupos vuelve el Nene a preguntar si tú te sales del grupo familiar",
+  "fuente_sabias": {
+    "dato": "Un grupo de WhatsApp admite como máximo 1.024 personas",
+    "fuente": "Xataka Android, «Los límites de WhatsApp»",
+    "url": "https://www.xatakandroid.com/listas/limites-whatsapp-tamano-maximo-envios-limites-grupos-llamadas-nombres"
+  },
+  "comentario": "¿Te has salido alguna vez de un grupo a escondidas?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú te sales del grupo familiar a escondidas? Mira esta.",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "plano": "primerplano",
+      "gesto": [
+        {
+          "quien": "jambo",
+          "que": "senala"
+        }
+      ],
+      "v": "¿Tú te sales del grupo familiar a escondidas? Mira esta.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "sorpresa",
+      "t": "¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "rosa",
+          "que": "ensena_movil"
+        }
+      ],
+      "v": "¡Qué cringe! Pone «Rosa ha salido». ¿Qué digo, joder?"
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "chulea",
+      "t": "Que te hackearon. Cuela siempre.",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "v": "Que te hackearon. Cuela siempre.",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "grita",
+      "t": "Mi tía: «¡A mí también!». Y mi primo. ¡Se salen todos!",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "gesto": [
+        {
+          "quien": "rosa",
+          "que": "movil"
+        }
+      ],
+      "v": "Mi tía: «¡A mí también!». Y mi primo. ¡Se salen todos!",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Y tu padre?",
+      "p": [
+        "jambo",
+        "rosa"
+      ],
+      "v": "¿Y tu padre?",
+      "risa": false
+    },
+    {
+      "e": "gag",
+      "h": "rosa",
+      "emo": "triste",
+      "t": "Ha creado otro grupo. Él y yo.",
+      "p": [
+        "rosa",
+        "jambo"
+      ],
+      "giro": true,
+      "risa": true,
+      "v": "Ha creado otro grupo. Él y yo."
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Huyó de treinta familiares y acabó a solas con su padre.",
+      "p": [
+        "neo"
+      ],
+      "v": "Huyó de treinta familiares y acabó a solas con su padre.",
+      "risa": false
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que en un grupo caben mil personas… y no contesta ninguna?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Sabías que en un grupo caben mil personas… y no contesta ninguna?",
+      "risa": false
+    }
+  ],
+  "_coherencia": {
+    "aprobado": true,
+    "motivos": [],
+    "avisos": [],
+    "huella": "9a2b1d0c5ecfb7f4",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Rosa intenta salir de un grupo familiar de WhatsApp usando la excusa de un hackeo. El plan fracasa cuando sus familiares también abandonan el grupo y su padre la traslada a un chat privado.",
+        "quiere": "Rosa quiere salir del grupo familiar sin quedar mal.",
+        "impide": "La insistencia de su padre por mantener el contacto directo en un nuevo grupo.",
+        "acaba": "Rosa termina atrapada en un chat privado con su padre tras el colapso del grupo familiar.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 8,
+        "golpe": "La ironía de que, a pesar de la capacidad técnica de los grupos, la comunicación real es inexistente.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Rosa intenta salir de un grupo familiar de WhatsApp usando la excusa de un hackeo. El plan fracasa cuando sus familiares también abandonan el grupo y su padre la traslada a un chat privado.",
+        "quiere": "Rosa quiere salir del grupo familiar sin quedar mal.",
+        "impide": "La insistencia de su padre por mantener el contacto directo en un nuevo grupo.",
+        "acaba": "Rosa termina atrapada en un chat privado con su padre tras el colapso del grupo familiar.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 8,
+        "golpe": "La ironía de que, a pesar de la capacidad técnica de los grupos, la comunicación real es inexistente.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Rosa intenta salir de un grupo familiar de WhatsApp usando la excusa de un hackeo. El plan fracasa cuando sus familiares también abandonan el grupo y su padre la traslada a un chat privado.",
+        "quiere": "Rosa quiere salir del grupo familiar sin quedar mal.",
+        "impide": "La insistencia de su padre por mantener el contacto directo en un nuevo grupo.",
+        "acaba": "Rosa termina atrapada en un chat privado con su padre tras el colapso del grupo familiar.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 8,
+        "golpe": "La ironía de que, a pesar de la capacidad técnica de los grupos, la comunicación real es inexistente.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [],
+    "voces": [],
+    "golpe": {
+      "golpe_replica": 8,
+      "golpe": "La ironía de que, a pesar de la capacidad técnica de los grupos, la comunicación real es inexistente."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Rosa intenta salir de un grupo familiar de WhatsApp usando la excusa de un hackeo. El plan fracasa cuando sus familiares también abandonan el grupo y su padre la traslada a un chat privado.",
+      "quiere": "Rosa quiere salir del grupo familiar sin quedar mal.",
+      "impide": "La insistencia de su padre por mantener el contacto directo en un nuevo grupo.",
+      "acaba": "Rosa termina atrapada en un chat privado con su padre tras el colapso del grupo familiar."
+    },
+    "fecha": "2026-12-31T19:05:54Z"
+  },
+  "_generado": "2026-12-31T19:03:14Z"
+}

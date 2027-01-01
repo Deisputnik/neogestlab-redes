@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "709_jambo_derrama_peaje_puerta_bucle",
+    "set": "pasillo3d",
+    "hora": 19,
+    "moraleja": "El moroso ha puesto peaje a quien venía a cobrarle.",
+    "titulo_fijo": "CUANDO VIENEN A COBRAR Y NO ESTÁS",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "jambo",
+        "v": "¿Tú cobrarías a tus vecinos por usar el ascensor?",
+        "t": "¿Tú cobrarías a tus vecinos por usar el ascensor?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "ironia",
+        "plano": "primerplano",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Yo sí: cinco euros. ¡Crac! Se cayó el ascensor.",
+        "t": "Yo sí: cinco euros. ¡Crac! Se cayó el ascensor.",
+        "p": [
+          "jambo"
+        ],
+        "emo": "chulea",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Inspector, caballero: le he visto romperlo. Noventa euros.",
+        "t": "Inspector, caballero: le he visto romperlo. Noventa euros.",
+        "p": [
+          "inspector",
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "No estoy, jefe. Vuelva en primavera.",
+        "t": "No estoy, jefe. Vuelva en primavera.",
+        "p": [
+          "jambo",
+          "inspector"
+        ],
+        "emo": "susurra",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "inspector",
+        "v": "Normativa: abra la puerta y pague.",
+        "t": "Normativa: abra la puerta y pague.",
+        "p": [
+          "inspector",
+          "jambo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "jambo",
+        "v": "Claro, jefe. Abrir la puerta: noventa euros.",
+        "t": "Claro, jefe. Abrir la puerta: noventa euros.",
+        "p": [
+          "jambo",
+          "inspector"
+        ],
+        "emo": "chulea",
+        "risa": true,
+        "giro": true
+      },
+      {
+        "e": "moraleja",
+        "h": "neo",
+        "v": "El moroso ha puesto peaje a quien venía a cobrarle.",
+        "t": "El moroso ha puesto peaje a quien venía a cobrarle.",
+        "p": [
+          "neo"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "absurdo",
+        "h": "jambo",
+        "v": "¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?",
+        "t": "¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?",
+        "p": [
+          "jambo"
+        ],
+        "emo": "susurra",
+        "plano": "primerplano",
+        "risa": false
+      }
+    ],
+    "decorados": "real",
+    "bucle": true,
+    "sin_casa": true
+  }
+]

@@ -4,10 +4,9 @@
   "_bucle": true,
   "_historia": true,
   "_guion_v11": true,
-  "generado": "2026-12-31T19:29:14Z",
   "slug": "derrama_peaje_puerta_bucle",
   "protagonista": "jambo",
-  "capitulo": 230,
+  "capitulo": 238,
   "titulo_capitulo": "La puerta",
   "titulo_fijo": "CUANDO VIENEN A COBRAR Y NO ESTÁS",
   "juego": "El Nene cobraba viajes en el ascensor, lo ha roto y se esconde del Inspector para no pagar",
@@ -31,7 +30,9 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Tú cobrarías a tus vecinos por usar el ascensor?",
+      "risa": false
     },
     {
       "e": "gag",
@@ -41,7 +42,8 @@
       "p": [
         "jambo"
       ],
-      "risa": true
+      "risa": true,
+      "v": "Yo sí: cinco euros. ¡Crac! Se cayó el ascensor."
     },
     {
       "e": "gag",
@@ -51,7 +53,9 @@
       "p": [
         "inspector",
         "jambo"
-      ]
+      ],
+      "v": "Inspector, caballero: le he visto romperlo. Noventa euros.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -61,7 +65,9 @@
       "p": [
         "jambo",
         "inspector"
-      ]
+      ],
+      "v": "No estoy, jefe. Vuelva en primavera.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -71,7 +77,9 @@
       "p": [
         "inspector",
         "jambo"
-      ]
+      ],
+      "v": "Normativa: abra la puerta y pague.",
+      "risa": false
     },
     {
       "e": "gag",
@@ -83,7 +91,8 @@
         "inspector"
       ],
       "giro": true,
-      "risa": true
+      "risa": true,
+      "v": "Claro, jefe. Abrir la puerta: noventa euros."
     },
     {
       "e": "moraleja",
@@ -92,7 +101,9 @@
       "t": "El moroso ha puesto peaje a quien venía a cobrarle.",
       "p": [
         "neo"
-      ]
+      ],
+      "v": "El moroso ha puesto peaje a quien venía a cobrarle.",
+      "risa": false
     },
     {
       "e": "absurdo",
@@ -102,7 +113,9 @@
       "p": [
         "jambo"
       ],
-      "plano": "primerplano"
+      "plano": "primerplano",
+      "v": "¿Sabías que Otis probó su freno de ascensor cortando la cuerda con él encima?",
+      "risa": false
     }
   ],
   "_coherencia": {
@@ -167,5 +180,6 @@
       "acaba": "El niño intenta cobrarle al inspector por abrir la puerta para cerrar el trato."
     },
     "fecha": "2026-12-31T19:31:44Z"
-  }
+  },
+  "_generado": "2026-12-31T19:29:14Z"
 }
