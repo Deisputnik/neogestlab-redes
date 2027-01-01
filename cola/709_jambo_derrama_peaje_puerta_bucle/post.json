@@ -43,7 +43,7 @@
   },
   "capitulo": 238,
   "titulo_capitulo": "La puerta",
-  "renderizado": false,
+  "renderizado": "2027-01-01T06:12:01+00:00",
   "_nota_creador": "Montado por herramientas/montar_episodio.py (sin LLM); el vídeo lo renderiza render_episodios.yml (motor estudio-actions).",
   "_bucle": true,
   "_avisos_montaje": [
@@ -51,7 +51,8 @@
   ],
   "_reparto_voz": "eleven",
   "_reparto_voz_motivo": "el padre de Rosa solo tiene voz de ElevenLabs (Gaspar): capítulo entero con ElevenLabs",
-  "video_externo": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/709_jambo_derrama_peaje_puerta_bucle.mp4",
   "_duracion_s": 35.8,
-  "voz_neo": "elevenlabs"
+  "voz_neo": "elevenlabs",
+  "asset": "709_jambo_derrama_peaje_puerta_bucle.mp4",
+  "_video_externo_usado": "https://github.com/Deisputnik/neogestlab-redes/releases/download/render/709_jambo_derrama_peaje_puerta_bucle.mp4"
 }
