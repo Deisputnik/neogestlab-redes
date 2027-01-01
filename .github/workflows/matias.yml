@@ -58,6 +58,13 @@ jobs:
         timeout-minutes: 20
       - run: cd matias && python -m pytest -q .
       - run: cd render/estudio && npm ci --no-audit --no-fund && npx vite build
+      - name: Rhubarb Lip Sync (boca sincronizada, gratuito)
+        continue-on-error: true
+        run: |
+          mkdir -p "$HOME/rhubarb" && cd /tmp
+          curl -fsSL --retry 3 -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q -o rhubarb.zip && cp -r Rhubarb-Lip-Sync-1.14.0-Linux/. "$HOME/rhubarb/"
+          "$HOME/rhubarb/rhubarb" --version && echo "RHUBARB_BIN=$HOME/rhubarb/rhubarb" >> "$GITHUB_ENV"
       - name: Probar voz y montaje
         if: inputs.probar != ''
         env:
