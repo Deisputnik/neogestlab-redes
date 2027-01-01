@@ -1,0 +1,24 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Segundo 0-1: Jambo Reseco en primer plano en el portal, mirando a cámara, dice \"¿Tú también pagas aduana por chorradas de un euro?\" — habla al espectador de tú desde el fotograma 0, ojos y cara libres de rótulo. Peor fallo encontrado: el cierre visual (gesto de vergüenza/susto de Jambo Reseco) se queda algo apagado para lo que pide un bucle redondo, y el empalme primer/último plano es casi idéntico pero no perfecto (posición de la mano ligeramente distinta). Aun así cumple lo exigido: habla de tú en el segundo 1, historia corta y clara entre padre y Ruskis (2 personajes) con Jambo Reseco de presentador/cierre, remate de Neo visible y dibujado que cierra esa misma historia con un dato frío (995 chorradas de más por ahorrar 12€), cierre con pregunta \"¿Sabías que...?\" de Jambo Reseco a cámara, duración 30.6s, insignia 2026 correcta en todos los fotogramas, audio limpio (-14.74 LUFS, pico -1.5dB, sin silencios). Texto del post con cierre fijo, aviso de IA, atribución musical y pregunta con cifra.",
+  "se_entiende_solo_video": true,
+  "historia_en_dos_frases": "El padre se queja de pagar 15€ de aduana por 5 chorradas distintas de un euro; el Ruskis le explica que agrupando productos iguales solo se paga una vez, así que el padre, para ahorrarse 12€, acaba pidiendo mil pinzas iguales.",
+  "risas_detectadas": [
+    {
+      "frase": "¡Mil iguales! ¡Una aduana, tres euros, y me ahorro dose!",
+      "mecanismo": "lógica absurda defendida en serio: el padre se cree muy listo llevando el consejo del Ruskis a un extremo disparatado (comprar 1000 pinzas) para ahorrar solo 12€"
+    },
+    {
+      "frase": "Ha comprado novecientas noventa y cinco chorradas de más para evitar doce euros de aduana.",
+      "mecanismo": "literalidad y cifra exacta: Neo expone fríamente el disparate con el número concreto, dejando al padre en evidencia"
+    }
+  ],
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase ('¿Tú también pagas aduana por chorradas de un euro?') son 8 palabras que plantean en mitad del lío (dinero/aduana) una pregunta que engancha porque solo se resuelve con el desenlace absurdo del padre pidiendo mil pinzas; no es un saludo ni una queja suelta."
+  },
+  "motivos": [],
+  "fecha": "2027-01-01T19:52:18Z",
+  "revisor": "Calidad (API)"
+}
