@@ -1,8 +1,7 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2027-01-01 21:11 UTC · aprobadas con vídeo en cola: 13 · estado: OK
+Actualizado: 2027-01-01 22:19 UTC · aprobadas con vídeo en cola: 12 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
-- 708_jambo_salir_grupo_familiar_bucle · sale 2027-01-01 21:30
 - 710_sabias_que_nintendo_naipes_hanafuda · sale 2027-01-02 11:30
 - 719_jambo_aduana_mil_pinzas · sale 2027-01-02 21:30
 - 709_jambo_derrama_peaje_puerta_bucle · sale 2027-01-03 21:30
