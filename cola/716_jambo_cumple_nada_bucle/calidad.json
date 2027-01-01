@@ -1,17 +1,17 @@
 {
-  "aprobado": false,
+  "aprobado": true,
   "nota": 91,
-  "comentario": "Segundo 1: Jambo Reseco en primer plano mirando a cámara, cara y ojos libres de rótulo (texto abajo), pregunta directa de tú. Historia de 2 personajes (Felipe y Vanesa) que se sigue sola: ella pide «nada», se enfada al no tener detalle, él confiesa que planchó él mismo, y ella remata declarando que su cumpleaños será todos los días — la última réplica da la vuelta a la primera. Neo aparece dibujado y visible con un remate que cierra esa misma historia (regla de tres con golpe final). El Nene cierra a cámara con el dato de derechos de \"Cumpleaños feliz\", encadenado con el tema. El último fotograma (pose y plano del Jambo con la mano alzada) empalma con el primero, sin fundido ni silencio perceptible. Audio correcto (pico -1.37 dB, LUFS -15). Marca: insignia N de circuitos correcta en todos los fotogramas, coincide con la referencia oficial; no lleva tarjeta final ni frase de prueba gratuita, que es lo exigido en este formato BUCLE. Duración 33.6 s. Peor defecto encontrado: el humor es de sonrisa/ironía doméstica más que de carcajada fuerte, y el giro final es algo previsible una vez se ve el planchado; no impide la aprobación pero limita la nota.",
+  "comentario": "Segundo 1: Jambo Reseco en primer plano, cara y ojos libres de rótulo (texto abajo), habla directo a cámara: «Oye, jefa, ¿tú dices «nada» esperando un regalazo?» — pregunta de tú que engancha. Historia de 2 personajes (Felipe y Vanesa) autocontenida: ella pide «nada» por su cumpleaños, se enfada al no recibir detalle y exige que planche, Felipe confiesa que planchó él mismo, y ella remata decidiendo que su cumpleaños será todos los días — la última réplica da la vuelta literal a la primera (pedía nada, ahora quiere \"todo, cada día\"). Neo sale dibujado y visible con un remate en tres tiempos que cierra esa misma historia («Regaló un día libre y firmó cadena perpetua de plancha»). El Nene (Jambo Reseco) cierra con el dato-pregunta de los derechos de \"Cumpleaños feliz\" a cámara, encadenado temáticamente. El último fotograma (pose y plano del Jambo, mano junto a la cara) empalma visualmente con el primero, sin fundido ni silencio perceptible al principio o al final, permitiendo el bucle. Audio correcto (pico -1.88/-1.9 dB, LUFS -14.2/-14.47). Marca: insignia N de circuitos correcta y coincide con la referencia oficial en todos los fotogramas; no lleva tarjeta final ni frase de prueba gratuita, que es justo lo exigido en este formato BUCLE (no es fallo). Duración 33.6 s, dentro de formato. Texto del post con cierre fijo, atribución musical sin duplicar, pregunta final con cifra y 3 hashtags. Peor defecto encontrado: el humor es de ironía doméstica suave (no carcajada), y el giro del planchado es relativamente previsible; no impide la aprobación pero limita la nota por encima de 90.",
   "se_entiende_solo_video": true,
-  "historia_en_dos_frases": "Vanesa le dice a Felipe que no quiere nada por su cumpleaños pero se enfada al ver que él no le hace ningún detalle (ni planchar). Felipe confiesa que planchó él mismo, y ella decide que a partir de ahora su cumpleaños será todos los días.",
+  "historia_en_dos_frases": "Vanesa le dice a Felipe que no quiere nada por su cumpleaños pero se enfada al descubrir que él no le ha hecho ningún detalle (ni siquiera planchar). Felipe confiesa que planchó él mismo, y ella decide que a partir de ahora su cumpleaños será todos los días.",
   "gancho_segundo_cero": {
     "cumple": true,
-    "por_que": "La primera frase («Oye, jefa, ¿tú dices «nada» esperando un regalazo?») tiene 8 palabras, se dirige al espectador de tú, y plantea una pregunta (¿de verdad Vanesa no quiere nada, o espera un regalo?) que solo se resuelve al final cuando ella se enfada y reclama un detalle."
+    "por_que": "La primera frase («Oye, jefa, ¿tú dices «nada» esperando un regalazo?») tiene 8 palabras, se dirige al espectador de tú y plantea una pregunta (¿de verdad no quiere nada, o espera un regalo?) que solo se resuelve al final con el enfado y el giro de Vanesa."
   },
   "risas_detectadas": [
     {
       "frase": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
-      "mecanismo": "Verdad que nadie quería oír / desvergüenza: Vanesa pasa de decir que no quiere nada a exigir una tarea concreta, desmontando su propia frase inicial en seco."
+      "mecanismo": "Verdad que nadie quería oír / desvergüenza: Vanesa pasa de decir que no quiere nada a exigir en seco una tarea doméstica concreta, desmontando su propia frase inicial."
     },
     {
       "frase": "Felipe, a partir de hoy es mi cumple cada día.",
@@ -19,10 +19,7 @@
     }
   ],
   "motivos": [],
-  "fecha": "2027-01-01T09:17:12Z",
+  "fecha": "2027-01-01T10:13:20Z",
   "revisor": "Calidad (API)",
-  "aprobado_anterior": true,
-  "nota_anterior": 91,
-  "caducado": "2027-01-01T10:11:55+00:00",
-  "motivo_caducidad": "vídeo externo subido 2027-01-01T10:11:55+00:00"
+  "render": "2027-01-01T10:11:55+00:00"
 }
