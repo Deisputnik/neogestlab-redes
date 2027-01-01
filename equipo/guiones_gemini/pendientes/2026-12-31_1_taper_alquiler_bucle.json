@@ -167,6 +167,10 @@
     },
     "fecha": "2026-12-31T18:52:56Z"
   },
-  "_motivo_descarte": "duplicado: ya hay un episodio con el título «CUANDO NO DEVUELVES EL TÁPER»",
-  "_descartado": "2027-01-01T02:42Z"
+  "_descarte_anulado": {
+    "motivo": "duplicado: ya hay un episodio con el título «CUANDO NO DEVUELVES EL TÁPER»",
+    "cuando": "2027-01-01T02:42Z",
+    "por_que": "falso duplicado: coincidía con el capítulo retirado sin publicar al que sustituye"
+  },
+  "_sustituye": "689_jambo_taper_con_suscripcion"
 }

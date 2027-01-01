@@ -280,6 +280,19 @@ def titulos_existentes():
     return t
 
 
+def titulos_para(g, titulos):
+    """Títulos contra los que se compara ESTE guion. Un guion que rehace un capítulo retirado SIN PUBLICAR (carpeta de
+    revision/ nombrada en «_sustituye») puede llevar su mismo título: lo sustituye, no lo duplica. 01/01/2027: el control de
+    duplicados descartó «táper» y «no quiero nada», ya aprobados, por coincidir con los originales que ellos mismos rehacían."""
+    s = os.path.basename(str(g.get("_sustituye") or "").strip("/"))
+    if not s:
+        return titulos
+    gs = leer(os.path.join(RAIZ, "revision", s, "guion.json"), None)
+    if not isinstance(gs, dict) or not gs.get("titulo_fijo"):
+        return titulos
+    return set(titulos) - {norm(str(gs["titulo_fijo"])).strip()}
+
+
 def slugs_existentes():
     s = {slug_base(n) for n in nombres_existentes() if "jambo" in n or "sabias_que" in n}
     for c in ("usados", "procesados"):
@@ -818,7 +831,7 @@ def main(argv):
         if motivo_final:
             prob.append(motivo_final)
         if bucle:
-            motivos = prob + validar_bucle(g, escenas, titulos, slugs, difs)
+            motivos = prob + validar_bucle(g, escenas, titulos_para(g, titulos), slugs, difs)
         else:
             motivos = prob + (validar_sabias_que(g, escenas, titulos, slugs, difs) if sabias else validar(g, escenas, titulos, slugs, difs))
         if motivos:

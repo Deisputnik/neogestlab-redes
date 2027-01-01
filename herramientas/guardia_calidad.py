@@ -82,6 +82,12 @@ def _limites_guion(guion, es7=None):
     if es7 is None:
         es7 = vg.es_v7(guion)
     max_voz = gg.MAX_PALABRAS_VOZ if es7 else max(gg.MAX_PALABRAS_VOZ, MAX_PALABRAS_VOZ_ANTIGUO)
+    if guion.get("_bucle"):
+        # 01/01/2027: la estructura de bucle (45 s: gancho al espectador, historia, Neo, «¿Sabías que…?») tiene su propio validador
+        # (bucle45.py). Medirla con los límites del formato anterior («remate», 7-11 golpes) daba un fallo falso en el primer
+        # capítulo publicado con ella (707, hipnosis) y dejaba en rojo las pruebas.
+        import bucle45
+        return [str(x) for x in bucle45.validar(guion)]
     f = []
     esc = guion.get("escenas") or []
     # El Guionista valida el tope sobre el cuerpo del episodio: la pregunta existencial de Sindy y la respuesta de Neo (escenas «pregunta») se añaden

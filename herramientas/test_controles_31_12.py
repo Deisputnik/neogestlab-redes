@@ -91,3 +91,19 @@ def test_el_control_de_audio_acepta_el_giro_del_bucle():
     assert CA.tiene_giro([{"estilo": "remate"}])
     assert not CA.tiene_giro([{"e": "gancho"}, {"e": "gag"}, {"e": "moraleja"}])
     assert not CA.tiene_giro([])
+
+
+def test_un_guion_que_rehace_un_retirado_puede_llevar_su_titulo(tmp_path, monkeypatch):
+    """«Táper» y «no quiero nada» se descartaron por «duplicado» del original que rehacían (retirado sin publicar)."""
+    import json, os
+    import montar_episodio as ME
+    d = tmp_path / "revision" / "689_jambo_taper"
+    d.mkdir(parents=True)
+    (d / "guion.json").write_text(json.dumps({"titulo_fijo": "CUANDO NO DEVUELVES EL TÁPER"}), encoding="utf-8")
+    monkeypatch.setattr(ME, "RAIZ", str(tmp_path))
+    tit = {ME.norm("CUANDO NO DEVUELVES EL TÁPER").strip(), ME.norm("OTRO TÍTULO").strip()}
+    assert ME.titulos_para({"_sustituye": "689_jambo_taper"}, tit) == {ME.norm("OTRO TÍTULO").strip()}
+    assert ME.titulos_para({}, tit) == tit                                  # sin «_sustituye» no cambia nada
+    assert ME.titulos_para({"_sustituye": "no_existe"}, tit) == tit         # solo vale para una carpeta real de revision/
+    assert ME.titulos_para({"_sustituye": "../publicados/x"}, tit) == tit   # nunca para algo publicado
+
