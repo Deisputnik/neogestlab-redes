@@ -1,5 +1,5 @@
 # Reserva de piezas aprobadas (generado por herramientas/relevo.py; no editar a mano)
-Actualizado: 2027-01-01 15:10 UTC · aprobadas con vídeo en cola: 10 · estado: OK
+Actualizado: 2027-01-01 15:54 UTC · aprobadas con vídeo en cola: 12 · estado: OK
 Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el Supervisor escribe en el tablón «URGENTE para Creador y Centro: reserva baja» y se rehace antes lo rechazado que sale antes.
 
 - 708_jambo_salir_grupo_familiar_bucle · sale 2027-01-01 21:30
@@ -7,6 +7,8 @@ Regla: mínimo 3 aprobadas de reserva (medio día de parrilla). Con ALERTA, el S
 - 709_jambo_derrama_peaje_puerta_bucle · sale 2027-01-02 21:30
 - 712_jambo_taper_alquiler_bucle · sale 2027-01-03 21:30
 - 814_medicator_pastilla_de_hoy_v2 · sale 2027-01-05 13:40
+- 717_jambo_aplazar_cumple_concha · sale 2027-01-05 21:30
+- 718_jambo_proposito_decir_no_permiso · sale 2027-01-06 21:30
 - 821_te_afecta_factura_electronica · sale 2027-01-08 13:40
 - 822_te_afecta_asistentes_ia · sale 2027-01-12 13:40
 - 823_te_afecta_mensajes_falsos · sale 2027-01-15 13:40
