@@ -1,12 +1,13 @@
 {
- "hora_utc": "2027-01-01 10:10 UTC",
+ "hora_utc": "2027-01-01 10:13 UTC",
  "modo": "real",
- "semaforo": "VERDE",
+ "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (ya hay una ejecución en cola o en curso)",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1154 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1157 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -103,20 +104,41 @@
  ],
  "sin_solucion_auto": [],
  "sin_solucion_auto_ids": [],
- "atascos": [],
+ "atascos": [
+  {
+   "pieza": "712_jambo_taper_alquiler_bucle",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 58.3,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  },
+  {
+   "pieza": "716_jambo_cumple_nada_bucle",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 82.3,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
+  }
+ ],
  "piezas": {
-  "paradas": 0,
-  "por_tipo": {},
-  "con_accion_auto": 0,
+  "paradas": 2,
+  "por_tipo": {
+   "sin_nota": 2
+  },
+  "con_accion_auto": 2,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 11
+  "aprobadas": 13
  },
  "cola": {
-  "neo_futuros": 4,
+  "neo_futuros": 2,
   "guiones_pendientes": 2,
   "montadas": []
  },
