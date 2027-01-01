@@ -1,0 +1,24 @@
+{
+  "aprobado": true,
+  "nota": 91,
+  "comentario": "Segundo 1: Jambo Reseco en primer plano mirando a cámara, cara y ojos libres de rótulo (texto abajo), pregunta directa de tú. Historia de 2 personajes (Felipe y Vanesa) que se sigue sola: ella pide «nada», se enfada al no tener detalle, él confiesa que planchó él mismo, y ella remata declarando que su cumpleaños será todos los días — la última réplica da la vuelta a la primera. Neo aparece dibujado y visible con un remate que cierra esa misma historia (regla de tres con golpe final). El Nene cierra a cámara con el dato de derechos de \"Cumpleaños feliz\", encadenado con el tema. El último fotograma (pose y plano del Jambo con la mano alzada) empalma con el primero, sin fundido ni silencio perceptible. Audio correcto (pico -1.37 dB, LUFS -15). Marca: insignia N de circuitos correcta en todos los fotogramas, coincide con la referencia oficial; no lleva tarjeta final ni frase de prueba gratuita, que es lo exigido en este formato BUCLE. Duración 33.6 s. Peor defecto encontrado: el humor es de sonrisa/ironía doméstica más que de carcajada fuerte, y el giro final es algo previsible una vez se ve el planchado; no impide la aprobación pero limita la nota.",
+  "se_entiende_solo_video": true,
+  "historia_en_dos_frases": "Vanesa le dice a Felipe que no quiere nada por su cumpleaños pero se enfada al ver que él no le hace ningún detalle (ni planchar). Felipe confiesa que planchó él mismo, y ella decide que a partir de ahora su cumpleaños será todos los días.",
+  "gancho_segundo_cero": {
+    "cumple": true,
+    "por_que": "La primera frase («Oye, jefa, ¿tú dices «nada» esperando un regalazo?») tiene 8 palabras, se dirige al espectador de tú, y plantea una pregunta (¿de verdad Vanesa no quiere nada, o espera un regalo?) que solo se resuelve al final cuando ella se enfada y reclama un detalle."
+  },
+  "risas_detectadas": [
+    {
+      "frase": "Felipe, ¿ni un detalle? ¡La plancha, ya!",
+      "mecanismo": "Verdad que nadie quería oír / desvergüenza: Vanesa pasa de decir que no quiere nada a exigir una tarea concreta, desmontando su propia frase inicial en seco."
+    },
+    {
+      "frase": "Felipe, a partir de hoy es mi cumple cada día.",
+      "mecanismo": "Regla de tres con escalada: tras pedir nada y luego exigir un detalle, el giro lleva la lógica de Vanesa a una conclusión absurda y desproporcionada (convertir cada día en su cumpleaños)."
+    }
+  ],
+  "motivos": [],
+  "fecha": "2027-01-01T09:17:12Z",
+  "revisor": "Calidad (API)"
+}
