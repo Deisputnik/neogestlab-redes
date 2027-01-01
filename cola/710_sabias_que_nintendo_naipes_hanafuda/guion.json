@@ -1,0 +1,148 @@
+{
+  "slug": "nintendo_naipes_hanafuda",
+  "set": "bar",
+  "hora": 20,
+  "titulo_fijo": "NINTENDO EMPEZÓ HACIENDO NAIPES EN JAPÓN",
+  "moraleja": "Cualquier negocio empieza por un simple naipe.",
+  "titular_post": "¿Sabías que Nintendo empezó fabricando naipes en Kioto?",
+  "resumen": "Neo revela que Nintendo comenzó como una fábrica de naipes en 1889 y Felipe intenta relacionarlo con su baraja gastada.",
+  "hecho_id": "nintendo_empezo_con_naipes_1889",
+  "pregunta_final": {
+    "jambo": "¿Si juego al tute con cartas de Nintendo gano siempre?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "felipe",
+      "t": "¿Sabías que Nintendo empezó fabricando naipes?",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que Nintendo empezó fabricando naipes?"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Ya, y yo empecé siendo astronauta en Marte.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": false,
+      "v": "Ya, y yo empecé siendo astronauta en Marte.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: En mil ochocientos ochenta y nueve, Fusajiro Yamauchi empezó en Kioto a fabricar naipes hanafuda.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: En mil ochocientos ochenta y nueve, Fusajiro Yamauchi empezó en Kioto a fabricar naipes hanafuda."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Lo vi en Tok Tok. ¡Voy a buscar mi baraja vieja en la basura!",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "grita",
+      "risa": true,
+      "v": "Lo vi en Tok Tok. ¡Voy a buscar mi baraja vieja en la basura!",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "capa"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "Claro, Felipe, ahí seguro que encuentras el mando de la consola.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "Claro, Felipe, ahí seguro que encuentras el mando de la consola."
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Ese negocio es el origen de los naipes que hoy son videojuegos.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Ese negocio es el origen de los naipes que hoy son videojuegos."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "Cualquier negocio empieza por un simple naipe.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "Cualquier negocio empieza por un simple naipe."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "¿Si juego al tute con cartas de Nintendo gano siempre?",
+      "t": "¿Si juego al tute con cartas de Nintendo gano siempre?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Nintendo Co., Ltd.: historia de la compañía (nintendo.co.jp/corporate/en/history)",
+    "Wikipedia: Fusajiro Yamauchi"
+  ],
+  "hecho_dato": "En 1889, Fusajiro Yamauchi empezó en Kioto a fabricar a mano naipes japoneses llamados hanafuda. Ese negocio es el origen de Nintendo, la empresa que hoy hace videojuegos.",
+  "_fuente": "gemini",
+  "_generado": "2027-01-01T02:50:05Z"
+}
