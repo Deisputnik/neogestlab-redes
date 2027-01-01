@@ -1,0 +1,106 @@
+{
+  "slug": "aplazar_cumple_concha",
+  "set": "portal",
+  "hora": 21,
+  "protagonista": "sindy",
+  "capitulo": 240,
+  "titulo_capitulo": "El cumple de Sindy",
+  "titulo_fijo": "CUANDO TE APLAZAN COMO TÚ APLAZAS",
+  "juego": "Concha, que lo deja todo para la semana que viene, recibe su propia medicina de Sindy",
+  "premisa_una_frase": "Sindy exige a Concha un sí o un no para su cumpleaños y, harta de oír «la semana que viene», le devuelve la jugada.",
+  "giro": "Sindy aplaza la invitación a Concha con la frase de Concha.",
+  "resumen": "Concha aplaza la respuesta al cumpleaños de Sindy; Sindy la invita «la semana que viene» y Concha se ofende, pero lo deja para luego.",
+  "moraleja": "Quien aplaza a todos, protesta el día que la aplazan.",
+  "bucle": "El Nene abre preguntando si lo dejas todo para mañana y cierra con el dato de que procrastinar viene de «cras», mañana, que vuelve a esa pregunta.",
+  "fuente_sabias": {
+    "dato": "Procrastinar viene del latín procrastinare, formado con pro- («hacia delante») y crastinus («de mañana»), que a su vez viene de cras, «mañana».",
+    "fuente": "Merriam-Webster, «procrastinate» (etimología)",
+    "url": "https://www.merriam-webster.com/dictionary/procrastinate"
+  },
+  "comentario": "¿Qué llevas dejando para la semana que viene?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú también lo dejas todo para mañana?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "grita",
+      "t": "Concha, mi cumple es el sábado. ¿Vienes, sí o no?",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "cansado",
+      "t": "Eso lo hablamos la semana que viene, hija.",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "emo": "seco",
+      "t": "Vale. Yo te invito la semana que viene. Como haces tú.",
+      "p": [
+        "sindy",
+        "conchaqueton"
+      ],
+      "giro": true,
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "sindy",
+          "que": "senala"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "t": "¡Aplazarme a mí! Me ofendo… pero la semana que viene.",
+      "p": [
+        "conchaqueton",
+        "sindy"
+      ],
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Quien aplaza a todos, protesta el día que la aplazan.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-01T07:49:40Z"
+}

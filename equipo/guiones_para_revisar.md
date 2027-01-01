@@ -2,6 +2,35 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 01/01/2027 07:49 UTC
+
+### CUANDO TU PROPÓSITO DE AÑO NUEVO ES DECIR QUE NO
+Personajes: Felipe, Vanesa (más Neo y el Nene en el cierre) · `proposito_decir_no_permiso`
+
+el Nene: ¿Tú también prometes cosas el uno de enero?  
+Felipe: Este año aprendo a decir que no. Ya practico.  
+Vanesa: Pues practica. ¡Felipe, tengo hambre: haz la cena!  
+Felipe: No… digo… te pido disculpas. ¿Puedo decir que no?  
+Vanesa: No.  
+Felipe: Vale. Cena en veinte minutos.  
+Neo: Pidió permiso para negarse a quien manda. Le salió una cena.  
+el Nene: ¿Sabías que enero es el mes de Jano, dios romano de los comienzos?  
+
+Fuente del «¿Sabías que?»: Online Etymology Dictionary, «January» y «Janus» — https://www.etymonline.com/word/january
+
+### CUANDO TE APLAZAN COMO TÚ APLAZAS
+Personajes: Sindy, Concha (más Neo y el Nene en el cierre) · `aplazar_cumple_concha`
+
+el Nene: ¿Tú también lo dejas todo para mañana?  
+Sindy: Concha, mi cumple es el sábado. ¿Vienes, sí o no?  
+Concha: Eso lo hablamos la semana que viene, hija.  
+Sindy: Vale. Yo te invito la semana que viene. Como haces tú.  
+Concha: ¡Aplazarme a mí! Me ofendo… pero la semana que viene.  
+Neo: Quien aplaza a todos, protesta el día que la aplazan.  
+el Nene: ¿Sabías que «procrastinar» viene del latín «cras», que significa «mañana»?  
+
+Fuente del «¿Sabías que?»: Merriam-Webster, «procrastinate» (etimología) — https://www.merriam-webster.com/dictionary/procrastinate
+
 ## Tanda del 31/12/2026 19:37 UTC
 
 ### CUANDO HACES UN CURSO DE HIPNOSIS
