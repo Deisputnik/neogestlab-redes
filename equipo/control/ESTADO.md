@@ -1,18 +1,17 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-01 19:44 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2027-01-01 19:46 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
 | rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -3.1 | ninguna |
-| 716_jambo_cumple_nada_bucle | rechazada | Creador | 72.8 | ninguna |
-| 719_jambo_aduana_mil_pinzas | sin_render | Supervisor | 144.8 | R7 |
+| 716_jambo_cumple_nada_bucle | rechazada | Creador | 72.7 | ninguna |
+| 719_jambo_aduana_mil_pinzas | sin_render | Supervisor | 144.7 | R7 |
 
 ## Acciones de esta pasada
-- 2027-01-01T19:44:57Z · R6 · montar_episodio.py · montado
+- 2027-01-01T19:46:06Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2027-01-01T08:21:09Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-01T09:03:17Z · R6 · montar_episodio.py · montado
 - 2027-01-01T09:03:17Z · R6 · montar_episodio.py · montado
 - 2027-01-01T10:27:19Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -22,6 +21,7 @@
 - 2027-01-01T14:15:06Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-01T16:57:15Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-01T19:44:57Z · R6 · montar_episodio.py · montado
+- 2027-01-01T19:46:06Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
