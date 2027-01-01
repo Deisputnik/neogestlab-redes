@@ -1,10 +1,10 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-01 18:30 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2027-01-01 18:32 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -1.8 | ninguna |
+| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -1.9 | ninguna |
 | 716_jambo_cumple_nada_bucle | rechazada | Creador | 74.0 | ninguna |
 
 ## Acciones de esta pasada
