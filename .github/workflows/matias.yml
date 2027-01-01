@@ -8,13 +8,40 @@ on:
       probar:
         description: "Slug: genera voz y montaje de prueba, sin subir"
         required: false
+      muestras:
+        description: "1: genera muestras de voz gratuita (Gemini)"
+        required: false
 permissions:
   contents: write
 concurrency:
   group: matias
   cancel-in-progress: false
 jobs:
+  muestras:
+    if: inputs.muestras != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - run: bash herramientas/instalar_apt.sh ffmpeg
+        timeout-minutes: 20
+      - run: python3 matias/muestras.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+      - uses: actions/upload-artifact@v4
+        with: { name: muestras, path: /tmp/muestras, retention-days: 5 }
   publicar:
+    if: ${{ !inputs.muestras }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:

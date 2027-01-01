@@ -3,7 +3,7 @@ Usa la clave con más saldo. Guarda matias/voces/<slug>.mp3 y .json (palabras co
 import base64, json, os, subprocess, sys, urllib.request
 D = os.path.dirname(os.path.abspath(__file__))
 API = "https://api.elevenlabs.io"
-VOZ = "oxlXwH38Wog7guFTiUVS"   # «Mateo», joven, español de España, expresivo (biblioteca de ElevenLabs)
+VOZ = "9ZO1spxvhrxOOrY16KSJ"   # la voz de Felipe en El Jambo (orden del dueño 02/01/2027: «utiliza a Felipe»)
 MARGEN = 2000   # caracteres que nunca se gastan de una cuenta
 
 

@@ -23,6 +23,8 @@ export const CHARACTERS = {
   // Felipe (orden del dueño 13/12 y 19/12/2026): barba, bermudas y despeinado (rasgos barba/bermudas/despeinado).
   felipe: { label: "Felipe Lotas (empleado, humano)", kind: "human", pants: "#b4553a", shoes: "#3a2c22", skin: "#f0c39b", shirt: "#7d8a7a", tie: null, hair: "#3b2a1c", belly: 1.05, barba: "#6b4428", bermudas: true, despeinado: true },
   sindy: { label: "Sindy Entes (empleada, humana)", kind: "human", pants: "#2f5f86", shoes: "#e9e6e0", skin: "#d99b6c", shirt: "#c79a3a", tie: null, hair: "#1a1a1a", belly: 0.95, gapTeeth: true, lashes: true, coletaAlta: true, labios: "#b4485a", pipas: true },
+  // Matías, tu experto en IA (orden del dueño 02/01/2027: «utiliza a Felipe, ya está dibujado, solo es retocar»): el dibujo de Felipe con gafas y sudadera con escudo.
+  matias: { label: "Matías (experto en IA)", kind: "human", pants: "#46658f", shoes: "#eef0f4", skin: "#f0c39b", shirt: "#222d52", tie: null, hair: "#3b2a1c", belly: 1.05, barba: "#6b4428", despeinado: true, glasses: true, gafasColor3: "#1f8c93", mangaLarga: true, sudadera: true },
   neo: { label: "Neo (IA)", kind: "bot", body: "#1f6f78", body2: "#123f45", glow: "#6fffe0", shape: "capsule", antenna: true },
   cliente: { label: "Cliente (humano)", kind: "human", pants: "#2b2f3b", shoes: "#14151b", skin: "#e6b08a", shirt: "#4a4f5e", tie: "#2f7d5c", hair: "#9a9a9a", bald: true, glasses: true, belly: 1.0, suit: true },
   // Concha es una mujer (10/12/2026, orden del dueño: se dibujaba como un hombre con corbata y tenía voz de mujer): moño canoso, pestañas, blusa y sin corbata.

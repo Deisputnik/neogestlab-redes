@@ -28,6 +28,7 @@ const PERFIL = {
   rosa: { cara: { w: 19.4, sien: 19.6, menton: -40, j: 0.68 }, hombros: 14.5, cintura: 9, caderas: 14.5, iris: "#7a4f28", nariz: "chata", postura: "jefa", piernas: 0.9 },
   felipe: { cara: { w: 21, sien: 19.4, menton: -39, j: 1.22 }, hombros: 19, cintura: 19.5, caderas: 15, iris: "#547a52", nariz: "patata", postura: "pasmado", piernas: 1.15 },
 };
+PERFIL.matias = PERFIL.felipe;   // mismo cuerpo y cara
 const perfilDe = (c, quien) => PERFIL[quien] || {
   cara: { w: c.belly > 1.15 ? 21 : 19, sien: 19, menton: -40, j: c.lashes ? 0.8 : c.belly > 1.15 ? 1.2 : 1 },
   hombros: (c.lashes ? 14.5 : 17) * Math.pow(c.belly || 1, 0.7), cintura: (c.lashes ? 10.5 : 14) * Math.pow(c.belly || 1, 1.3), caderas: (c.lashes ? 14 : 13) * Math.pow(c.belly || 1, 0.8),
@@ -204,6 +205,10 @@ function brazoPro(ctx, u, c, K, br, { larga, manga }) {
   const todo = miembro(S, E, H, 3.9 * u * g, 2.65 * u * g, 1.85 * u * g, 0.35 * u);
   forma(ctx, u, todo, larga ? manga : c.skin, { sombra: 1.5, lw: 0 }); sinHombro(ctx, u, todo, S, 5.6 * u * g);
   if (larga) {
+    if (c.sudadera) {   // puño de canalé
+      const d = [H[0] - E[0], H[1] - E[1]], n = Math.hypot(d[0], d[1]) || 1, q = [H[0] - d[0] / n * 5 * u, H[1] - d[1] / n * 5 * u];
+      forma(ctx, u, miembro(q, [(q[0] + H[0]) / 2, (q[1] + H[1]) / 2], H, 2.9 * u * g, 2.6 * u * g, 2.4 * u * g), tono(manga, -0.14), { sombra: 0.6, lw: 0.5 });
+    }
     trazo(ctx, u, "rgba(20,8,35,0.5)", 0.42, [br.E[0] - 2 * br.s, br.E[1] - 1.4, br.E[0], br.E[1], br.E[0] + 1.6 * br.s, br.E[1] + 1.2]);
   } else {
     const k = 0.62, M = [lerp(S[0], E[0], k), lerp(S[1], E[1], k)];
@@ -294,6 +299,10 @@ function cuelloPro(ctx, u, c, K, o) {
   forma(ctx, u, P((p) => { p.moveTo((x - w) * u, top * u); p.bezierCurveTo((x - w * 0.85) * u, (bot - 6) * u, (x - w * 1.1) * u, (bot - 3) * u, (x - w * 1.6) * u, bot * u); p.lineTo((x + w * 1.6) * u, bot * u); p.bezierCurveTo((x + w * 1.1) * u, (bot - 3) * u, (x + w * 0.85) * u, (bot - 6) * u, (x + w) * u, top * u); p.closePath(); }), c.skin, { sombra: 0 });
   elipse(ctx, (x + LUZ * 1) * u, (K.barbilla + o.hundido + 1) * u, w * 1.1 * u, 3.6 * u, "rgba(90,30,60,0.28)");
 }
+function capuchaPro(ctx, u, c, K, pf, o) {   // capucha caída de la sudadera, detrás del cuello
+  const hx = o.px + o.pecho * 0.3, hy = K.hombro + o.hundido - o.resp * 0.6, H = pf.hombros * K.ancho;
+  forma(ctx, u, curvas(u, [hx - H * 0.82, hy + 2], [[hx - H * 1.08, hy - 4, hx - 12, hy - 7.5, hx - 7, hy - 7], [hx + 7, hy - 7], [hx + 12, hy - 7.5, hx + H * 1.08, hy - 4, hx + H * 0.82, hy + 2], [hx + 6, hy + 7, hx - 6, hy + 7, hx - H * 0.82, hy + 2]]), tono(c.shirt, 0.06), { sombra: 2.4, lw: 0.65 });
+}
 function troncoPro(ctx, u, c, K, pf, o, st) {
   const tela = c.suit ? "#3a3e4b" : c.chaleco || c.shirt, path = torsoPath(u, c, K, pf, o);
   const x = o.px, hx = x + o.pecho * 0.3, hy = K.hombro + o.hundido - o.resp * 0.6, bajo = K.cadera - 0.5, alto = bajo - hy, B = (pf.caderas + 1) * K.ancho, C = pf.cintura * K.ancho, H = pf.hombros * K.ancho;
@@ -335,11 +344,22 @@ function troncoPro(ctx, u, c, K, pf, o, st) {
     forma(ctx, u, P((p) => { p.moveTo((hx - 2) * u, (hy + 2) * u); p.lineTo((hx + 2) * u, (hy + 2) * u); p.lineTo((hx + 1.3) * u, (hy + 5) * u); p.lineTo((x + 3.4) * u, Y(0.62) * u); p.lineTo(x * u, Y(0.74) * u); p.lineTo((x - 3.4) * u, Y(0.62) * u); p.lineTo((hx - 1.3) * u, (hy + 5) * u); p.closePath(); }), c.tie, { sombra: 1.2, lw: 0.5 });
   } else if (c.scruffy && st.nene >= 5) {
     [-1, 1].forEach((k) => forma(ctx, u, P((p) => { p.moveTo((hx + k * 5.6) * u, (hy - 3.4) * u); p.lineTo((hx + k * 0.4) * u, (hy + 2.4) * u); p.lineTo((hx + k * 7.6) * u, (hy + 4.6) * u); p.lineTo((hx + k * 9.6) * u, (hy - 1.4) * u); p.closePath(); }), "#2f6f9a", { sombra: 0.8, lw: 0.5 }));
+  } else if (c.sudadera) {   // cuello, cordones, bolsillo, cinturilla y escudo luminoso
+    forma(ctx, u, curvas(u, [x - B, bajo - o.cad - 4], [[x, bajo - 2, x + B, bajo + o.cad - 4], [x + B - 0.4, bajo + o.cad], [x, bajo + 3.4, x - B + 0.4, bajo - o.cad]]), tono(c.shirt, -0.14), { sombra: 0, lw: 0.5 });
+    [-1, 1].forEach((k) => forma(ctx, u, curvas(u, [hx + k * 2, hy + 3], [[hx + k * 9, hy + 2, hx + k * 11.5, hy - 3, hx + k * 7, hy - 5], [hx + k * 15, hy - 3, hx + k * 14, hy + 7, hx + k * 2, hy + 3]]), tono(c.shirt, 0.12), { sombra: 1, lw: 0.55 }));
+    [-1, 1].forEach((k) => { trazo(ctx, u, "#dfe6f5", 0.8, [hx + k * 3.4, hy + 3.6, hx + k * 4.6, Y(0.26), hx + k * 3.8, Y(0.46)]); elipse(ctx, (hx + k * 3.8) * u, Y(0.48) * u, 0.8 * u, 1.7 * u, "#aab4cc"); });
+    [-1, 1].forEach((k) => trazo(ctx, u, "rgba(5,8,25,0.6)", 0.7, [x + k * C * 0.85, bajo - 4, x + k * C * 0.62, Y(0.64), x + k * C * 0.4, Y(0.61)]));
+    trazo(ctx, u, "rgba(5,8,25,0.6)", 0.7, [x - C * 0.4, Y(0.61), x + C * 0.4, Y(0.61)]);
+    const sx = hx + H * 0.45, sy = Y(0.27);
+    ctx.save(); ctx.shadowColor = "#7ffff6"; ctx.shadowBlur = 11 * u;
+    const esc = curvas(u, [sx, sy - 4.8], [[sx + 2, sy - 3.4, sx + 3.6, sy - 3.2, sx + 4.4, sy - 3.2], [sx + 4.4, sy + 2, sx + 2.6, sy + 4, sx, sy + 5.6], [sx - 2.6, sy + 4, sx - 4.4, sy + 2, sx - 4.4, sy - 3.2], [sx - 3.6, sy - 3.2, sx - 2, sy - 3.4, sx, sy - 4.8]]);
+    ctx.fillStyle = "rgba(47,185,189,0.42)"; ctx.fill(esc); ctx.lineWidth = 1.1 * u; ctx.strokeStyle = "#8ffcf4"; ctx.lineJoin = "round"; ctx.stroke(esc);
+    ctx.restore();
   } else if (!c.chandal && !c.chandalRuskis && !c.capucha) {
     banda(c.scruffy ? (st.nene >= 2 ? 3.6 : 7.6) : 3, tono(c.shirt, -0.2));
     if (c.barba) { trazo(ctx, u, "rgba(20,8,35,0.5)", 0.45, [hx, hy + 6, hx, hy + 15]); [8.4, 12.4].forEach((d) => forma(ctx, u, P((p) => p.arc(hx * u, (hy + d) * u, 0.9 * u, 0, TAU)), "#f1ede2", { sombra: 0, lw: 0.35 })); }
   }
-  if (c.barba || c.tie) forma(ctx, u, P((p) => { p.moveTo((hx + 5) * u, Y(0.34) * u); p.lineTo((hx + 12) * u, Y(0.34) * u); p.lineTo((hx + 11.6) * u, Y(0.5) * u); p.lineTo((hx + 8.5) * u, Y(0.55) * u); p.lineTo((hx + 5.4) * u, Y(0.5) * u); p.closePath(); }), tela, { sombra: 0.9, lw: 0.45 });
+  if ((c.barba && !c.sudadera) || c.tie) forma(ctx, u, P((p) => { p.moveTo((hx + 5) * u, Y(0.34) * u); p.lineTo((hx + 12) * u, Y(0.34) * u); p.lineTo((hx + 11.6) * u, Y(0.5) * u); p.lineTo((hx + 8.5) * u, Y(0.55) * u); p.lineTo((hx + 5.4) * u, Y(0.5) * u); p.closePath(); }), tela, { sombra: 0.9, lw: 0.45 });
   // accesorios del torso (cordones, gafas colgando, riñonera…): se escriben con el origen en la cadera y hombros en -40
   ctx.save(); ctx.translate(x * u, bajo * u); ctx.scale((H * K.ancho) / 20, alto / 41);
   accTorso(ctx, u, c.belly || 1, c);
@@ -649,7 +669,7 @@ function cabezaPro(ctx, u, c, K, pf, o, st, quien, e, soc) {
   if (c.papada) trazo(ctx, u, "rgba(70,30,25,0.6)", 0.8, [-9, -42, 0, -38, 9, -42]);
   if (c.barba) barbaPro(ctx, u, c, f);
   ojosPro(ctx, u, c, K, pf, st, e, soc);
-  if (c.glasses) [-1, 1].forEach((s) => { const O = OJO(K, c); ctx.strokeStyle = INK; ctx.lineWidth = 0.9 * u; ctx.beginPath(); ctx.ellipse(s * O.x * u, O.y * u, (O.rx + 1.3) * u, (O.ry + 1) * u, 0, 0, TAU); ctx.stroke(); trazo(ctx, u, INK, 0.9, [s * (O.x + O.rx + 1.2), O.y, s * f.sien, -60]); trazo(ctx, u, "rgba(255,255,255,0.8)", 0.7, [s * O.x - 4.6, O.y - 1, s * O.x - 2, O.y - 4]); });
+  if (c.glasses) [-1, 1].forEach((s) => { const O = OJO(K, c); ctx.strokeStyle = c.gafasColor3 || INK; ctx.lineWidth = (c.gafasColor3 ? 1.15 : 0.9) * u; ctx.beginPath(); ctx.ellipse(s * O.x * u, O.y * u, (O.rx + (c.gafasColor3 ? 1.9 : 1.3)) * u, (O.ry + (c.gafasColor3 ? 1.3 : 1)) * u, 0, 0, TAU); ctx.stroke(); trazo(ctx, u, c.gafasColor3 || INK, 0.9, [s * (O.x + O.rx + 1.2), O.y, s * f.sien, -60]); trazo(ctx, u, "rgba(255,255,255,0.8)", 0.7, [s * O.x - 4.6, O.y - 1, s * O.x - 2, O.y - 4]); });
   narizPro(ctx, u, c, K, pf);
   bocaPro(ctx, u, c, K, st, pf, e, soc);
   if (c.barba) forma(ctx, u, curvas(u, [-9.4, -47.6], [[-7, -52.6, -2, -52.4, 0, -50.8], [2, -52.4, 7, -52.6, 9.4, -47.6], [5, -50.4, 2, -48.8, 0, -49], [-2, -48.8, -5, -50.4, -9.4, -47.6]]), c.barba, { sombra: 0.8, lw: 0.5 });
@@ -805,6 +825,7 @@ export function dibujarPro(ctx, c, u, st, quien, modo) {
     g.save(); g.translate(o.px * u, (K.cadera - 0.5) * u); accAtras(g, u, c); g.restore();
     if (!delante(lejos)) brazoPro(g, u, c, K, lejos, ropa);
     piernasPro(g, u, c, K, pf, o);
+    if (c.sudadera) capuchaPro(g, u, c, K, pf, o);
     cuelloPro(g, u, c, K, o);
     troncoPro(g, u, c, K, pf, o, st);
     if (delante(lejos) && !lejos.sobre) brazoPro(g, u, c, K, lejos, ropa);
