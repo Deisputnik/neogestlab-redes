@@ -3,6 +3,7 @@ Usa la clave con más saldo. Guarda matias/voces/<slug>.mp3 y .json (palabras co
 import base64, json, os, subprocess, sys, urllib.request
 D = os.path.dirname(os.path.abspath(__file__))
 API = "https://api.elevenlabs.io"
+VOZ = "oxlXwH38Wog7guFTiUVS"   # «Mateo», joven, español de España, expresivo (biblioteca de ElevenLabs)
 MARGEN = 2000   # caracteres que nunca se gastan de una cuenta
 
 
@@ -34,8 +35,9 @@ def elige_clave(hacen_falta):
 
 
 def elige_voz(clave):
-    if os.environ.get("MATIAS_VOZ"):
-        return os.environ["MATIAS_VOZ"]
+    fija = os.environ.get("MATIAS_VOZ") or VOZ
+    if fija:
+        return fija
     voces = pide("/v1/voices", clave)["voices"]
 
     def nota(v):
