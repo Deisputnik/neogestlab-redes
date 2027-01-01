@@ -825,7 +825,7 @@ BLOQUE_RISA = (
     "cumpla la lista. En TODO episodio de El Jambo rellena en escribir_calidad: `risas_detectadas` = SOLO las frases literales del episodio que de verdad "
     "hacen gracia a quien no conoce la serie, cada una con su mecanismo (lista del punto 2.3 del manual de humor de abajo); una frase enfadada, un taco, "
     "una coletilla suelta o «¡Que lo resuelva el Neo!» NO son risas; si no hay ninguna, lista vacía (no rellenes por cumplir: el código cuenta las que "
-    "pones). `gancho_segundo_cero` = {cumple, por_que}: cumple solo si la primera frase (4-7 palabras, en mitad del lío, con dinero, culpa o plazo) "
+    "pones). `gancho_segundo_cero` = {cumple, por_que}: REGLA DEL SEGUNDO UNO: el título fijo o la primera frase debe dirigirse al espectador (de tú o nombrando su situación); si no, no cumple; además cumple solo si la primera frase (4-7 palabras, en mitad del lío, con dinero, culpa o plazo) "
     "plantea una pregunta que solo se contesta al final; una queja suelta o un saludo no cumple. Aplica además la prueba de la risa del punto 4 del manual "
     "al vídeo terminado: réplica que es solo coletilla o solo «Que lo resuelva el Neo», remate de Neo que informa o aconseja en vez de dejar a alguien en "
     "evidencia, y enseñanza de folleto bajan nota. Las coletillas ya no son una por personaje (biblia §5 v8): la única obligatoria es «Dame "

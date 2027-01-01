@@ -1,5 +1,7 @@
 # Manual de humor de «El Jambo que sabe» (v8, 04/12/2026)
 
+**REGLA DEL SEGUNDO UNO (orden del dueño, 01/01/2027; todos los canales, personajes y formatos).** En el primer segundo el espectador tiene que notar que el vídeo es para ÉL: lo primero que se lee en pantalla (gancho o título fijo) y/o la primera frase le hablan de tú o nombran su situación («Si tienes…», «A ti también te…», «Tu móvil…», «¿Te ha pasado…?»). En escenas de ficción, el título fijo lleva el «tú» aunque el diálogo sea entre personajes. Vale igual para posts, carruseles y promos. Un gancho que no se dirige a nadie no vale.
+
 **LO QUE MANDA HOY (27/12/2026):** capítulos nuevos en formato HISTORIA (`herramientas/historia.py`). De este manual vale cómo se escribe un chiste; queda DEROGADO 27/12 todo lo que exija noticia, remate de Neo con dato, enseñanza, coletillas, guiño de país, reparto completo o gancho sin hablar al espectador. Menos de 45 s.
 
 Orden del dueño (04/12/2026): «no me parecen graciosos ni con enganche… estudia vídeos del mismo nicho de humor virales y copiamos y mejoramos… humor negro, que impacte, retención en el segundo cero… humor de temas actuales (la vivienda, la bipolaridad social, el auge de los extremos), todo desde el humor inteligente».

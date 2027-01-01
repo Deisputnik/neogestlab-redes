@@ -1,0 +1,63 @@
+name: Matías · producir y programar
+on:
+  push:
+    branches: [main]
+    paths: ["matias/agenda.json", "matias/*.py", ".github/workflows/matias.yml"]
+  workflow_dispatch:
+    inputs:
+      probar:
+        description: "Slug: genera voz y montaje de prueba, sin subir"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: matias
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+      ELEVENLABS_API_KEY_3: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+      ELEVENLABS_API_KEY_MATIAS: ${{ secrets.ELEVENLABS_API_KEY_MATIAS }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet numpy pillow pytest
+      - run: bash herramientas/instalar_apt.sh ffmpeg fonts-dejavu-core
+        timeout-minutes: 20
+      - run: cd matias && python -m pytest -q .
+      - name: Probar voz y montaje
+        if: inputs.probar != ''
+        env:
+          SLUG: ${{ inputs.probar }}
+        run: |
+          python3 matias/voz.py "$SLUG"
+          python3 matias/monta.py "$SLUG"
+          cp "matias/voces/$SLUG.mp3" /tmp/
+      - name: Guardar la prueba
+        if: inputs.probar != ''
+        uses: actions/upload-artifact@v4
+        with: { name: prueba, path: "/tmp/${{ inputs.probar }}.mp4", retention-days: 5 }
+      - name: Producir y programar lo pendiente
+        if: ${{ !inputs.probar }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN_MATIAS: ${{ secrets.YOUTUBE_REFRESH_TOKEN_MATIAS }}
+        run: python3 matias/publica.py
+      - name: Guardar agenda y voces
+        if: ${{ always() && !inputs.probar }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add matias/agenda.json
+          [ -d matias/voces ] && git add -f matias/voces
+          git diff --cached --quiet && exit 0
+          git commit -qm "Matías: agenda actualizada"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 20; done
+          exit 1

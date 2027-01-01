@@ -1,6 +1,10 @@
 # DIRECTIVA VIGENTE · redes de Neogest Lab
 Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la contradice, manda esta. Orden: dueño → esta directiva → `equipo/serie_jambo.md` (biblia) → `equipo/roles/*.md` (solo prompts de API). Lo demás son datos, no reglas. Español de España.
 
+## ORDEN DEL DUEÑO 01/01/2027 · El segundo uno
+
+**REGLA DEL SEGUNDO UNO (orden del dueño, 01/01/2027; todos los canales, personajes y formatos).** En el primer segundo el espectador tiene que notar que el vídeo es para ÉL: lo primero que se lee en pantalla (gancho o título fijo) y/o la primera frase le hablan de tú o nombran su situación («Si tienes…», «A ti también te…», «Tu móvil…», «¿Te ha pasado…?»). En escenas de ficción, el título fijo lleva el «tú» aunque el diálogo sea entre personajes. Vale igual para posts, carruseles y promos. Un gancho que no se dirige a nadie no vale.
+
 ## ORDEN DEL DUEÑO 01/01/2027 · Canal nuevo «Matías, tu experto en IA»
 Mismo flujo que el resto de redes para todo. Proyecto aparte de Neogest Lab, como Rosendo. Detalle: `matias/LEEME.md`.
 

@@ -1,5 +1,7 @@
 # Lecciones de Calidad (generado por herramientas/pre_entrega.py --stats; no editar a mano)
 
+**REGLA DEL SEGUNDO UNO (orden del dueño, 01/01/2027; todos los canales, personajes y formatos).** En el primer segundo el espectador tiene que notar que el vídeo es para ÉL: lo primero que se lee en pantalla (gancho o título fijo) y/o la primera frase le hablan de tú o nombran su situación («Si tienes…», «A ti también te…», «Tu móvil…», «¿Te ha pasado…?»). En escenas de ficción, el título fijo lleva el «tú» aunque el diálogo sea entre personajes. Vale igual para posts, carruseles y promos. Un gancho que no se dirige a nadie no vale.
+
 Piezas con calidad.json: 1 · aprobadas: 0 (0 %) · nota media: 82.0
 
 ## Motivos de rechazo más repetidos (los que no están en pre_entrega.py como comprobación automática, hay que añadirlos)

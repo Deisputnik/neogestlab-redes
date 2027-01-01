@@ -1,15 +1,12 @@
-# Matías, tu experto en IA (canal aparte de Neogest Lab)
+# Matías, tu experto en IA (proyecto propio, aparte de Neogest Lab y de Rosendo)
 
-Orden del dueño (01/01/2027): un solo personaje, dibujos de calidad, y **el mismo flujo que el resto de redes para todo**
-(guion → voz → montaje → control de calidad → programación y publicación desde GitHub Actions + Reloj, como `rosendo/`).
+**REGLA DEL SEGUNDO UNO:** el gancho y la primera frase hablan de tú al espectador.
 
-- YouTube: «Matías, tu experto en IA», @MatiasTuExpertoIA, id UCRYyzC7V8o9wiCceBwWEeFg (cuenta de ajreparcion).
-- Temas: detectar estafas con IA, cómo protegerse, qué no hacer, cómo usar bien la IA.
-- Gancho en el segundo 0; explicación muy fácil y a la vez técnica; noticias verificadas en fuente oficial (INCIBE, Guardia Civil).
-- Personaje: 4 bocetos en ElevenLabs (cuenta ajreparcion, historial del 01/01/2027); falta que el dueño elija.
-- Animación: Flow (cuenta darbish) cuando haga falta.
-
-## Pendiente
-- Elegir dibujo · foto y portada · página de Facebook · Instagram y TikTok (contraseñas y códigos: dueño).
-- Secreto `YOUTUBE_REFRESH_TOKEN_MATIAS` (solo lo crea el dueño).
-- Carpeta de producción (`guiones/`, `agenda.json`, montaje y publicación) y sus huecos en el Reloj.
+- Canal: YouTube «Matías, tu experto en IA» (@MatiasTuExpertoIA), cuenta ajreparcion.
+- Temas: detectar estafas con IA, protegerse, qué no hacer, usar bien la IA. Noticias solo con fuente oficial (INCIBE / Guardia Civil).
+- Un solo personaje: el dibujo de `personaje/` (no se generan dibujos nuevos con ElevenLabs).
+- ElevenLabs, solo voces.
+- Flujo (como el resto): `genera_guiones.py` / `guiones/*.json` → `voz.py` → `monta.py` → `publica.py` (revisión y programación, código de Rosendo) desde `matias.yml`, lanzado por el Reloj.
+- Nuevo vídeo: añadir el guion en `guiones/` y su entrada `pendiente` en `agenda.json`.
+- Prueba sin subir: ejecutar `matias.yml` con `probar=<slug>`.
+- Falta para publicar: secreto `YOUTUBE_REFRESH_TOKEN_MATIAS` (lo crea el dueño).

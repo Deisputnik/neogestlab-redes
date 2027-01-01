@@ -1,5 +1,7 @@
 # Flujo de Rosendo (sin PC y sin Claude para producir y publicar)
 
+**REGLA DEL SEGUNDO UNO (orden del dueño, 01/01/2027; todos los canales, personajes y formatos).** En el primer segundo el espectador tiene que notar que el vídeo es para ÉL: lo primero que se lee en pantalla (gancho o título fijo) y/o la primera frase le hablan de tú o nombran su situación («Si tienes…», «A ti también te…», «Tu móvil…», «¿Te ha pasado…?»). En escenas de ficción, el título fijo lleva el «tú» aunque el diálogo sea entre personajes. Vale igual para posts, carruseles y promos. Un gancho que no se dirige a nadie no vale.
+
 1. Guion: `rosendo/guiones/<slug>.json` (ES) y `<slug>_en.json` (EN), con fuente comprobada.
 2. Agenda: una entrada por vídeo en `rosendo/agenda.json` con `estado: "pendiente"`.
 3. `.github/workflows/rosendo.yml` (diario y al cambiar la agenda): voz → montaje → subida programada lunes, miércoles y viernes a las 19:00 (España).
