@@ -1,15 +1,3 @@
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
-2026-12-29 23:11  comentario con resumen falló (rosendo:VYltMkCN6UU):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2026-12-29 23:11  comentario con resumen falló (rosendo:jv5CdsBBOVM):     "reason": "insufficientPermissions"
       }
@@ -598,3 +586,15 @@
 2027-01-01 11:11  Control de audio no disponible (open() got an unexpected keyword argument 'metadata_errors'); no se bloquea
 2027-01-01 11:11  716_jambo_cumple_nada_bucle: control de audio del vídeo externo: aprobado=None LUFS=-14.2 pico=-1.9
 2027-01-01 11:11  716_jambo_cumple_nada_bucle: vídeo externo subido a la release 'cola' (Calidad debe evaluarlo)
+2027-01-01 12:11  688_sabias_que_pildoras_de_tomate: publicando…
+2027-01-01 12:11  688_sabias_que_pildoras_de_tomate: cierre vigente puesto en el vídeo (bola del mundo, sin prueba gratuita)
+2027-01-01 12:12  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
+2027-01-01 12:13  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
+2027-01-01 12:14  subida directa fallida (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta con video_url
+2027-01-01 12:15  688_sabias_que_pildoras_de_tomate: YouTube publicado https://youtube.com/shorts/-H9O734lhaQ
+2027-01-01 12:16  688_sabias_que_pildoras_de_tomate: Facebook publicado https://www.facebook.com/reel/1223722356786967
+2027-01-01 12:16  subida directa fallida otra vez (:{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); reintento 2/2
+2027-01-01 12:17  historia de Instagram publicada (17921972682592394)
+2027-01-01 12:17  688_sabias_que_pildoras_de_tomate: publicado https://www.instagram.com/reel/Dhpq6jKpFyW/
+2027-01-01 12:17  comentario con resumen publicado: instagram:18073875797649969
+2027-01-01 12:17  comentario con resumen publicado: youtube:-H9O734lhaQ
