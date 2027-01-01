@@ -1,5 +1,5 @@
 # Retención y gancho: lecciones para el Guionista (lo escribe `herramientas/retencion.py`)
-Generado 01/01/2027 11:14 UTC · fuente: YouTube Analytics API · 74 piezas con retención de 305 publicadas (excluidas: 0).
+Generado 01/01/2027 15:35 UTC · fuente: YouTube Analytics API · 74 piezas con retención de 307 publicadas (excluidas: 0).
 Métrica de gancho: retención a los 3 s. Con N pequeño es orientativo, nunca una ley: probar y volver a medir.
 LECCIONES (cada una con su N y su fiabilidad):
 - duración = «>60 s»: retención a los 3 s 105.5% frente a 111.4% en el resto (-5.9; N=15 vs 29; N aceptable; diferencia clara) → evitarlo o cambiarlo.
@@ -40,15 +40,15 @@ Retención de las promos: promos N=0 frente a resto N=44 (muy poco fiable: hacen
 - VE: N=1 (muy poco fiable (N<3)); sin desglose por país por vídeo (la foto de Studio solo lo da a nivel de canal): se compara la métrica total de la pieza: 103.2 con guiño vs 109.9 sin él.
 ## Audiencia por país (% de vistas): México 29.4 · Argentina 12.5 · Colombia 6.7 · Chile 6.1 · Perú 5.6 · EE. UU. 5.6 · Venezuela 5.2 · Ecuador 4.4
 ## Canal: origen del tráfico (API): SHORTS 98.4 % · YT_SEARCH 1.2 % · YT_CHANNEL 0.2 % · YT_OTHER_PAGE 0.1 %
-## Por qué y qué probar (redactado por gemini-3.5-flash con las cifras reales)
-### POR QUÉ
-* **Giro muy temprano («<15 s»):** Hipótesis: Plantear la vuelta de tuerca antes de los 15 segundos incrementa la retención a los 3 s hasta el **116.5% frente al 106.7%** en el resto (**N=12 vs 32**), posiblemente porque genera una expectativa inmediata que evita que el espectador ponga el pulgar en marcha para deslizar.
-* **Ganchos breves en texto («≤8» palabras):** Hipótesis: Un arranque directo y visualmente digerible facilita la lectura instantánea, logrando una retención a los 3 s del **110.2% frente al 106.0%** de los ganchos de 9-14 palabras (**N=35 vs 9**).
-* **Entrar con «conflicto_en_marcha»:** Hipótesis:Arrancar con la pelea o lío ya empezado desorienta en el primer golpe de vista, penalizando la retención a los 3 s (**106.5% frente al 115.0%** en el resto; **N=18 vs 14**), aunque una vez enganchados retenga más tiempo medio (**14.2 s frente a 9.2 s**; **N=23 vs 30**).
-* **Duraciones excesivas («>60 s»):** Hipótesis: Superar el minuto de duración resiente el arranque inicial (**105.5% frente a 111.4%** a los 3 s; **N=15 vs 29**), probablemente porque el planteamiento de guion se percibe más denso o menos dinámico desde los primeros fotogramas.
-* **Rendimiento del guiño a Venezuela:** Hipótesis: La bajada de retención registrada en la pieza con guiño a Venezuela (**103.2% frente a 109.9%**) es **muy poco fiable** debido a su muestra insuficiente (**N=1**).
+## Por qué y qué probar (redactado por gemini-flash-latest con las cifras reales)
+### POR QUÉ (Hipótesis de retención a los 3 s)
+* **Giro temprano frente a giro tardío:** La regla de momento del giro «<15 s» marca un 116.5% frente al 106.7% del resto (N=12 vs 32). *Hipótesis:* anticipar el quiebre de la historia casi de salida obliga a plantear un detonante inmediato en los primeros compases, evitando introducciones lentas que provocan el deslizamiento del espectador.
+* **Tipo de gancho:** El gancho de «conflicto_en_marcha» cae a un 106.5% frente al 115.0% en el resto (N=18 vs 14). *Hipótesis:* meter al espectador de golpe en una discusión de barrio sin situarle mínimamente le descoloca y genera fricción en los primeros 3 segundos.
+* **Longitud del texto inicial:** Usar «≤8 palabras» en el gancho logra un 110.2% frente al 106.0% con 9-14 palabras (N=35 vs 9). *Hipótesis:* una frase concisa y directa al grano se procesa de forma instantánea antes de que el usuario decida pasar al siguiente vídeo.
+* **Duración total y cadencia visual:** Las piezas de «>60 s» caen al 105.5% frente al 111.4% (N=15 vs 29), mientras que meter «≥12 escenas» sube al 111.7% frente al 107.5% (N=19 vs 25). *Hipótesis:* los guiones planteados para vídeos largos suelen dilatar la entrada, mientras que una estructura picada con más cortes imprime un ritmo visual ágil desde el primer segundo.
+* **Temática e internacionalización:** El ámbito «dinero_de_casa» sube al 113.7% frente al 109.1% (N=8 vs 24), mientras que el guiño internacional a VE marca 103.2% frente a 109.9%, aunque este último dato es muy poco fiable (N=1; N<3). *Hipótesis:* los problemas cotidianos de pasta conectan de inmediato por pura identificación barrial frente a referencias externas no testadas.
 ---
-### QUÉ PROBAR ESTA SEMANA
-* **Gancho:** Redactar arranques de máximo 8 palabras (**«≤8» palabras**, retención a los 3 s del **110.2%**, **N=35**) e ir directos al grano, descartando fórmulas de 9 a 14 palabras (**106.0%**, **N=9**) o arranques desorientadores de tipo conflicto en marcha para los primeros 3 segundos.
-* **Giro y ritmo de montaje:** Adelantar el giro argumental a los primeros 15 segundos (**«<15 s»**, retención a los 3 s del **116.5%**, **N=12**) e imprimir mayor dinamismo visual al guion planificando un corte picado de **«≥12» escenas** (**111.7%** a los 3 s, **N=19** frente al **107.5%** de 9-11 escenas, **N=25**).
-* **Estructura y temática:** Acotar la duración de los guiones por debajo del minuto para evitar el tramo **«>60 s»** (**105.5%**, **N=15**) y priorizar tramas enfocadas en el ámbito **«dinero_de_casa»** (**113.7%**, **N=8**) bajo el formato tradicional de tipo **«jambo»** (**110.0%**, **N=33**).
+### QUÉ PROBAR ESTA SEMANA (Para Guion)
+* **Gancho:** Escribir arranques ultracortos de «≤8 palabras» (110.2% de retención a los 3 s; N=35) y centrarse en temáticas cotidianas como «dinero_de_casa» (113.7%; N=8), eliminando entradas en «conflicto_en_marcha» (106.5%; N=18).
+* **Ritmo:** Estructurar el guion visualmente para alcanzar «≥12 escenas» mediante cambios de plano rápidos desde el inicio (111.7%; N=19) y recortar el metraje final para evitar duraciones de «>60 s» (105.5%; N=15) o «51-60 s» (106.5%; N=12).
+* **Giro:** Meter el primer punto de giro o revelación en «<15 s» (116.5%; N=12), evitando posponer la sorpresa al tramo «15-30 s» (106.5%; N=21) o a más de 30 s (106.9%; N=11).

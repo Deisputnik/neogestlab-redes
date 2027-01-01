@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T11:14:56+00:00",
+ "generado": "2027-01-01T15:35:13+00:00",
  "modo": "YouTube Analytics API",
  "metrica": "ret_3s",
  "fuentes": {
@@ -8,7 +8,7 @@
  },
  "faltan": null,
  "excluidas": 0,
- "nota_llm": "redactado por gemini-3.5-flash con las cifras reales",
+ "nota_llm": "redactado por gemini-flash-latest con las cifras reales",
  "reglas": [
   "- duración = «>60 s»: retención a los 3 s 105.5% frente a 111.4% en el resto (-5.9; N=15 vs 29; N aceptable; diferencia clara) → evitarlo o cambiarlo.",
   "- momento del giro = «<15 s»: retención a los 3 s 116.5% frente a 106.7% en el resto (+9.9; N=12 vs 32; N aceptable; dentro del ruido) → repetirlo.",
@@ -5651,10 +5651,9 @@
    },
    "m": {
     "vistas": 8,
-    "vistas_interesadas": 0,
+    "vistas_interesadas": null,
     "duracion_media_s": 0,
     "pct_visto": 0,
-    "interesadas_pct": 0.0,
     "duracion_s": 30.0,
     "fuente": "api"
    },
