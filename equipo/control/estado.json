@@ -1,28 +1,8 @@
 {
- "hora_utc": "2027-01-01 03:10 UTC",
+ "hora_utc": "2027-01-01 03:11 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2027-01-01T03:10:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "710_sabias_que_nintendo_naipes_hanafuda"
-   ],
-   "resultado": "montado"
-  },
-  {
-   "hora": "2027-01-01T03:10:01Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "708_jambo_salir_grupo_familiar_bucle",
-    "709_jambo_derrama_peaje_puerta_bucle"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
@@ -165,11 +145,9 @@
   "aprobadas": 8
  },
  "cola": {
-  "neo_futuros": 3,
+  "neo_futuros": 2,
   "guiones_pendientes": 0,
-  "montadas": [
-   "710_sabias_que_nintendo_naipes_hanafuda"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
