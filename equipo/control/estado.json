@@ -1,23 +1,24 @@
 {
- "hora_utc": "2027-01-01 10:15 UTC",
+ "hora_utc": "2027-01-01 10:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
+ "acciones": [
+  {
+   "hora": "2027-01-01T10:27:19Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "2 guiones"
+   ],
+   "resultado": "lanzado"
+  }
+ ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1159 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1171 min (mínimo 1200))"
  ],
  "historial": [
-  {
-   "hora": "2026-12-31T22:47:01Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "707_jambo_hipnosis_reloj"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2026-12-31T22:53:09Z",
    "regla": "R4",
@@ -99,6 +100,15 @@
     "716_jambo_cumple_nada_bucle"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2027-01-01T10:27:19Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "2 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -109,7 +119,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 82.2,
+   "horas_para_salir": 82.0,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
@@ -125,7 +135,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 13
+  "aprobadas": 12
  },
  "cola": {
   "neo_futuros": 3,
@@ -459,7 +469,7 @@
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-31T22:53:09Z",
   "R7:render_episodios.yml": "2027-01-01T03:10:01Z",
-  "R8:guionista_gemini.yml": "2027-01-01T08:21:09Z",
+  "R8:guionista_gemini.yml": "2027-01-01T10:27:19Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2026-12-31T11:10:53Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
