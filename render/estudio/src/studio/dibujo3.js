@@ -131,6 +131,7 @@ function postura(c, pf, K, st, e, soc) {
   if (gs.has("dormido")) pon({ izq: "relajada", der: "relajada", cab: 0.24, hundido: 4.8, pecho: 2, px: base.px * 0.3 });
   if (gs.has("hipnotizado")) pon({ izq: "relajada", der: "relajada", cab: 0.11, hundido: 1, pecho: 0, px: 0, cad: 0, hom: 0 });
   if (gs.has("senala")) o.der = "senala";
+  if (gs.has("alfrente")) o.der = "alfrente";
   if (gs.has("reloj")) o.der = "reloj";
   if (gs.has("movil")) o.der = "movil";
   if (gs.has("ensena_movil")) o.der = "ensena";
@@ -144,6 +145,8 @@ function postura(c, pf, K, st, e, soc) {
 function destino(tipo, s, S, K, pf, o, st) {
   const L = K.brazoA + K.brazoB, cad = K.cadera, barb = K.barbilla + o.hundido;
   switch (tipo) {
+    // señala AL ESPECTADOR: puño de frente con el índice hacia la cámara
+    case "alfrente": return { x: o.px + s * 11, y: S[1] + 15 + 0.9 * Math.sin(st.t * 7), gesto: "alfrente", dir: s, ang: 0 };
     case "reloj": return { x: S[0] + s * L * 0.7, y: S[1] + L * 0.22, gesto: "puno", dir: s, ang: s > 0 ? -0.2 : Math.PI + 0.2 };
     case "movil": return { x: S[0] + s * L * 0.42, y: S[1] + L * 0.42, gesto: "puno", dir: s, ang: s > 0 ? -0.9 : Math.PI + 0.9 };
     case "ensena": return { x: S[0] + s * L * 0.8, y: S[1] + L * 0.16, gesto: "puno", dir: s, ang: s > 0 ? -0.2 : Math.PI + 0.2 };
@@ -200,6 +203,16 @@ function manoRelajada(ctx, u, x, y, ang, th, piel, k, unas) {
   if (unas) elipse(ctx, 4.1 * u, 6.4 * u, 0.45 * u, 0.8 * u, "rgba(255,210,220,0.85)", 0.3);
   ctx.restore();
 }
+// mano vista de frente señalando a la cámara: puño, tres dedos recogidos, pulgar y la yema del índice en primer término
+function manoAlFrente(ctx, u, x, y, th, piel, k) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(k * th, k);
+  forma(ctx, u, P((p) => { p.moveTo(-6 * u, -1 * u); p.bezierCurveTo(-6.4 * u, -5.4 * u, 4.4 * u, -6 * u, 5.8 * u, -1.6 * u); p.bezierCurveTo(7 * u, 3 * u, 4.6 * u, 7.4 * u, 0, 7.4 * u); p.bezierCurveTo(-4.6 * u, 7.4 * u, -6 * u, 3.6 * u, -6 * u, -1 * u); p.closePath(); }), piel, { sombra: 1.6, lw: 0.75 });
+  [2.2, 4.6].forEach((dy) => trazo(ctx, u, "rgba(70,25,35,0.7)", 0.5, [-5.4, dy - 0.4, -1, dy + 0.8, 3.6, dy - 0.2]));   // dedos recogidos
+  forma(ctx, u, P((p) => { p.moveTo(3.6 * u, -3.4 * u); p.bezierCurveTo(7.6 * u, -2.6 * u, 6.8 * u, 3.4 * u, 3.4 * u, 3.6 * u); p.bezierCurveTo(1.6 * u, 3.4 * u, 2 * u, 1 * u, 3 * u, -0.2 * u); p.closePath(); }), piel, { sombra: 0.6, lw: 0.55 });   // pulgar
+  forma(ctx, u, P((p) => p.ellipse(-1.6 * u, -1.8 * u, 3.1 * u, 3.3 * u, 0, 0, TAU)), piel, { sombra: 1.1, lw: 0.85 });   // yema del índice, hacia la cámara
+  trazo(ctx, u, "rgba(255,240,230,0.85)", 0.8, [-3, -3, -1.8, -4, -0.4, -3.4]);
+  ctx.restore();
+}
 function brazoPro(ctx, u, c, K, br, { larga, manga }) {
   const px = (p) => [p[0] * u, p[1] * u], S = px(br.S), E = px(br.E), H = px(br.H), mujer = !!c.lashes;
   const g = (mujer ? 0.82 : 1) * clamp(Math.pow(c.belly || 1, 0.55), 0.86, 1.2) * (K.cartoon ? 1.1 : 1);
@@ -229,7 +242,8 @@ function brazoPro(ctx, u, c, K, br, { larga, manga }) {
     trazo(ctx, u, INK, 1.2, [x - s * 5, y - 1.8, x - s * 0.4, y + 0.2, x + s * 4.8, y + 3.2]);
     trazo(ctx, u, "rgba(255,255,255,0.45)", 0.5, [x - s * 4.6, y - 0.3, x - s * 0.4, y + 1.7, x + s * 4.2, y + 4.5]);
     forma(ctx, u, P((q) => { q.moveTo(...p(-2.6, -1.4)); q.bezierCurveTo(...p(-5.4, -0.8), ...p(-5.8, 4), ...p(-4.2, 4.4)); q.bezierCurveTo(...p(-2.8, 4.4), ...p(-3, 1.6), ...p(-1.2, -0.2)); }), c.skin, { sombra: 0.5, lw: 0.5 });
-  } else mano(ctx, u, H[0], H[1], ang, br.gesto, -br.s, c.skin, k * 0.98, mujer);
+  } else if (br.gesto === "alfrente") manoAlFrente(ctx, u, H[0], H[1], -br.s, c.skin, k * 1.1);
+  else mano(ctx, u, H[0], H[1], ang, br.gesto, -br.s, c.skin, k * 0.98, mujer);
 }
 
 // ---------- piernas y zapatos ----------

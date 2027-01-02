@@ -6,13 +6,13 @@ D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(D)
 
 # dos planos por frase (corte cada pocos segundos): (plano, cara, emoción, gesto). El primero y el último son iguales: bucle.
-INICIO = ("primerplano", "sorprendido", "sorpresa", "arriba")
+INICIO = ("primerplano", "sorprendido", "sorpresa", "alfrente")
 PLANOS = [INICIO, ("medio", "enfadado", "seco", "aparta"),
-          ("medio", "neutral", "normal", "explica"), ("primerplano", "sorprendido", "sorpresa", "senala"),
-          ("medio", "enfadado", "seco", "senala"), ("primerplano", "feliz", "normal", "palma"),
+          ("medio", "neutral", "normal", "explica"), ("primerplano", "sorprendido", "sorpresa", "alfrente"),
+          ("medio", "enfadado", "seco", "alfrente"), ("primerplano", "feliz", "normal", "palma"),
           ("primerplano", "neutral", "normal", "explica"), ("medio", "feliz", "normal", "pecho"),
           ("medio", "enfadado", "seco", "aparta"), ("primerplano", "sorprendido", "sorpresa", "arriba"),
-          ("medio", "neutral", "normal", "palma"), ("primerplano", "feliz", "normal", "senala")]
+          ("medio", "neutral", "normal", "palma"), ("primerplano", "feliz", "normal", "alfrente")]
 MUSICA = "sneaky_snitch.mp3"
 
 
@@ -54,15 +54,16 @@ def spec(g, voz, carpeta):
         words = [{"w": p["w"], "s": round(p["a"] - ini, 3), "e": round(p["b"] - ini, 3)} for p in pal]
         cartel = (g.get("carteles") or [])[k:k + 1]
         textos = gancho(0.0) if k == 0 else []
-        llamada = {"t0": 0.0} if k == 0 else None
+        aviso = g.get("llamada") or {}
+        llamada = {**aviso, "t0": 0.0} if k == 0 and aviso else None
         if ultima:   # vuelve la llamada y el rótulo: enlaza con el primer fotograma
             t0 = round(max(0.0, dur - 0.9), 2)
-            textos, llamada = [{**x, "end": dur + 1} for x in gancho(t0)], {"t0": t0}
+            textos, llamada = [{**x, "end": dur + 1} for x in gancho(t0)], ({**aviso, "t0": t0} if aviso else None)
         elif cartel and cartel[0]:
             textos.append({"id": f"c{n}", "text": cartel[0], "style": "hook", "anim": "pop", "start": 0.0, "y": 0.13, "scale": 0.8})
         e = {"id": f"s{n}", "duration": dur, "transition": "none", "shot": plano, "plano": plano, "emo": emo,
              "background": {"type": "set", "set": "cyber", "hour": 11, "night": False},
-             "characters": [{"who": "matias", "x": 0.5, "expr": cara, "gestos": [{"desde": 0, "que": gesto}]}], "texts": textos,
+             "characters": [{"who": "matias", "x": 0.5, "mira": 0, "expr": cara, "gestos": [{"desde": 0, "que": gesto}]}], "texts": textos,
              "voice": {"text": " ".join(p["w"] for p in pal), "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0},
              "_corte": (ini, dur)}
         if llamada:
