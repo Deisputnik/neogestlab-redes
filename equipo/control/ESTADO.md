@@ -9,7 +9,7 @@
 | 716_jambo_cumple_nada_bucle | rechazada | Creador | 91.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2027-01-02T01:12:05Z · R7 · lanzar render_episodios.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2027-01-01T14:15:06Z · R6 · montar_episodio.py · montado
