@@ -1,9 +1,10 @@
 {
- "hora_utc": "2027-01-02 05:54 UTC",
+ "hora_utc": "2027-01-02 05:56 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
+  "R2 calidad_api.yml: no se lanza (la última se lanzó hace 3 min (mínimo 25))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
@@ -107,9 +108,18 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -13.2,
+   "horas_para_salir": -13.3,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
+  },
+  {
+   "pieza": "721_sabias_que_platano_baya_fresa",
+   "tipo": "sin_nota",
+   "rol": "Calidad",
+   "urgencia": 1,
+   "horas_para_salir": 28.6,
+   "motivo": "renderizada hace 0.0 h sin calidad.json vigente",
+   "regla": "R2"
   },
   {
    "pieza": "716_jambo_cumple_nada_bucle",
@@ -122,18 +132,19 @@
   }
  ],
  "piezas": {
-  "paradas": 2,
+  "paradas": 3,
   "por_tipo": {
    "aprobada_vencida": 1,
-   "rechazada": 1
+   "rechazada": 1,
+   "sin_nota": 1
   },
-  "con_accion_auto": 0,
+  "con_accion_auto": 1,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 12
+  "aprobadas": 13
  },
  "cola": {
   "neo_futuros": 5,
