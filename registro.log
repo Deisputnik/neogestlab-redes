@@ -2,14 +2,6 @@
       {
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
-2026-12-30 19:26  comentario con resumen falló (rosendo:HqJtpCTl44A):     "reason": "insufficientPermissions"
-      }
-    ],
-    "status": "PERMISSION_DENIED",
-    "details": [
-      {
-        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
-        "reason": "ACCES
 2026-12-30 20:11  rec614_rn_reventa_cita_previa_medico: publicando…
 2026-12-30 20:11  subida directa fallida ({"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} (código None, subcódigo None)); se reintenta en esta misma pasada
 2026-12-30 20:12  rec614_rn_reventa_cita_previa_medico: YouTube publicado https://youtube.com/shorts/8y96hhF11XQ
@@ -598,3 +590,11 @@
         "@type": "type.googleapis.com/google.rpc.ErrorInfo",
         "reason": "ACCES
 2027-01-02 06:56  Estadísticas actualizadas (30 posts, 1593 seguidores)
+2027-01-02 07:10  comentario con resumen falló (rosendo:ZP62dkHcLcg):     "reason": "insufficientPermissions"
+      }
+    ],
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "ACCES
