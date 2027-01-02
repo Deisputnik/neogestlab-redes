@@ -1,20 +1,20 @@
 # Actualidad de la semana (ideas para guiones de El Jambo)
-Generado: 02/01/2027 12:11 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
+Generado: 02/01/2027 14:07 UTC · ventana de 7 días · lo escribe `herramientas/actualidad.py` (sin LLM).
 Uso: el TITULAR es el único dato; el ángulo es solo una idea. Nunca nombrar personas, partidos, empresas ni tragedias, ni dar cifras como ciertas: se adapta la situación, no el dato.
-Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): ok · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
+Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es): ok · AESAN (etiquetado): error HTTPError · AEMET (avisos): ok · INE (IPC): ok · Consumo cotidiano: ok
 
-1. **AEMET activa nuevos avisos en Sanabria por lluvias y viento hasta la madrugada del lunes**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUNGVnFOUjZ4aWE2UnB0Rm1CUVRBU2dOS2lQUWQ5V1Q3LXU2Y3VtT2JmRWFqaG8zdEpwUnVLMnc2MzBqSmI5MVp3X2JoUllTQ182S090OWVBR2pjTTBjWFJyaVhCdHhVRkZSVmQ2V3NaRkZSVGVqckNKdW56SWtKZnp2ZXUzVjRoUDVNOGkyTjVMQkZr?oc=5 · 02/01/2027
+1. **La Aemet activa el aviso amarillo por fuertes vientos en Sanabria: rachas de hasta 80 km/h este lunes**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWg3ZUwwZDVfei1tYWFwS1lfaF80YlZWd1NKY0pHYjF2TG5QTUI3UDZlUnBSWlloekRQdl9LRTE3OGY3UVVPbnFGREFscjg2OXlIM1R3QS1QRFBQb0F2bzh5Q09qZlJnQlZvWXNLRHNSblBFemVXWGprbmpaTF9OblJxWmFnYTUwd016QkFEbUpzZXZpWlJKMjdKbW5pS1VsQXp3azd30gGrAUFVX3lxTE83Z21nU1hoVERKcG15NDlSdDNLNDNsR3FEMXlZS25pZVVicDJUNW94N1FjQkRvQjh2cnJ4QWc2a3NCR01Zb3NDNWJFV0pST0VZNUkwU2lHTm81Tk8yb3ZEUlNGY0VXM2tXNXJEZjJHLXRORnJmZVNFbWRFWWVUbURLWkloSmYxVlpSVmpRcVhQZDdKenR2Y1NoRWdJajBDdUUzM2V2QzFBS1gtWQ?oc=5 · 02/01/2027
    - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
    - Ámbito: casa
-2. **fraude**
-   - Fuente: Google Trends ES · https://trends.google.com/trending/rss?geo=ES · 02/01/2027
-   - Ángulo de casa (reclamaciones y consumo): Sindy reclama con la letra pequeña del siglo pasado y Neo le encuentra la cláusula que ella misma firmó.
-   - Ámbito: compras
-3. **AEMET activa el aviso naranja en Castellón por rachas de viento de hasta 100 km/h: las horas de mayor peligro**
-   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMnZ3aU9kSVVfOGdvVGR5ZUh3T3pUNDd6cDJRMUlZR1NobUFwVmx4N0JyMTU3T0FiaFM3NXJpT2VUaDFLOWRCV3d4TVVuUWV6aGV6dTlXYzk4N3pZS2VnS3lSclhtTmpKNzBPSWdZQjdmOUI0cklSWHlCUHNUUGVEdXlFQ3AxQUk1NHVBMVhaNGVmV1BlMVpXbE9uM1FKNXR0b2VERE1KeU5LakZ1OE9kX3JKUXpYZ1RMV080OVdzTjlITHp3R2ZSdjRzV09PVDkzNU9DdFVKQ2d3aUpIUE1LeV9ScFRxYVRmbWJ4YkJEdGhUMVZQ?oc=5 · 02/01/2027
+2. **La AEMET activa el aviso amarillo por viento en tres provincias de Castilla-La Mancha**
+   - Fuente: AEMET (avisos) · https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm5HeEJETlQ1ZUh6bnZjV0I3R1V5ZTFDTk0wa0lYWmdpcXFYaTNhM3ZTeG82YnlSM0JJMVhrN2hRYVM2SnZWLVBaRjVUSk84RWhtSTg1bWJjR29aNnQweUQwOE9MSTBhTDNSTldsSGVjUnB0NGl0NGlrSDh4YmI0TGhtS0NQU0VuSHBDNWVxZlk1a3ZJUmJJeVVTUE9fZ3VsWGhkVGJ2REpWUmNseHNrZjBNRG9KUU5EeWVGQTZKYXpka2J1N2oxU3NJTklabml1UEZn?oc=5 · 02/01/2027
    - Ángulo de casa (frío y tiempo): Concha Quetón pide la manta, la estufa y un plazo para pagar la estufa.
    - Ámbito: casa
+3. **Ni turrón ni petardos: cómo conseguir que perros y gatos disfruten de la Navidad**
+   - Fuente: Google Trends ES · https://www.abc.es/bienestar/perros-gatos-pueden-disfrutar-fiestas-20261230010710-nt.html · 02/01/2027
+   - Ángulo de casa (Navidad y lotería): El décimo compartido de la familia y las catorce versiones de quién lo guardó.
+   - Ámbito: familia
 4. **2026 cierra con el recibo de la luz más caro en cuatro años: 120 euros en diciembre, un 38% más que hace un año**
    - Fuente: Consumo cotidiano · https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNV9Dcm5jNHJYdlcyY1duNWxDbVA2NEJEMldQYzhfbXNuNUJuNFh2eGlyRzgtd1JpZEM3RFJVb2Z5cmZXNV9PYVkwNGthQmRqWGo3M05DWDdwdG5LQkJ0eEVMa2JTLVA1V2I2QjF5THZweHlGenhXdV9uRURvQ1dqd0JRMFEzTFRsRzZybzZGdXNGVTRTX2tMQTcwQ2ItMWxUVW5pMjBHd2ppTk1SLXJmTGRsd2hkal9GbW5vOGNNa0N4NlctX3N3dmdUTTU0M0dBVGg0dnhDWUU2bWJ4ZUhRUm5xTi1wRXVFamozeNIB8gFBVV95cUxOWVRCVklwZzRjd2cyZlY1c1N6dktZRURRdVdoLWtCTk5PWlpjUlI5M254Y1gtMGdaUE14MXByNGd0WWZQTUNpbG1XQTdocXNYTEZZY0ZOOHZ4QmlSUkd4ZlNpdFdnMGI1anJfXzhXRTVMNzlSY1VhbW5HWHRIS0M4bTZLM0pDQmJORnJEUnpnYTZuclFVODAyQVV4LXE0M2FURTBRZkJQTmh2WW1xTXhhMXpER1JiWWlfZlF2SXZLS3ZDc3FHX1ZFSldfYm45ZDdrY1JnZ0JnMTJleXZYZGZxOFlmd1R2UDNmRFpGTkJpTkltUQ?oc=5 · 01/01/2027
    - Ángulo de casa (luz y gas): Rosa culpa a Felipe de la factura de la luz y Neo demuestra que el termo llevaba encendido desde agosto.
@@ -31,8 +31,8 @@ Fuentes: OCU: ok · FACUA: ok · Google Trends ES: ok · Consumo (consumo.gob.es
    - Fuente: FACUA · https://facua.org/noticias/riesgo-de-asfixia-ordenan-la-retirada-del-mercado-de-un-set-de-gomas-de-borrar-con-forma-de-frutas-vendido-en-tedi/ · 01/01/2027
    - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
    - Ámbito: compras
-8. **1ª Edición del curso de formación para inspectores sobre la aplicación de la legislación sobre materiales en contacto con los alimentos.**
-   - Fuente: AESAN (etiquetado) · https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldweDVwZ3BKeUtXMnRPd1dtcENfbGlkZk9wdFRnaGxBc3RJMnVwNlUwdmJvXzdlWmtuOXhXSERudDJNQlREUzBDOXJETGJlRTJjczliODZ1NEQwYmtwcGl6LS1oQXFwSWJqd1RSNlF4X0EwbW1hRi1XMDRFZ2JSOVFR?oc=5 · 30/12/2026
+8. **Uso de comercio electrónico, por motivos particulares, por características demográficas y frecuencia de compra**
+   - Fuente: INE (IPC) · https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ReFZXNkQwSV84NWIwaHpXMENDRDJhb2hYRnBnNnpSLUFBMkpJV1VCaVNYOHdnZ3B2S0VfaTJYV3NPeEFIcEczVE1SV0c3YXdjM2YtdVlB?oc=5 · 30/12/2026
    - Ángulo de casa (precios y compra): Felipe jura que el aceite estaba más barato «en su época»; Neo compara tickets y lo desmiente con calma.
    - Ámbito: compras
 9. **FACUA Sevilla denuncia las deficiencias del servicio de autobús entre Gerena y Sevilla y exige mejoras urgentes**
