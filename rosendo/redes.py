@@ -19,6 +19,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 ZONA = ZoneInfo("Europe/Madrid")
 MARCA = "filosofiaenloshuesos"
 REDES = ("instagram", "tiktok", "facebook")
+RELEASE = "rosendo"        # release de GitHub con los vídeos (matias/otras_redes.py la cambia)
 MAX_EN_COLA = 10          # plan gratuito: 10 programadas por canal
 DIAS = 4
 REINTENTOS = (0, 60, 120)  # minutos
@@ -163,7 +164,7 @@ def subir(slug, org, foto=None, historia=False):
     if foto:
         fotos.dibuja(foto, historia, ruta)
     else:
-        subprocess.run(["gh", "release", "download", "rosendo", "-p", f"{slug}.mp4", "-O", ruta, "--clobber"], check=True)
+        subprocess.run(["gh", "release", "download", RELEASE, "-p", f"{slug}.mp4", "-O", ruta, "--clobber"], check=True)
     datos, b64 = open(ruta, "rb").read(), lambda s: base64.b64encode(s.encode()).decode()
     return pedir("https://uploads.buffer.com/uploads", datos, {
         "Tus-Resumable": "1.0.0", "Content-Type": "application/offset+octet-stream", "Upload-Length": str(len(datos)),
@@ -180,7 +181,7 @@ def main(simular):
         agenda["fotos"] = fotos.entradas(agenda)
     except Exception as ex:   # sin fotos, los vídeos salen igual
         print(f"::warning::fotos: {ex}")
-    hay = {n[:-4] for n in subprocess.run(["gh", "release", "view", "rosendo", "--json", "assets", "-q", ".assets[].name"],
+    hay = {n[:-4] for n in subprocess.run(["gh", "release", "view", RELEASE, "--json", "assets", "-q", ".assets[].name"],
                                           capture_output=True, text=True, check=True).stdout.split() if n.endswith(".mp4")}
     vistas, fallos = set(), 0
     for n, clave in enumerate(claves, 1):

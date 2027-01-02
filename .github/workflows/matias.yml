@@ -80,6 +80,7 @@ jobs:
       - name: Producir y programar lo pendiente
         if: ${{ !inputs.probar }}
         env:
+          GH_TOKEN: ${{ github.token }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN_MATIAS: ${{ secrets.YOUTUBE_REFRESH_TOKEN_MATIAS }}
