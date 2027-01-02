@@ -29,3 +29,9 @@
 - Instagram @matiasytuia: 01 y 02 publicados con etiqueta de IA y primer comentario; 03-05, uno al día (3, 4 y 5/01) desde Chrome.
 - YouTube: siguen programados los 5 anteriores (4-6/01). Cambiarlos por los nuevos necesita el Chrome con la cuenta ajreparcion o `YOUTUBE_REFRESH_TOKEN_MATIAS`.
 - Facebook: pendiente (mismo Chrome, o Buffer con `BUFFER_API_KEY_MATIAS`).
+
+## Biblioteca de movimientos (orden del dueño, 02/01/2027)
+- Google Flow se usa SOLO para crear movimientos nuevos, una vez. Los capítulos se montan en GitHub con `monta_clips.py` (ffmpeg), sin Flow y sin ElevenLabs.
+- Plantillas en `personaje/movimientos/` (720×1280, 8 s, Veo 3.1 Lite, imagen inicial `personaje/matias.png`): base, sorpresa, stop, explica, senala.
+- La música es «Sneaky Snitch», Kevin MacLeod (incompetech.com), CC BY 4.0: el crédito va en la descripción.
+- Pendiente del visto bueno: decorado de estudio, y cambiar `publica.py` a `monta_clips.py`.
