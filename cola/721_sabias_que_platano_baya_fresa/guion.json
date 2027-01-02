@@ -1,0 +1,148 @@
+{
+  "slug": "platano_baya_fresa",
+  "set": "cocina2",
+  "hora": 11,
+  "titulo_fijo": "EL PLÁTANO ES BAYA Y LA FRESA NO",
+  "moraleja": "No todo lo rojo y dulce es fruta.",
+  "titular_post": "¿Sabías que botánicamente el plátano es una baya pero la fresa no?",
+  "resumen": "Neo explica por qué el plátano es una baya botánica mientras que la fresa resulta ser un engaño vegetal.",
+  "hecho_id": "platano_es_baya_fresa_no",
+  "pregunta_final": {
+    "jambo": "Si me como una fresa entera, ¿cuántos frutos me he zampado?",
+    "neo": "Sin créditos de uso."
+  },
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "sindy",
+      "t": "¿Sabías que el plátano es una baya?",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "sorpresa",
+      "risa": false,
+      "v": "¿Sabías que el plátano es una baya?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Y la fresa es un tubérculo. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "v": "Y la fresa es un tubérculo. Lo vi en Tok Tok."
+    },
+    {
+      "e": "gag",
+      "h": "neo",
+      "t": "Dato: el plátano es una baya. En la fresa, sus pepitas de fuera son frutos diminutos.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Dato: el plátano es una baya. En la fresa, sus pepitas de fuera son frutos diminutos.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": 1,
+        "adorno": "gafas_cadena"
+      }
+    },
+    {
+      "e": "gag",
+      "h": "sindy",
+      "t": "O sea, que merendamos flores con pepitas.",
+      "p": [
+        "sindy",
+        "felipe"
+      ],
+      "emo": "ironia",
+      "risa": true,
+      "v": "O sea, que merendamos flores con pepitas."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "t": "Yo le saco las pepitas con la navaja.",
+      "p": [
+        "felipe",
+        "sindy"
+      ],
+      "emo": "normal",
+      "risa": true,
+      "v": "Yo le saco las pepitas con la navaja.",
+      "cabra": {
+        "f0": 0.04,
+        "f1": 0.96,
+        "dir": -1,
+        "adorno": "chistera"
+      }
+    },
+    {
+      "e": "remate",
+      "h": "neo",
+      "t": "Felipe, pelar esa fresa no la convierte en baya.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "v": "Felipe, pelar esa fresa no la convierte en baya."
+    },
+    {
+      "e": "cierre",
+      "h": "neo",
+      "t": "No todo lo rojo y dulce es fruta.",
+      "p": [
+        "neo",
+        "felipe"
+      ],
+      "emo": "normal",
+      "risa": false,
+      "v": "No todo lo rojo y dulce es fruta."
+    },
+    {
+      "e": "pregunta",
+      "h": "jambo",
+      "v": "Si me como una fresa entera, ¿cuántos frutos me he zampado?",
+      "t": "Si me como una fresa entera, ¿cuántos frutos me he zampado?",
+      "p": [
+        "jambo",
+        "neo"
+      ],
+      "emo": "chulea",
+      "risa": false,
+      "plano": "medio"
+    },
+    {
+      "e": "pregunta",
+      "h": "neo",
+      "v": "Sin créditos de uso.",
+      "t": "Sin créditos de uso.",
+      "p": [
+        "neo",
+        "jambo"
+      ],
+      "emo": "seco",
+      "risa": false,
+      "plano": "medio"
+    }
+  ],
+  "formato": "sabias_que",
+  "casa_pos": 1,
+  "casa_dur": 0.7,
+  "_fuentes": [
+    "Live Science: «Why are bananas berries but strawberries aren't?»",
+    "Science Notes: «Is a Strawberry a Berry?»"
+  ],
+  "hecho_dato": "Para los botánicos, el plátano es una baya y la fresa no. Una baya sale de una flor con un solo ovario, y la fresa sale de varios ovarios: casi toda su carne es la base de la flor y las pepitas de fuera son en realidad frutos diminutos.",
+  "_fuente": "gemini",
+  "_generado": "2027-01-02T00:59:08Z"
+}

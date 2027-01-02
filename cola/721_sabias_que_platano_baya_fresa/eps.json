@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "721_sabias_que_platano_baya_fresa",
+    "set": "cocina2",
+    "hora": 11,
+    "moraleja": "No todo lo rojo y dulce es fruta.",
+    "titulo_fijo": "EL PLÁTANO ES BAYA Y LA FRESA NO",
+    "escenas": [
+      {
+        "e": "gancho",
+        "h": "sindy",
+        "v": "¿Sabías que el plátano es una baya?",
+        "t": "¿Sabías que el plátano es una baya?",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "sorpresa",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Y la fresa es un tubérculo. Lo vi en Tok Tok.",
+        "t": "Y la fresa es un tubérculo. Lo vi en Tok Tok.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "chulea",
+        "risa": false
+      },
+      {
+        "e": "gag",
+        "h": "neo",
+        "v": "Dato: el plátano es una baya. En la fresa, sus pepitas de fuera son frutos diminutos.",
+        "t": "Dato: el plátano es una baya. En la fresa, sus pepitas de fuera son frutos diminutos.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": 1,
+          "adorno": "gafas_cadena"
+        }
+      },
+      {
+        "e": "gag",
+        "h": "sindy",
+        "v": "O sea, que merendamos flores con pepitas.",
+        "t": "O sea, que merendamos flores con pepitas.",
+        "p": [
+          "sindy",
+          "felipe"
+        ],
+        "emo": "ironia",
+        "risa": true
+      },
+      {
+        "e": "gag",
+        "h": "felipe",
+        "v": "Yo le saco las pepitas con la navaja.",
+        "t": "Yo le saco las pepitas con la navaja.",
+        "p": [
+          "felipe",
+          "sindy"
+        ],
+        "emo": "normal",
+        "risa": true,
+        "cabra": {
+          "f0": 0.04,
+          "f1": 0.96,
+          "dir": -1,
+          "adorno": "chistera"
+        }
+      },
+      {
+        "e": "remate",
+        "h": "neo",
+        "v": "Felipe, pelar esa fresa no la convierte en baya.",
+        "t": "Felipe, pelar esa fresa no la convierte en baya.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "seco",
+        "risa": false
+      },
+      {
+        "e": "cierre",
+        "h": "neo",
+        "v": "No todo lo rojo y dulce es fruta.",
+        "t": "No todo lo rojo y dulce es fruta.",
+        "p": [
+          "neo",
+          "felipe"
+        ],
+        "emo": "normal",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "jambo",
+        "v": "Si me como una fresa entera, ¿cuántos frutos me he zampado?",
+        "t": "Si me como una fresa entera, ¿cuántos frutos me he zampado?",
+        "p": [
+          "jambo",
+          "neo"
+        ],
+        "emo": "chulea",
+        "plano": "medio",
+        "risa": false
+      },
+      {
+        "e": "pregunta",
+        "h": "neo",
+        "v": "Sin créditos de uso.",
+        "t": "Sin créditos de uso.",
+        "p": [
+          "neo",
+          "jambo"
+        ],
+        "emo": "seco",
+        "plano": "medio",
+        "risa": false
+      }
+    ],
+    "casa_pos": 1,
+    "casa_dur": 0.7
+  }
+]
