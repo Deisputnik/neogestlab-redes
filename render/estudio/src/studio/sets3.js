@@ -367,34 +367,61 @@ function bar(g, noche) {
   if (noche) { g.fillStyle = "rgba(20,16,70,0.18)"; g.fillRect(-20, -20, 1120, 1960); }
 }
 function oscurecer(g) { g.fillStyle = "rgba(20,16,70,0.32)"; g.fillRect(-20, -20, 1120, 1960); }
-/** Sala de ciberseguridad (02/01/2027): el despacho de un experto. Sin marca de ninguna empresa. */
+/** Sala de ciberseguridad (02/01/2027): el estudio de un experto, con profundidad y luces. Sin marca de ninguna empresa. */
 function cyber(g) {
-  const fondo = g.createLinearGradient(0, 0, 0, SUELO); fondo.addColorStop(0, "#1c3354"); fondo.addColorStop(1, "#34607f");
-  rect(g, -20, -20, 1120, SUELO + 20, fondo);
-  for (let x = 0; x <= 1080; x += 90) linea(g, [x, 0, x, SUELO], "rgba(140,230,255,0.08)", 2);
-  for (let y = 60; y < SUELO; y += 90) linea(g, [0, y, 1080, y], "rgba(140,230,255,0.08)", 2);
+  const degr = (x0, y0, x1, y1, ...c) => { const d = g.createLinearGradient(x0, y0, x1, y1); c.forEach((k, i) => d.addColorStop(i / (c.length - 1), k)); return d; };
+  const halo = (x, y, r, c) => { const d = g.createRadialGradient(x, y, 0, x, y, r); d.addColorStop(0, `rgba(${c})`); d.addColorStop(1, `rgba(${c.slice(0, c.lastIndexOf(","))},0)`); g.fillStyle = d; g.fillRect(x - r, y - r, 2 * r, 2 * r); };
+  const luz = (color, b, f) => { g.save(); g.shadowColor = color; g.shadowBlur = b; f(); g.restore(); };
+  rect(g, -20, -20, 1120, SUELO + 20, degr(0, 0, 0, SUELO, "#14264a", "#2a5283", "#3d7796"));
+  // paneles acústicos y listones de luz
+  for (let x = 0; x < 1080; x += 180) pieza(g, rr(x + 8, 90, 164, 1010, 12), degr(x, 0, x + 180, 0, "rgba(255,255,255,0.05)", "rgba(0,0,0,0.14)"), 2);
+  luz("#5fe0d2", 34, () => { linea(g, [20, 120, 20, 1060], "#8ffcf4", 7); });
+  luz("#ff7ac8", 34, () => { linea(g, [1060, 120, 1060, 1060], "#ff9bd6", 7); });
+  halo(40, 600, 420, "95,224,210,0.16"); halo(1040, 600, 420, "255,122,200,0.15");
+  // ventana con la ciudad de noche
+  const v = rr(70, 170, 300, 430, 10); arrojada(g, v, 12, 14); pieza(g, v, "#3a4664", 8);
+  g.save(); const vi = rr(86, 186, 268, 398, 4); g.fillStyle = degr(0, 186, 0, 584, "#0a1240", "#5b3d78", "#d9787a"); g.fill(vi); g.clip(vi);
+  for (let i = 0; i < 30; i++) pieza(g, ov(90 + (i * 97) % 260, 192 + (i * 41) % 170, 2, 2), "#fff", 0);
+  pieza(g, ov(300, 250, 30, 30), "#fdf0c4", 0); halo(300, 250, 90, "253,240,196,0.35");
+  [[86, 420, 60], [150, 360, 54], [208, 450, 62], [274, 390, 80]].forEach(([x, y, w], k) => { rect(g, x, y, w, 584 - y, "#141a38"); for (let f = y + 16; f < 570; f += 26) for (let c = x + 9; c < x + w - 10; c += 18) if ((c + f + k * 7) % 5 < 2) rect(g, c, f, 8, 11, "#ffd873"); });
+  g.restore(); linea(g, [220, 186, 220, 584], "#3a4664", 9); linea(g, [86, 384, 354, 384], "#3a4664", 9); pieza(g, rr(56, 596, 328, 22, 8), "#55637f", 4);
+  // pantalla grande con el mapa de amenazas y el escudo (a la derecha, para que la cabeza no lo tape)
   const pantalla = (x, y, w, h, dibujo) => {
-    const m = rr(x, y, w, h, 14); arrojada(g, m, 12, 12); pieza(g, m, "#171c2c", 6);
-    g.save(); const i = rr(x + 12, y + 12, w - 24, h - 24, 6); g.fillStyle = "#0b2236"; g.fill(i); g.clip(i); dibujo(x + 12, y + 12, w - 24, h - 24); g.restore();
+    halo(x + w / 2, y + h / 2, w * 0.75, "95,224,210,0.13");
+    const m = rr(x, y, w, h, 18); arrojada(g, m, 14, 16); pieza(g, m, "#10141f", 7);
+    g.save(); const i = rr(x + 12, y + 12, w - 24, h - 24, 8); g.fillStyle = degr(x, y, x + w, y + h, "#0d2c46", "#071828"); g.fill(i); g.clip(i); dibujo(x + 12, y + 12, w - 24, h - 24);
+    g.fillStyle = "rgba(255,255,255,0.06)"; g.fill(poli([[x, y], [x + w * 0.45, y], [x + w * 0.15, y + h], [x, y + h]])); g.restore();
   };
-  pantalla(150, 250, 780, 500, (x, y, w, h) => {   // mapa de amenazas con escudo central
-    for (let i = 0; i < 150; i++) { const px = x + ((i * 97) % w), py = y + 40 + ((i * 53) % (h - 80)); if (Math.sin(px / 90) + Math.cos(py / 60) > 0.1) pieza(g, ov(px, py, 4, 4), "#1f6f86", 0); }
-    [[60, 90, 300, 30], [660, 110, 470, 20], [110, 380, 330, 300], [640, 360, 450, 420]].forEach(([a, b, c, d]) => { linea(g, [x + a, y + b, x + c, y + d, x + w / 2, y + h / 2], "rgba(255,120,110,0.75)", 3); pieza(g, ov(x + a, y + b, 11, 11), "#ff6b5e", 3); });
-    const cx = x + w / 2, cy = y + h / 2;
-    g.save(); g.shadowColor = "#7ffff6"; g.shadowBlur = 40;
-    pieza(g, P((p) => { p.moveTo(cx, cy - 120); p.quadraticCurveTo(cx + 60, cy - 84, cx + 104, cy - 86); p.bezierCurveTo(cx + 104, cy + 30, cx + 60, cy + 90, cx, cy + 126); p.bezierCurveTo(cx - 60, cy + 90, cx - 104, cy + 30, cx - 104, cy - 86); p.quadraticCurveTo(cx - 60, cy - 84, cx, cy - 120); p.closePath(); }), "#1f8c93", 6);
-    g.restore(); linea(g, [cx - 44, cy, cx - 10, cy + 36, cx + 50, cy - 34], "#eaffff", 18);
+  pantalla(420, 200, 590, 420, (x, y, w, h) => {
+    for (let i = 0; i < 260; i++) { const px = x + ((i * 97) % w), py = y + 30 + ((i * 53) % (h - 60)); if (Math.sin(px / 70) + Math.cos(py / 48) > 0.2) pieza(g, ov(px, py, 3, 3), "#2a86a0", 0); }
+    const cx = x + w * 0.68, cy = y + h / 2;
+    [[50, 70], [90, 330], [530, 60], [520, 350]].forEach(([a, b]) => { linea(g, [x + a, y + b, (x + a + cx) / 2, y + b - 40, cx, cy], "rgba(255,120,110,0.8)", 3); halo(x + a, y + b, 34, "255,107,94,0.6"); pieza(g, ov(x + a, y + b, 8, 8), "#ff8a7e", 2); });
+    luz("#7ffff6", 44, () => pieza(g, P((p) => { p.moveTo(cx, cy - 112); p.quadraticCurveTo(cx + 56, cy - 78, cx + 98, cy - 80); p.bezierCurveTo(cx + 98, cy + 28, cx + 56, cy + 84, cx, cy + 118); p.bezierCurveTo(cx - 56, cy + 84, cx - 98, cy + 28, cx - 98, cy - 80); p.quadraticCurveTo(cx - 56, cy - 78, cx, cy - 112); p.closePath(); }), degr(cx - 90, cy - 100, cx + 90, cy + 110, "#37c3c4", "#146472"), 6));
+    linea(g, [cx - 42, cy - 2, cx - 10, cy + 32, cx + 48, cy - 34], "#eaffff", 17);
   });
-  const codigo = (x, y, w) => { for (let i = 0; i < 11; i++) linea(g, [x + 18 + (i % 3) * 16, y + 24 + i * 22, x + 40 + ((i * 67) % (w - 60)), y + 24 + i * 22], ["#5fe0d2", "#8fb8ff", "#f4c24e"][i % 3], 7); };
-  const grafica = (x, y, w, h) => { [0.4, 0.65, 0.5, 0.85, 0.7, 0.95].forEach((k, i) => rect(g, x + 20 + i * ((w - 30) / 6), y + h - 16 - k * (h - 40), (w - 30) / 6 - 10, k * (h - 40), i > 3 ? "#ff6b5e" : "#5fe0d2")); };
-  pantalla(30, 820, 300, 280, codigo); pantalla(750, 820, 300, 280, grafica);
-  [[-40, 0], [980, 1]].forEach(([x, n]) => {   // armarios de servidores
-    pieza(g, rr(x, 130, 140, 640, 10), "#222a3d", 6);
-    for (let i = 0; i < 11; i++) { pieza(g, rr(x + 16, 156 + i * 54, 108, 40, 6), "#2f3a52", 3); pieza(g, ov(x + 36, 176 + i * 54, 5, 5), (i + n) % 3 ? "#5fe0d2" : "#f4c24e", 0); }
-  });
-  g.save(); g.shadowColor = "#5fe0d2"; g.shadowBlur = 26; linea(g, [130, 190, 950, 190], "#8ffcf4", 8); g.restore();
-  rect(g, -20, SUELO, 1120, 560, "#17233a"); for (let y = SUELO + 70; y < 1920; y += 110) linea(g, [0, y, 1080, y], "rgba(140,230,255,0.1)", 3);
-  linea(g, [0, SUELO, 1080, SUELO], INK, 6);
+  // monitores laterales
+  const codigo = (x, y, w) => { for (let i = 0; i < 10; i++) { const s0 = x + 18 + (i % 3) * 18; linea(g, [s0, y + 22 + i * 21, s0 + 44 + ((i * 37) % 90), y + 22 + i * 21], ["#5fe0d2", "#8fb8ff", "#f4c24e"][i % 3], 6); linea(g, [s0 + 62 + ((i * 37) % 90), y + 22 + i * 21, Math.min(x + w - 16, s0 + 110 + ((i * 67) % 90)), y + 22 + i * 21], "rgba(220,240,255,0.35)", 6); } };
+  const grafica = (x, y, w, h) => { const ps = [0.25, 0.4, 0.32, 0.58, 0.5, 0.82, 0.92].flatMap((k, i) => [x + 14 + i * ((w - 28) / 6), y + h - 18 - k * (h - 46)]); g.fillStyle = "rgba(255,107,94,0.25)"; g.beginPath(); g.moveTo(x + 14, y + h - 14); for (let i = 0; i < ps.length; i += 2) g.lineTo(ps[i], ps[i + 1]); g.lineTo(x + w - 14, y + h - 14); g.fill(); linea(g, ps, "#ff6b5e", 7); };
+  pantalla(40, 790, 300, 250, codigo); pantalla(740, 740, 300, 240, grafica);
+  // estantería con libros, candado y planta
+  const balda = (x, y, w) => { const b = rr(x, y, w, 20, 6); arrojada(g, b, 8, 14); pieza(g, b, "#8a5a3c", 5); };
+  balda(60, 720, 300);
+  [["#d9485a", 26, 82], ["#f4c24e", 22, 70], ["#4f86c6", 30, 90], ["#3fae8a", 22, 76], ["#f2ede0", 26, 66]].reduce((x, [c, w, h]) => { pieza(g, rr(x, 720 - h, w, h, 4), c, 4); linea(g, [x + 5, 720 - h + 14, x + w - 5, 720 - h + 14], "rgba(20,10,30,0.4)", 3); return x + w + 3; }, 76);
+  linea(g, [262, 672, 262, 650, 294, 650, 294, 672], "#cfd6e2", 9); pieza(g, rr(250, 668, 56, 50, 10), "#f4c24e", 5); pieza(g, ov(278, 688, 7, 7), INK, 0); linea(g, [278, 690, 278, 704], INK, 5);
+  balda(730, 680, 290);
+  pieza(g, rr(752, 646, 56, 34, 6), "#c96f4a", 4); for (let i = 0; i < 7; i++) pieza(g, ov(756 + i * 9, 636 - ((i * 13) % 28), 13, 17), i % 2 ? "#3f9d5a" : "#58b96f", 3);
+  pieza(g, rr(846, 628, 70, 52, 8), "#2f3a52", 4); [0, 1, 2].forEach((i) => pieza(g, ov(862 + i * 19, 666, 4, 4), "#5fe0d2", 0)); linea(g, [858, 628, 848, 600], "#cfd6e2", 5); linea(g, [904, 628, 914, 600], "#cfd6e2", 5);
+  pieza(g, rr(942, 622, 40, 58, 8), "#eef2f8", 4); linea(g, [982, 636, 998, 642, 998, 660, 982, 666], "#eef2f8", 6);
+  // suelo de madera en perspectiva con alfombra y reflejos
+  rect(g, -20, SUELO, 1120, 560, degr(0, SUELO, 0, 1920, "#2a2036", "#17101f"));
+  for (let i = -10; i <= 10; i++) linea(g, [540 + i * 90, SUELO, 540 + i * 210, 1930], "rgba(255,200,160,0.13)", 3);
+  [1470, 1590, 1760].forEach((y) => linea(g, [-20, y, 1100, y], "rgba(255,200,160,0.09)", 3));
+  pieza(g, ov(540, 1560, 420, 92), "#1c5560", 5); pieza(g, ov(540, 1560, 340, 70), "rgba(255,255,255,0.05)", 3);
+  halo(120, 1470, 300, "95,224,210,0.2"); halo(960, 1470, 300, "255,122,200,0.18");
+  pieza(g, rr(-20, SUELO - 16, 1120, 30, 4), "#3a4664", 5);
+  // foco del techo y viñeta
+  linea(g, [540, -20, 540, 60], INK, 7); pieza(g, poli([[490, 56], [590, 56], [624, 112], [456, 112]]), "#3a4664", 5); halo(540, 130, 260, "255,226,170,0.28"); halo(540, 900, 560, "255,226,170,0.2");
+  const vin = g.createRadialGradient(540, 900, 520, 540, 900, 1250); vin.addColorStop(0, "rgba(5,6,24,0)"); vin.addColorStop(1, "rgba(5,6,24,0.3)"); g.fillStyle = vin; g.fillRect(-20, -20, 1120, 1960);
 }
 const PINTAR = { salon, cocina, dormitorio, bano, pasillo, portal, calle, terraza, bar, cyber };
 function oscuridad(g, noche, pintar) {   // estancias con ventana: la noche baja la luz de toda la habitación

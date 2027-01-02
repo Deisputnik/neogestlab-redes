@@ -802,8 +802,21 @@ function capa(i, w, h) {
   if (cv.width < w || cv.height < h) { cv.width = Math.max(cv.width, w); cv.height = Math.max(cv.height, h); }
   return cv;
 }
+/** Luz de estudio sobre el muñeco ya dibujado: cálida por la izquierda, sombra fría a la derecha y un filo turquesa de contraluz. */
+function volumen(a, ga, w, h, r) {
+  const f = capa(3, w, h), gf = f.getContext("2d");
+  gf.globalCompositeOperation = "source-over"; gf.clearRect(0, 0, f.width, f.height);
+  gf.drawImage(a, 0, 0, w, h, 0, 0, w, h); gf.globalCompositeOperation = "destination-out"; gf.drawImage(a, 0, 0, w, h, -r * 1.5, r * 0.4, w, h);
+  gf.globalCompositeOperation = "source-in"; gf.fillStyle = "#8ffcf4"; gf.fillRect(0, 0, w, h);
+  ga.save(); ga.setTransform(1, 0, 0, 1, 0, 0); ga.globalCompositeOperation = "source-atop";
+  const l = ga.createLinearGradient(w * 0.15, 0, w * 0.85, h * 0.35);
+  l.addColorStop(0, "rgba(255,222,175,0.24)"); l.addColorStop(0.5, "rgba(255,214,160,0)"); l.addColorStop(1, "rgba(8,14,58,0.14)");
+  ga.fillStyle = l; ga.fillRect(0, 0, w, h);
+  ga.globalAlpha = 0.6; ga.drawImage(f, 0, 0, w, h, 0, 0, w, h);
+  ga.restore();
+}
 /** Dibuja en una capa aparte y le pone alrededor un contorno grueso: así el borde exterior pesa más que las líneas de dentro. */
-function conContorno(ctx, u, dibujar) {
+function conContorno(ctx, u, dibujar, relieve = false) {
   const m = ctx.getTransform(), esc = Math.hypot(m.a, m.b), r = 0.72 * u * esc;
   const esq = [[-75, -175], [75, -175], [-75, 8], [75, 8]].map(([x, y]) => [m.a * x * u + m.c * y * u + m.e, m.b * x * u + m.d * y * u + m.f]);
   const x0 = Math.floor(Math.max(-r, Math.min(...esq.map((p) => p[0])))), y0 = Math.floor(Math.max(-r, Math.min(...esq.map((p) => p[1]))));
@@ -814,6 +827,7 @@ function conContorno(ctx, u, dibujar) {
   ga.setTransform(1, 0, 0, 1, 0, 0); ga.clearRect(0, 0, a.width, a.height);
   ga.setTransform(m.a, m.b, m.c, m.d, m.e - x0, m.f - y0); ga.lineJoin = "round";
   dibujar(ga);
+  if (relieve) volumen(a, ga, w, h, r);
   // la silueta se calcula a media resolución (4 veces menos píxeles): el borde queda igual y cuesta mucho menos
   const mw = Math.ceil(w / 2), mh = Math.ceil(h / 2), borde = Math.ceil(r / 2) + 1, W = mw + 2 * borde, H = mh + 2 * borde;
   const sil = capa(1, mw, mh), gs = sil.getContext("2d");
@@ -861,7 +875,7 @@ export function dibujarPro(ctx, c, u, st, quien, modo) {
     if (st.telefono) telefonoPro(g, u, c, K, pf, o, st, ropa);
     if (cerca.tipo === "reloj") relojPro(g, u, cerca, st);
     if (cerca.tipo === "movil" || cerca.tipo === "ensena") movilPro(g, u, cerca, cerca.tipo === "ensena");
-  });
+  }, !!c.perfilado);
   if (st.gestos?.includes("dormido")) zzzPro(ctx, u, K, o, st);
   if (c.scruffy && st.nene < 1) mosca(ctx, u, K, st);
 }

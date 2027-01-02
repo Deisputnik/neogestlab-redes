@@ -7,13 +7,13 @@ R = os.path.dirname(D)
 
 # dos planos por frase (corte cada pocos segundos): (plano, cara, emoción, gesto). El primero y el último son iguales: bucle.
 # cada corte: dos gestos (cambia a la mitad) para que no pare de gesticular (orden 02/01/2027)
-INICIO = ("primerplano", "sorprendido", "sorpresa", ("der:alfrente", "der:alfrente"))
+INICIO = ("primerplano", "sorprendido", "sorpresa", ("der:senala", "der:arribita"))
 PLANOS = [INICIO, ("medio", "enfadado", "seco", ("der:aparta", "der:senala")),
-          ("medio", "neutral", "normal", ("der:explica", "der:palma")), ("primerplano", "sorprendido", "sorpresa", ("der:alfrente", "der:arribita")),
-          ("medio", "enfadado", "seco", ("der:alfrente", "izq:palma")), ("primerplano", "feliz", "normal", ("der:palma", "der:senala")),
-          ("primerplano", "neutral", "normal", ("der:explica", "der:alfrente")), ("medio", "feliz", "normal", ("der:pecho", "der:palma")),
+          ("medio", "neutral", "normal", ("der:explica", "der:palma")), ("primerplano", "sorprendido", "sorpresa", ("der:senala", "der:arribita")),
+          ("medio", "enfadado", "seco", ("der:senala", "izq:palma")), ("primerplano", "feliz", "normal", ("der:palma", "der:senala")),
+          ("primerplano", "neutral", "normal", ("der:explica", "der:senala")), ("medio", "feliz", "normal", ("der:pecho", "der:palma")),
           ("medio", "enfadado", "seco", ("der:aparta", "izq:aparta")), ("primerplano", "sorprendido", "sorpresa", ("der:arriba", "izq:arriba")),
-          ("medio", "neutral", "normal", ("der:palma", "izq:explica")), ("primerplano", "feliz", "normal", ("der:alfrente", "der:senala"))]
+          ("medio", "neutral", "normal", ("der:palma", "izq:explica")), ("primerplano", "feliz", "normal", ("der:senala", "der:palma"))]
 MUSICA = "sneaky_snitch.mp3"
 
 
