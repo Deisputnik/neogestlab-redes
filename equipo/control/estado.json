@@ -1,5 +1,5 @@
 {
- "hora_utc": "2027-01-01 22:27 UTC",
+ "hora_utc": "2027-01-02 00:04 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -107,7 +107,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -5.8,
+   "horas_para_salir": -7.4,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -116,7 +116,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 94.0,
+   "horas_para_salir": 92.4,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
