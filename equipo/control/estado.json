@@ -1,33 +1,23 @@
 {
- "hora_utc": "2027-01-02 11:10 UTC",
+ "hora_utc": "2027-01-02 12:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2027-01-02T11:10:43Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
+   "hora": "2027-01-02T12:10:47Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
    "piezas": [
-    "0 guiones"
+    "aprendizaje diario"
    ],
    "resultado": "lanzado"
   }
  ],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1185 min (mínimo 1200))"
+  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2027-01-01T19:46:06Z",
-   "regla": "R7",
-   "accion": "lanzar render_episodios.yml",
-   "piezas": [
-    "719_jambo_aduana_mil_pinzas"
-   ],
-   "resultado": "lanzado"
-  },
   {
    "hora": "2027-01-01T20:10:43Z",
    "regla": "R8",
@@ -108,6 +98,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2027-01-02T12:10:47Z",
+   "regla": "R10",
+   "accion": "lanzar aprendizaje.yml",
+   "piezas": [
+    "aprendizaje diario"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -118,7 +117,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -18.5,
+   "horas_para_salir": -19.5,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -127,7 +126,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 81.3,
+   "horas_para_salir": 80.3,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
@@ -480,7 +479,7 @@
   "R7:render_episodios.yml": "2027-01-02T01:12:05Z",
   "R8:guionista_gemini.yml": "2027-01-02T11:10:43Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
-  "R10:aprendizaje.yml": "2027-01-01T11:10:45Z",
+  "R10:aprendizaje.yml": "2027-01-02T12:10:47Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",
   "R13:render_rehechos.yml": "2026-12-30T22:36:19Z"
  }
