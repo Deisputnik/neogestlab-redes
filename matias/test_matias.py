@@ -9,7 +9,7 @@ def test_guiones_completos_y_cortos():
         g = json.load(open(f, encoding="utf-8"))
         assert len(g["gancho"]) == 2 and max(map(len, g["gancho"])) <= 20, f
         assert g["fuente"].startswith("https://www.incibe.es"), f
-        assert len(" ".join(g["frases"])) <= 450, f
+        assert len(" ".join(g["frases"])) <= 620, f   # unos 40 s: casos reales contados como historia (orden 02/01/2027)
         assert len(g["titulo"]) <= 100 and "ficción" in g["descripcion"], f
 
 
