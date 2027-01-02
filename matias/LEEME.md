@@ -16,3 +16,8 @@
 - Voz: la gratuita de Felipe (Gemini, `voice_8cpbu1bdppu8`, `GEMINI_API_KEY`). No se usa ElevenLabs.
 - Montaje: motor del Jambo (`matias/monta.py` -> `render/estudio/scripts/render.mjs`). Prueba: workflow matias.yml con `probar=<slug>`.
 - Publicación PARADA hasta el visto bueno del dueño (agenda en «parado», sin línea en el Reloj).
+
+## Estado 02/01/2027 (tarde de trabajo)
+- Aprobados y renderizados 5 vídeos (01 voz, 02 número nuevo, 03 videollamada, 04 palabra secreta, 05 segunda mano). Anteriores 03 y 05 en `reserva/`.
+- Cada guion define su aviso inicial en `llamada` (titulo, quien, botones).
+- Publicación: agenda en `parado` a propósito. Falta autorización del canal (secreto `YOUTUBE_REFRESH_TOKEN_MATIAS`, o canal conectado en vidIQ). Si se programan por fuera, poner `programado` con `video_id` para que `publica.py` no los resuba.
