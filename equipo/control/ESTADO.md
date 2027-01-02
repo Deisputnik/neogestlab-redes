@@ -1,17 +1,16 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-02 13:31 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2027-01-02 14:10 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -20.9 | ninguna |
-| 716_jambo_cumple_nada_bucle | rechazada | Creador | 79.0 | ninguna |
+| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -21.5 | ninguna |
+| 716_jambo_cumple_nada_bucle | rechazada | Creador | 78.3 | ninguna |
 
 ## Acciones de esta pasada
-- (ninguna)
+- 2027-01-02T14:10:36Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Últimas 10 acciones
-- 2027-01-01T20:10:43Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-01T22:10:57Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-02T00:42:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-02T01:11:29Z · R6 · montar_episodio.py · montado
@@ -21,6 +20,7 @@
 - 2027-01-02T08:54:42Z · R1 · lanzar render_piezas.yml · lanzado
 - 2027-01-02T11:10:43Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-02T12:10:47Z · R10 · lanzar aprendizaje.yml · lanzado
+- 2027-01-02T14:10:36Z · R8 · lanzar guionista_gemini.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h
@@ -41,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2027-01-03 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 73308 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 11.44 días al ciclo siguiente · caben ≈ 104 capítulos enteros (≈ 9.2 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 73308 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 11.41 días al ciclo siguiente · caben ≈ 104 capítulos enteros (≈ 9.2 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
