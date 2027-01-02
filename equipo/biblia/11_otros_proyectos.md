@@ -7,6 +7,7 @@ Versión del 28-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 | Neogest Lab | Apps, webs y su publicidad (categorías 1 a 10) | @neogestlab | `Deisputnik/neogestlab-redes` | Sí |
 | Moneybaby | Canal infantil | @moneybabykids | `Deisputnik/moneybaby` · biblia propia en el proyecto (`claude/moneybaby/`) | No |
 | Rosendo | Filosofía aplicada a hoy | https://www.youtube.com/@filosofiaenloshuesos | `rosendo/` en este repo | No (propuesta) |
+| Matías, tu experto en IA | Cómo no picar en estafas con IA | https://www.youtube.com/@MatiasTuExpertoIA | `matias/` en este repo | No |
 
 ## Rosendo (orden del dueño 21/12/2026)
 
@@ -35,3 +36,12 @@ Versión del 28-12-2026. Cada proyecto tiene sus cuentas, sus reglas y su cola: 
 - Toda publicación nueva sale también en la historia de su red (categoría 7).
 - **Perfiles profesionales (orden del dueño, 25/12/2026):** foto de estudio (verde en español, granate en inglés), portadas nuevas con el lema «Sabios antiguos, líos de hoy» y textos con gancho. Aplicado en los dos canales de YouTube, Instagram, TikTok y Facebook. Instagram tiene la destacada «Rosendo dice». Cada vídeo lleva portada propia que se lee entera en la rejilla del perfil. Textos e imágenes: `rosendo/canal/`. **Banner de vídeo (25/12/2026):** hecho para los dos canales (Rosendo en su biblioteca mueve la cabeza y se ríe; verde en español, granate en inglés; `rosendo/canal/banner_video.py`), pero YouTube aún no ofrece esa opción en ellos (la está activando por canales): los dos están subidos como vídeos ocultos en alta calidad (2560x1440), «Rosendo en su biblioteca (alta calidad)» y «Rosendo in his library (high quality)», para elegirlos en Studio → Personalización → Banner → Vídeo cuando aparezca (los primeros, sin «alta calidad» en el nombre, ya no se usan). Moneybaby tiene el suyo en su repo (`video/banner_video.py`).
 - **Más calidad de dibujo (orden del dueño, 25/12/2026):** personaje y plató mejorados (`rosendo/3d/calidad.py`) y poses repintadas; detalle y vuelta atrás en `rosendo/FLUJO.md`.
+
+## Matías, tu experto en IA (orden del dueño, 01/01/2027)
+
+- **Concepto:** un solo personaje, el colega de barrio que sabe de móviles. Lenguaje de la calle, casos reales (INCIBE / Guardia Civil) y qué hacer. 30-45 s, vertical. Personalidad: `matias/personalidad.md`; flujo: `matias/LEEME.md`.
+- **Regla del segundo uno** y cierre en bucle; lema «Que no te la cuelen». Toda publicación va marcada como creada con IA.
+- **Imagen y voz:** personaje `matias` en `render/estudio` (dibujo de Felipe retocado); voz gratuita de Gemini. Sin ElevenLabs.
+- **Redes:** YouTube @MatiasTuExpertoIA, Instagram y TikTok @matiasytuia, página de Facebook «Matías, tu experto en IA» (id 61598282944595). Nunca publica en las cuentas de Neogest Lab ni de Rosendo.
+- **Automático:** `matias.yml` (YouTube) y `matias_redes.yml` (Buffer), desde `reloj.yml`. Faltan los secretos `YOUTUBE_REFRESH_TOKEN_MATIAS` y `BUFFER_API_KEY_MATIAS` (los pone el dueño).
+- **Estado 02/01/2027:** 5 vídeos nuevos. TikTok: 1 publicado y 4 programados (3 y 4/01). Instagram: 2 publicados, 3 a razón de uno al día. YouTube: siguen programados los 5 anteriores (4-6/01), pendientes de cambiar. Facebook: sin publicar.
