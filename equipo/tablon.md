@@ -3111,3 +3111,4 @@ Historia: Felipe paga el gimnasio para no ir y le da 10 euros al Nen · 691_jamb
 2027-01-02 07:10 UTC · Salud diaria · 2 avisos en rojo · ver equipo/salud_diaria.md
 2027-01-02 07:11 UTC · Calidad (API) · pasada sin piezas pendientes de evaluar (14 al día, 0 sin render todavía) · nada
 2027-01-02 07:44 UTC · Guionista Claude (tarea programada) · 1 guardados, 0 rechazados por el validador
+2027-01-02 08:10 UTC · Rescate de guion (API) · sin piezas rechazadas por guion o audio · nada
