@@ -884,7 +884,7 @@ function drawLlamada(ctx, ll, lt, W, H) {
   ctx.save(); ctx.translate(x + vibra, y);
   ctx.shadowColor = "rgba(0,0,0,0.55)"; ctx.shadowBlur = W * 0.03; ctx.fillStyle = "#101522"; ctx.beginPath(); ctx.roundRect(0, 0, w, h, r); ctx.fill(); ctx.shadowBlur = 0;
   ctx.lineWidth = W * 0.005; ctx.strokeStyle = "#5fe0d2"; ctx.stroke();
-  ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = "#9fb0c8"; ctx.font = `600 ${Math.round(h * 0.2)}px ${FONT}, sans-serif`; ctx.fillText(ll.titulo || "Llamada entrante…", w * 0.07, h * 0.3);
+  ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.fillStyle = "#9fb0c8"; ctx.font = `600 ${Math.round(h * 0.2)}px ${FONT}, sans-serif`; ctx.fillText(ll.titulo || "Llamada entrante…", w * 0.07, h * 0.3, ll.botones === false ? w * 0.86 : w * 0.54);
   ctx.fillStyle = "#ffffff"; ctx.font = `800 ${Math.round(h * 0.34)}px ${FONT}, sans-serif`; ctx.fillText(ll.quien || "HIJO", w * 0.07, h * 0.66, ll.botones === false ? w * 0.86 : w * 0.54);
   (ll.botones === false ? [] : [["#ff4d4f", w - h * 1.35, 2.35], ["#2fd06a", w - h * 0.55, 0]]).forEach(([c, cx, giro]) => {
     const p = 1 + 0.09 * Math.sin(t * 9 + giro);
