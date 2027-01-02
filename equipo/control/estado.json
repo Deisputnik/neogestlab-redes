@@ -1,12 +1,12 @@
 {
- "hora_utc": "2027-01-02 09:10 UTC",
+ "hora_utc": "2027-01-02 09:30 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1065 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1084 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -108,7 +108,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -16.5,
+   "horas_para_salir": -16.8,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -117,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 83.3,
+   "horas_para_salir": 83.0,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
@@ -134,7 +134,7 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 13
+  "aprobadas": 14
  },
  "cola": {
   "neo_futuros": 5,
