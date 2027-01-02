@@ -1,12 +1,12 @@
 {
- "hora_utc": "2027-01-02 08:26 UTC",
+ "hora_utc": "2027-01-02 08:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1021 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1022 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -117,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 84.1,
+   "horas_para_salir": 84.0,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
