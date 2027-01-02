@@ -1,19 +1,10 @@
 {
- "hora_utc": "2027-01-02 12:10 UTC",
+ "hora_utc": "2027-01-02 13:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2027-01-02T12:10:47Z",
-   "regla": "R10",
-   "accion": "lanzar aprendizaje.yml",
-   "piezas": [
-    "aprendizaje diario"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
+  "R8 guionista_gemini.yml: no se lanza (la última se lanzó hace 60 min (mínimo 120))",
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
@@ -117,7 +108,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -19.5,
+   "horas_para_salir": -20.5,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -126,7 +117,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 80.3,
+   "horas_para_salir": 79.3,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
@@ -143,10 +134,10 @@
  "espera_voz": [],
  "reserva": {
   "estado": "OK",
-  "aprobadas": 14
+  "aprobadas": 13
  },
  "cola": {
-  "neo_futuros": 5,
+  "neo_futuros": 4,
   "guiones_pendientes": 0,
   "montadas": []
  },
