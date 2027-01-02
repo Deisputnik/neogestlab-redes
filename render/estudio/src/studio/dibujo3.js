@@ -136,6 +136,7 @@ function postura(c, pf, K, st, e, soc) {
   if (gs.has("movil")) o.der = "movil";
   if (gs.has("ensena_movil")) o.der = "ensena";
   if (gs.has("mano_al_pelo")) o.izq = "pelo";
+  for (const g of gs) { const [lado, t] = g.split(":"); if (t && (lado === "der" || lado === "izq")) o[lado] = t; }   // Matías 02/01/2027
   o.resp = resp * 0.5; o.vaiven = vaiven * 0.5;
   return o;
 }

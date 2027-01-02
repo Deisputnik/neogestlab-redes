@@ -6,13 +6,14 @@ D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.dirname(D)
 
 # dos planos por frase (corte cada pocos segundos): (plano, cara, emoción, gesto). El primero y el último son iguales: bucle.
-INICIO = ("primerplano", "sorprendido", "sorpresa", "alfrente")
-PLANOS = [INICIO, ("medio", "enfadado", "seco", "aparta"),
-          ("medio", "neutral", "normal", "explica"), ("primerplano", "sorprendido", "sorpresa", "alfrente"),
-          ("medio", "enfadado", "seco", "alfrente"), ("primerplano", "feliz", "normal", "palma"),
-          ("primerplano", "neutral", "normal", "explica"), ("medio", "feliz", "normal", "pecho"),
-          ("medio", "enfadado", "seco", "aparta"), ("primerplano", "sorprendido", "sorpresa", "arriba"),
-          ("medio", "neutral", "normal", "palma"), ("primerplano", "feliz", "normal", "alfrente")]
+# cada corte: dos gestos (cambia a la mitad) para que no pare de gesticular (orden 02/01/2027)
+INICIO = ("primerplano", "sorprendido", "sorpresa", ("der:alfrente", "der:alfrente"))
+PLANOS = [INICIO, ("medio", "enfadado", "seco", ("der:aparta", "der:senala")),
+          ("medio", "neutral", "normal", ("der:explica", "der:palma")), ("primerplano", "sorprendido", "sorpresa", ("der:alfrente", "der:arribita")),
+          ("medio", "enfadado", "seco", ("der:alfrente", "izq:palma")), ("primerplano", "feliz", "normal", ("der:palma", "der:senala")),
+          ("primerplano", "neutral", "normal", ("der:explica", "der:alfrente")), ("medio", "feliz", "normal", ("der:pecho", "der:palma")),
+          ("medio", "enfadado", "seco", ("der:aparta", "izq:aparta")), ("primerplano", "sorprendido", "sorpresa", ("der:arriba", "izq:arriba")),
+          ("medio", "neutral", "normal", ("der:palma", "izq:explica")), ("primerplano", "feliz", "normal", ("der:alfrente", "der:senala"))]
 MUSICA = "sneaky_snitch.mp3"
 
 
@@ -63,7 +64,7 @@ def spec(g, voz, carpeta):
             textos.append({"id": f"c{n}", "text": cartel[0], "style": "hook", "anim": "pop", "start": 0.0, "y": 0.13, "scale": 0.8})
         e = {"id": f"s{n}", "duration": dur, "transition": "none", "shot": plano, "plano": plano, "emo": emo,
              "background": {"type": "set", "set": "cyber", "hour": 11, "night": False},
-             "characters": [{"who": "matias", "x": 0.5, "mira": 0, "expr": cara, "gestos": [{"desde": 0, "que": gesto}]}], "texts": textos,
+             "characters": [{"who": "matias", "x": 0.5, "mira": 0, "expr": cara, "gestos": [{"desde": 0, "que": gesto[0]}, {"desde": 0.5, "que": gesto[1]}]}], "texts": textos,
              "voice": {"text": " ".join(p["w"] for p in pal), "provider": "edge", "speaker": "matias", "url": mp3, "duration": dur, "words": words, "offset": 0.0, "tail": 0.0},
              "_corte": (ini, dur)}
         if llamada:

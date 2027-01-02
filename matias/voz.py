@@ -5,7 +5,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 VOZ = "voice_8cpbu1bdppu8"   # voz diseñada de Felipe (equipo/voz_gemini.json); solo existe en el proyecto de GEMINI_API_KEY
 MODELOS = ("gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts")
 ESTILO = ("streetwise and close, like a lively mate from the neighbourhood telling you a true story at the bar: casual, cheeky, huge intonation swings, "
-          "act out the quoted lines, turns serious when money is at stake, fast pace, European Spanish from Spain, talks straight to the listener, no long pauses")
+          "act out the quoted lines, turns serious when money is at stake, relaxed medium pace, never rushed, a very short breath between sentences, European Spanish from Spain, talks straight to the listener")
 norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
 
 
@@ -33,6 +33,26 @@ def alinea(frases, oidas):
             t[k] = (a + paso * (k - i), a + paso * (k - i + 1))
         i = j
     return [{"w": w, "a": round(a, 3), "b": round(b, 3)} for w, (a, b) in zip(guion, t)], parecido
+
+
+PAUSA = 0.22   # s de silencio entre frases (orden del dueño 02/01/2027)
+
+
+def pausas(pcm, frases, palabras, hz, s=PAUSA):
+    """Mete un silencio corto a mitad del hueco entre frases y desplaza las palabras siguientes."""
+    n, cortes = 0, []
+    for f in frases[:-1]:
+        n += len(f.split())
+        cortes.append((palabras[n - 1]["b"] + palabras[n]["a"]) / 2)
+    trozos, ant = [], 0
+    for c in cortes:
+        i = int(c * hz)
+        trozos.append(pcm[ant:i])
+        ant = i
+    trozos.append(pcm[ant:])
+    nuevas = [{"w": p["w"], "a": round(p["a"] + s * sum(p["a"] >= c for c in cortes), 3),
+               "b": round(p["b"] + s * sum(p["a"] >= c for c in cortes), 3)} for p in palabras]
+    return trozos, nuevas
 
 
 def pide(frases):
@@ -67,7 +87,7 @@ def main(slug):
     os.makedirs(f"{D}/voces", exist_ok=True)
     open("/tmp/matias_voz.wav", "wb").write(b"RIFF" + struct.pack("<I", 36 + len(pcm)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(pcm)) + pcm)
     mp3 = f"{D}/voces/{slug}.mp3"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.wav", "-af", "atempo=1.12,loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "/tmp/matias_voz.wav", "-af", "atempo=1.03,loudnorm=I=-15:TP=-1.5", "-ar", "48000", "-b:a", "160k", mp3], check=True)
     pcm16 = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ar", "16000", "-ac", "1", "-"], capture_output=True, check=True).stdout
     segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(np.frombuffer(pcm16, np.int16).astype(np.float32) / 32768.0, language="es", word_timestamps=True)
     oidas = [{"w": w.word.strip(), "a": w.start, "b": w.end} for s in segs for w in s.words]
@@ -75,6 +95,10 @@ def main(slug):
     if parecido < 0.75:
         os.remove(mp3)
         raise SystemExit(f"{slug}: la voz no coincide con el guion ({parecido:.0%})")
+    crudo = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", mp3, "-f", "s16le", "-ar", "48000", "-ac", "1", "-"], capture_output=True, check=True).stdout
+    trozos, palabras = pausas(np.frombuffer(crudo, np.int16), g["frases"], palabras, 48000)
+    unido = np.concatenate([x for t in trozos for x in (t, np.zeros(int(PAUSA * 48000), np.int16))][:-1]).tobytes()
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "48000", "-ac", "1", "-i", "-", "-b:a", "160k", mp3], input=unido, check=True)
     print(f"{slug}: {len(pcm) / 48000:.1f} s, coincidencia {parecido:.0%}")
     json.dump({"segundos": palabras[-1]["b"], "palabras": palabras}, open(f"{D}/voces/{slug}.json", "w", encoding="utf-8"), ensure_ascii=False)
 
