@@ -493,13 +493,12 @@
   "cuando": "2027-01-02T13:12:42+00:00"
  },
  "tiktok:6b38e946217487656ddf8b86": {
-  "estado": "error",
-  "intentos": 1,
-  "error": "Zernio POST /inbox/comments/6b38e946217487656ddf8b86: HTTP 503 — {\"error\":\"The platform didn't confirm this comment, so it may already be posted. Check the post's comments before you send it again.\",\"type\":\"api_error\",\"code\":\"temporarily_unavailable\",\"platform\":\"tiktok\"}"
+  "estado": "publicado",
+  "cuando": "2027-01-02T13:30:39+00:00"
  },
  "rosendo:rpdaCFQNXe0": {
   "estado": "error",
-  "intentos": 1,
+  "intentos": 2,
   "error": "  \"errors\": [\n      {\n        \"message\": \"Insufficient Permission\",\n        \"domain\": \"global\",\n        \"reason\": \"insufficientPermissions\"\n      }\n    ],\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCES"
  }
 }
