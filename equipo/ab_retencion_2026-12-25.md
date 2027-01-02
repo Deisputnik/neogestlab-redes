@@ -16,3 +16,10 @@
 - **Salud de B: correcta.** 7 episodios B renderizados con voz real (687, 693, 695, 698, 699, 700, 706; hueco medido 0,2 s): `control_audio.json` aprobado y sin bloqueos, la primera frase aparece íntegra en la transcripción de Whisper, y Calidad los aprueba (93-96). Ninguno rechazado por el audio del arranque; la prueba no frena renders. Interruptor: `activo: true`.
 - **Medidas: A n=0, B n=0** (mínimo 8 por variante). Solo hay 2 piezas de la prueba publicadas (681 = A, 685 = B); las otras 11 siguen en `cola/`.
 - **Bloqueo para medir:** `datos/retencion.json` usa la foto de YouTube Studio del 19/12 (anterior al inicio de la prueba) porque faltan los secretos `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` y `YOUTUBE_REFRESH_TOKEN`. Sin ellos ninguna pieza A/B tendrá curva y la prueba no puede decidirse. Hace falta que el dueño los reponga, o una foto nueva de YouTube Studio con las piezas publicadas.
+
+## Seguimiento 02/01/2027
+- **Bloqueo de datos resuelto:** `datos/retencion.json` (01/01) ya usa la API de YouTube Analytics (74 vídeos con curva); dejan de hacer falta los secretos o la foto de Studio.
+- **Medidas (≥200 visualizaciones y curva): A n=1** (retención a 8 s 64,8 %, 50 % perdido en 12,0 s), **B n=0**. Mínimo: 8 por variante; sin decisión posible. B publicada: solo la 685 (sin curva/visualizaciones suficientes aún); las otras 7 B renderizadas siguen en `revision/`, sin publicar.
+- **Salud de B:** sin renders B nuevos desde el 31/12 (siguen los 7 ya comprobados, hueco 0,2 s, sin rechazos por audio del arranque). La prueba no frena renders. Interruptor: `activo: true`.
+- **Siguiente hipótesis:** no se abre ninguna hasta cerrar esta (solo una prueba activa) ni hasta tener datos de ≥8 piezas por variante para comparar mejores/peores.
+
