@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       probar:
-        description: "Slug: genera voz y montaje de prueba, sin subir"
+        description: "Slug(s) separados por espacio: genera voz y montaje, sin subir"
         required: false
       muestras:
         description: "1: genera muestras de voz gratuita (Gemini)"
@@ -70,13 +70,15 @@ jobs:
         env:
           SLUG: ${{ inputs.probar }}
         run: |
-          python3 matias/voz.py "$SLUG"
-          python3 matias/monta.py "$SLUG"
-          cp "matias/voces/$SLUG.mp3" /tmp/
+          for s in $SLUG; do
+            python3 matias/voz.py "$s"
+            python3 matias/monta.py "$s"
+            cp "matias/voces/$s.mp3" /tmp/
+          done
       - name: Guardar la prueba
         if: inputs.probar != ''
         uses: actions/upload-artifact@v4
-        with: { name: prueba, path: "/tmp/${{ inputs.probar }}.mp4*", retention-days: 5 }
+        with: { name: prueba, path: "/tmp/0*.mp4*", retention-days: 5 }
       - name: Producir y programar lo pendiente
         if: ${{ !inputs.probar }}
         env:
