@@ -23,3 +23,9 @@
 - Publicación: agenda en `parado` a propósito. Falta autorización del canal (secreto `YOUTUBE_REFRESH_TOKEN_MATIAS`, o canal conectado en vidIQ). Si se programan por fuera, poner `programado` con `video_id` para que `publica.py` no los resuba.
 - 02/01/2027: los 5 Shorts programados a mano en Studio (4, 5 y 6 de enero), marcados «IA: sí» y «no es para niños»; IDs en `agenda.json`. Canal con foto, banner, descripción, país, palabras clave y ajustes de subida. Falta: verificación por teléfono (dueño), Instagram y TikTok.
 - Toda publicación va marcada como creada con IA.
+
+## Publicado el 02/01/2027 (vídeos nuevos)
+- TikTok @matiasytuia: 01 publicado; 02-05 programados a mano (3 y 4/01). Etiqueta de IA puesta. Permiso de guardado para programar: concedido por el dueño.
+- Instagram @matiasytuia: 01 y 02 publicados con etiqueta de IA y primer comentario; 03-05, uno al día (3, 4 y 5/01) desde Chrome.
+- YouTube: siguen programados los 5 anteriores (4-6/01). Cambiarlos por los nuevos necesita el Chrome con la cuenta ajreparcion o `YOUTUBE_REFRESH_TOKEN_MATIAS`.
+- Facebook: pendiente (mismo Chrome, o Buffer con `BUFFER_API_KEY_MATIAS`).
