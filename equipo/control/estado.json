@@ -1,22 +1,12 @@
 {
- "hora_utc": "2027-01-02 08:21 UTC",
+ "hora_utc": "2027-01-02 08:25 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2027-01-02T08:21:21Z",
-   "regla": "R8",
-   "accion": "lanzar guionista_gemini.yml",
-   "piezas": [
-    "0 guiones"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1015 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1020 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -118,7 +108,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -15.7,
+   "horas_para_salir": -15.8,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
