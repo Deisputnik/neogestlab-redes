@@ -1,6 +1,12 @@
 # Salud diaria
 Lo escribe `herramientas/salud_diaria.py` una vez al día: fallos de las últimas 24 h, vídeos sin salir, datos parados y cupo. Se guardan 30 días.
 
+## 02/01/2027
+- 🟢 (ya va bien) neogestlab-redes · Matías · producir y programar: 2 fallos. ##[error]Process completed with exit code 1. ([registro](https://github.com/Deisputnik/neogestlab-redes/actions/runs/53215818195))
+- 🔴 neogestlab-redes · Pruebas: 6 fallos. ##[error]Process completed with exit code 1. ([registro](https://github.com/Deisputnik/neogestlab-redes/actions/runs/53223769225))
+- 🔴 Vídeo sin salir a su hora: rec634_rn_sabias_que_velcro_de_perro (tocaba el 01/01 17:40).
+- Cupo de YouTube (lo que se puede saber): etiqueta de IA 3000 unidades (2027-01-01, canal NeogestLab); comentarios de Rosendo 0 unidades (sin actividad).
+
 ## 01/01/2027
 - 🟢 (ya va bien) neogestlab-redes · Ciclo Instagram: 1 fallo. No se pudo actualizar main tras 5 intentos. Los cambios del ciclo están a salvo en la rama rescate/ciclo-53051749516: hay que integrarlos a mano (incluye marcas «renderiz ([registro](https://github.com/Deisputnik/neogestlab-redes/actions/runs/53051749516))
 - 🟢 (ya va bien) neogestlab-redes · Controlador (centro de control, 29/11/2026): 1 fallo. No se pudo actualizar main ni guardar la rama de rescate. El estado de esta pasada se ha perdido. ([registro](https://github.com/Deisputnik/neogestlab-redes/actions/runs/53021042292))
