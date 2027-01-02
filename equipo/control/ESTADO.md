@@ -1,5 +1,5 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-02 01:11 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
+Última pasada: 2027-01-02 01:12 UTC · semáforo: ÁMBAR · reserva: OK (12 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
@@ -9,10 +9,9 @@
 | 716_jambo_cumple_nada_bucle | rechazada | Creador | 91.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2027-01-02T01:11:29Z · R6 · montar_episodio.py · montado
+- 2027-01-02T01:12:05Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Últimas 10 acciones
-- 2027-01-01T14:15:06Z · R6 · montar_episodio.py · montado
 - 2027-01-01T14:15:06Z · R6 · montar_episodio.py · montado
 - 2027-01-01T14:15:06Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-01T16:57:15Z · R8 · lanzar guionista_gemini.yml · lanzado
@@ -22,6 +21,7 @@
 - 2027-01-01T22:10:57Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-02T00:42:47Z · R8 · lanzar guionista_gemini.yml · lanzado
 - 2027-01-02T01:11:29Z · R6 · montar_episodio.py · montado
+- 2027-01-02T01:12:05Z · R7 · lanzar render_episodios.yml · lanzado
 
 ## Expiradas (R9, últimas 5)
 - 2026-12-14T20:10:53Z · rec604_ex0_decimo_lavadora_loteria · rechazada por Calidad (nota 78) y su hora pasó hace 6.1 h

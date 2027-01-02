@@ -1,16 +1,16 @@
 {
- "hora_utc": "2027-01-02 01:11 UTC",
+ "hora_utc": "2027-01-02 01:12 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [
   {
-   "hora": "2027-01-02T01:11:29Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
+   "hora": "2027-01-02T01:12:05Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
    "piezas": [
     "721_sabias_que_platano_baya_fresa"
    ],
-   "resultado": "montado"
+   "resultado": "lanzado"
   }
  ],
  "notas": [
@@ -18,15 +18,6 @@
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
  ],
  "historial": [
-  {
-   "hora": "2027-01-01T14:15:06Z",
-   "regla": "R6",
-   "accion": "montar_episodio.py",
-   "piezas": [
-    "717_jambo_aplazar_cumple_concha"
-   ],
-   "resultado": "montado"
-  },
   {
    "hora": "2027-01-01T14:15:06Z",
    "regla": "R6",
@@ -107,6 +98,15 @@
     "721_sabias_que_platano_baya_fresa"
    ],
    "resultado": "montado"
+  },
+  {
+   "hora": "2027-01-02T01:12:05Z",
+   "regla": "R7",
+   "accion": "lanzar render_episodios.yml",
+   "piezas": [
+    "721_sabias_que_platano_baya_fresa"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -156,11 +156,9 @@
   "aprobadas": 12
  },
  "cola": {
-  "neo_futuros": 6,
+  "neo_futuros": 5,
   "guiones_pendientes": 0,
-  "montadas": [
-   "721_sabias_que_platano_baya_fresa"
-  ]
+  "montadas": []
  },
  "expiradas": [
   {
@@ -488,7 +486,7 @@
  "ultima": {
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-31T22:53:09Z",
-  "R7:render_episodios.yml": "2027-01-01T19:46:06Z",
+  "R7:render_episodios.yml": "2027-01-02T01:12:05Z",
   "R8:guionista_gemini.yml": "2027-01-02T00:42:47Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2027-01-01T11:10:45Z",
