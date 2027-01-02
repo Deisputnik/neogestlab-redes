@@ -1,22 +1,12 @@
 {
- "hora_utc": "2027-01-02 08:54 UTC",
+ "hora_utc": "2027-01-02 09:10 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [
-  {
-   "hora": "2027-01-02T08:54:42Z",
-   "regla": "R1",
-   "accion": "lanzar render_piezas.yml",
-   "piezas": [
-    "828_gestion_integral_7d_agentes_proponen"
-   ],
-   "resultado": "lanzado"
-  }
- ],
+ "acciones": [],
  "notas": [
   "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
   "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
-  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1049 min (mínimo 1200))"
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1065 min (mínimo 1200))"
  ],
  "historial": [
   {
@@ -118,37 +108,27 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -16.2,
+   "horas_para_salir": -16.5,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "828_gestion_integral_7d_agentes_proponen",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 2,
-   "horas_para_salir": 3.8,
-   "motivo": "episodio sin vídeo todavía (sin render)",
-   "regla": "R1"
   },
   {
    "pieza": "716_jambo_cumple_nada_bucle",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 83.6,
+   "horas_para_salir": 83.3,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
    "aprobada_vencida": 1,
-   "rechazada": 1,
-   "sin_render": 1
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],

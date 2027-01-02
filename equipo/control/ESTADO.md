@@ -1,15 +1,14 @@
 # Estado del Controlador (automático; no editar a mano)
-Última pasada: 2027-01-02 08:54 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
+Última pasada: 2027-01-02 09:10 UTC · semáforo: ÁMBAR · reserva: OK (13 aprobadas)
 
 ## Piezas paradas
 | Pieza | Tipo | Rol | Sale (h) | Acción automática |
 |---|---|---|---|---|
-| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -16.2 | ninguna |
-| 828_gestion_integral_7d_agentes_proponen | sin_render | Supervisor | 3.8 | R1 |
-| 716_jambo_cumple_nada_bucle | rechazada | Creador | 83.6 | ninguna |
+| rec634_rn_sabias_que_velcro_de_perro | aprobada_vencida | Supervisor | -16.5 | ninguna |
+| 716_jambo_cumple_nada_bucle | rechazada | Creador | 83.3 | ninguna |
 
 ## Acciones de esta pasada
-- 2027-01-02T08:54:42Z · R1 · lanzar render_piezas.yml · lanzado
+- (ninguna)
 
 ## Últimas 10 acciones
 - 2027-01-01T19:44:57Z · R6 · montar_episodio.py · montado
@@ -42,7 +41,7 @@
 - Hoy (hasta el reinicio de cuota, 2027-01-03 08:00 UTC): 60 peticiones libres = 6 episodios típicos con voz · Mañana: 60 peticiones = 6 episodios
 - Por clave (libres hoy): clave 1: 20, clave 2: 20, clave 3: 20
 - Voces que sirve cada clave: conchaqueton → 1; felipe → 1; jambo → 1; rosa → 1,2,3; sindy → 1
-- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 73673 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 11.63 días al ciclo siguiente · caben ≈ 105 capítulos enteros (≈ 9.0 al día)
+- Reparto de ElevenLabs: ACTIVO (hasta 2027-01-13) · saldo estimado 73308 de 121000 créditos (repo (ciclo nuevo, se supone que empieza en 0); el real lo da la API) · 11.62 días al ciclo siguiente · caben ≈ 104 capítulos enteros (≈ 9.0 al día)
 - Episodios en cola con voz pendiente: 0 (0 peticiones); fuera de capacidad a su hora: ninguno
 
 ## En espera de voz (sin cuota ElevenLabs/Gemini; nunca se usa otra voz)
