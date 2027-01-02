@@ -1,0 +1,112 @@
+{
+  "slug": "concha_ramon_bajo_abrigo",
+  "set": "portal",
+  "hora": 19,
+  "protagonista": "conchaqueton",
+  "capitulo": 244,
+  "titulo_capitulo": "Ramón bajo el abrigo",
+  "titulo_fijo": "CUANDO CULPAS AL TESTIGO DE TU DESPISTE",
+  "juego": "Concha acusa de ladrón al único testigo de la desaparición de su bolsa de agua caliente, que lleva debajo del abrigo.",
+  "premisa_una_frase": "Concha cree que le han robado a Ramón, su bolsa de agua caliente, y amenaza al Ojo Pollo con acusarle si no habla; él solo dice que la lleva debajo del abrigo.",
+  "giro": "Ramón estaba debajo del abrigo de Concha y el Ojo Pollo la vio buscarlo sin decir nada.",
+  "resumen": "Concha acusa al Ojo Pollo de callar al ladrón de Ramón, y él habla una vez: lo lleva bajo el abrigo; ella pide perdón la semana que viene.",
+  "moraleja": "Acusó de ladrón al testigo antes de mirarse el abrigo.",
+  "bucle": "Tras «ven más que tú» vuelve la pregunta «¿Tú ves todo lo que tienes delante?» como respuesta a la frase anterior.",
+  "fuente_sabias": {
+    "dato": "Los pollos domésticos tienen conos sensibles a la luz ultravioleta además de a la corta, media y larga",
+    "fuente": "Osorio, Vorobyev y Jones, «Colour vision of domestic chicks», Journal of Experimental Biology, 1999",
+    "url": "https://pure.southwales.ac.uk/en/publications/colour-vision-of-domestic-chicks/"
+  },
+  "comentario": "¿Tú también acusas antes de mirarte el abrigo?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú ves todo lo que tienes delante?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "grita",
+      "t": "¡Han robado a Ramón, mi bolsa de agua caliente! ¡Me congelo!",
+      "p": [
+        "conchaqueton",
+        "ojopollo"
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "enfado",
+      "t": "¡Tú lo ves todo, Ojo Pollo! Si callas, eres el ladrón.",
+      "p": [
+        "conchaqueton",
+        "ojopollo"
+      ],
+      "gesto": [
+        {
+          "quien": "conchaqueton",
+          "que": "senala"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "ojopollo",
+      "emo": "seco",
+      "t": "Debajo del abrigo. Diez minutos llevo viéndote buscarlo.",
+      "p": [
+        "ojopollo",
+        "conchaqueton"
+      ],
+      "giro": true,
+      "risa": true,
+      "gesto": [
+        {
+          "quien": "ojopollo",
+          "que": "senala"
+        }
+      ]
+    },
+    {
+      "e": "gag",
+      "h": "conchaqueton",
+      "emo": "sorpresa",
+      "t": "Ay, Ramón... Perdón, Ojo Pollo. Te lo pido la semana que viene.",
+      "p": [
+        "conchaqueton",
+        "ojopollo"
+      ],
+      "risa": true
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Acusó de ladrón al testigo antes de mirarse el abrigo.",
+      "p": [
+        "neo"
+      ]
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que los pollos ven luz ultravioleta? Ven más que tú.",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-02T13:43:41Z"
+}
