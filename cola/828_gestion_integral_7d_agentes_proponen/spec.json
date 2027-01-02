@@ -1,0 +1,211 @@
+{
+  "brand": {
+    "watermark": true
+  },
+  "scenes": [
+    {
+      "duration": 3.6,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 1,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "¿Tu programa te propone el *siguiente paso*?",
+          "style": "hook",
+          "y": 0.34
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "¿Tu programa de gestión te propone el siguiente paso?"
+      }
+    },
+    {
+      "duration": 5.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/a02235524_flow-1-problema-papeleo.mp4",
+        "trimStart": 3,
+        "dim": 0.35
+      },
+      "texts": [
+        {
+          "text": "ANTES",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "Presupuestos, pedidos y facturas",
+          "style": "subtitle",
+          "y": 0.32
+        },
+        {
+          "text": "*Acordarte tú* de todo",
+          "style": "hook",
+          "y": 0.44,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Acordarte tú solo de todo: presupuestos, pedidos, albaranes y facturas."
+      }
+    },
+    {
+      "duration": 7.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 1,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "DESPUÉS",
+          "style": "badge",
+          "y": 0.18
+        },
+        {
+          "text": "*Gestión Integral 7D*",
+          "style": "hook",
+          "y": 0.27
+        },
+        {
+          "text": "Agentes de IA que te proponen acciones",
+          "style": "subtitle",
+          "y": 0.4,
+          "start": 0.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Gestión Integral Siete D tiene agentes de inteligencia artificial que te proponen acciones."
+      }
+    },
+    {
+      "duration": 6.4,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 3,
+        "dim": 0.4
+      },
+      "texts": [
+        {
+          "text": "Tú decides",
+          "style": "badge",
+          "y": 0.2
+        },
+        {
+          "text": "*Apruebas* o rechazas",
+          "style": "hook",
+          "y": 0.3
+        },
+        {
+          "text": "Nunca actúan solos",
+          "style": "subtitle",
+          "y": 0.46,
+          "start": 0.8
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y tú decides: apruebas o rechazas. Nunca actúan solos."
+      }
+    },
+    {
+      "duration": 5.5,
+      "background": {
+        "type": "video",
+        "url": "https://media.base44.com/videos/public/6af862101565c330cf06389f/bdfca9a2f_toma-presupuesto.mp4",
+        "trimStart": 0,
+        "dim": 0.0
+      },
+      "texts": [
+        {
+          "text": "Gestión Integral 7D · demo con datos ficticios",
+          "style": "badge",
+          "y": 0.82
+        },
+        {
+          "text": "Del presupuesto al pedido, el albarán y la factura",
+          "style": "subtitle",
+          "y": 0.88,
+          "start": 0.5
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Y sigues del presupuesto al pedido, el albarán y la factura."
+      }
+    },
+    {
+      "duration": 6.0,
+      "background": {
+        "type": "video",
+        "url": "https://media.base44.com/videos/public/6af862101565c330cf06389f/4c4a51524_toma-factura.mp4",
+        "trimStart": 3,
+        "dim": 0.0
+      },
+      "texts": [
+        {
+          "text": "Gestión Integral 7D · demo con datos ficticios",
+          "style": "badge",
+          "y": 0.78
+        },
+        {
+          "text": "Cada factura, con su enlace de pago",
+          "style": "subtitle",
+          "y": 0.84,
+          "start": 0.4
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Cada factura, con su enlace de pago."
+      }
+    },
+    {
+      "duration": 5.0,
+      "background": {
+        "type": "video",
+        "url": "https://base44.app/api/apps/6af862101565c330cf06389f/files/mp/public/6af862101565c330cf06389f/427ae22ab_flow-6-solucion-portatil.mp4",
+        "trimStart": 2,
+        "dim": 0.55
+      },
+      "texts": [
+        {
+          "text": "Gestión Integral 7D",
+          "style": "hook",
+          "y": 0.24
+        },
+        {
+          "text": "Enlace en el perfil",
+          "style": "badge",
+          "y": 0.4,
+          "start": 0.2
+        },
+        {
+          "text": "Todo un mundo de apps, hecho para ti.",
+          "style": "subtitle",
+          "y": 0.52,
+          "start": 0.6
+        }
+      ],
+      "voice": {
+        "provider": "elevenlabs",
+        "voiceId": "D7dkYvH17OKLgp4SLulf",
+        "text": "Todo un mundo de apps, hecho para ti. Enlace en el perfil."
+      }
+    }
+  ]
+}
