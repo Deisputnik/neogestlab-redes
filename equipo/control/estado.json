@@ -1,22 +1,24 @@
 {
- "hora_utc": "2027-01-02 07:10 UTC",
+ "hora_utc": "2027-01-02 08:21 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
- "acciones": [],
- "notas": [
-  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
-  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)"
- ],
- "historial": [
+ "acciones": [
   {
-   "hora": "2027-01-01T14:15:06Z",
+   "hora": "2027-01-02T08:21:21Z",
    "regla": "R8",
    "accion": "lanzar guionista_gemini.yml",
    "piezas": [
-    "1 guiones"
+    "0 guiones"
    ],
    "resultado": "lanzado"
-  },
+  }
+ ],
+ "notas": [
+  "R11: interruptor apagado (equipo/control/recortes.json → activo: false)",
+  "R13: interruptor apagado (equipo/control/rehechos.json → activo: false)",
+  "R10 aprendizaje.yml: no se lanza (la última se lanzó hace 1015 min (mínimo 1200))"
+ ],
+ "historial": [
   {
    "hora": "2027-01-01T16:57:15Z",
    "regla": "R8",
@@ -97,6 +99,15 @@
     "0 guiones"
    ],
    "resultado": "lanzado"
+  },
+  {
+   "hora": "2027-01-02T08:21:21Z",
+   "regla": "R8",
+   "accion": "lanzar guionista_gemini.yml",
+   "piezas": [
+    "0 guiones"
+   ],
+   "resultado": "lanzado"
   }
  ],
  "sin_solucion_auto": [],
@@ -107,7 +118,7 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -14.5,
+   "horas_para_salir": -15.7,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
   },
@@ -116,7 +127,7 @@
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 85.3,
+   "horas_para_salir": 84.1,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
@@ -406,7 +417,7 @@
  ],
  "capacidad_voz": {
   "disponible": true,
-  "reinicio_utc": "2027-01-02 08:00 UTC",
+  "reinicio_utc": "2027-01-03 08:00 UTC",
   "claves": {
    "1": {
     "libres_hoy": 20,
@@ -414,7 +425,7 @@
     "invalida_hoy": false
    },
    "2": {
-    "libres_hoy": 17,
+    "libres_hoy": 20,
     "voces_que_no_sirve": 0,
     "invalida_hoy": false
    },
@@ -444,7 +455,7 @@
    ]
   },
   "hoy": {
-   "peticiones_libres": 57,
+   "peticiones_libres": 60,
    "episodios": 6
   },
   "manana": {
@@ -467,7 +478,7 @@
   "R1:render_piezas.yml": "2026-12-30T08:55:12Z",
   "R4:ciclo.yml": "2026-12-31T22:53:09Z",
   "R7:render_episodios.yml": "2027-01-02T01:12:05Z",
-  "R8:guionista_gemini.yml": "2027-01-02T05:54:24Z",
+  "R8:guionista_gemini.yml": "2027-01-02T08:21:21Z",
   "R2:calidad_api.yml": "2026-12-24T22:10:47Z",
   "R10:aprendizaje.yml": "2027-01-01T11:10:45Z",
   "R11:render_recortes.yml": "2026-12-07T20:54:32Z",

@@ -1,0 +1,270 @@
+{
+  "slug": "opinion_propia_cobertura",
+  "set": "bar",
+  "hora": 21,
+  "protagonista": "felipe",
+  "capitulo": 244,
+  "titulo_capitulo": "La opinión de Felipe",
+  "titulo_fijo": "CUANDO TIENES CLARA LA TORTILLA Y TE LLAMA TU NOVIA",
+  "juego": "Felipe defiende con orgullo una opinión propia que cambia en cuanto habla su novia, incluso cuando ella ya ha colgado",
+  "premisa_una_frase": "Felipe presume ante el Ojo Pollo de su opinión propia sobre la tortilla, la cambia en cuanto su novia se lo pide por teléfono y sigue obedeciéndola cuando ella ya ha colgado.",
+  "giro": "El Ojo Pollo revela que la novia ya había colgado.",
+  "resumen": "Felipe jura que la tortilla va sin cebolla; su novia le dice por teléfono que con cebolla y él cambia y la sigue complaciendo hasta que el Ojo Pollo avisa de que ya colgó.",
+  "moraleja": "Su opinión propia duró lo que tardó ella en hablar.",
+  "bucle": "El Nene abre preguntando al espectador si defiende la tortilla con o sin cebolla y cierra con un dato de una tortilla gigante, que responde a la pregunta del gancho.",
+  "fuente_sabias": {
+    "dato": "En septiembre de 2025 Melide (A Coruña) cocinó una tortilla gigante de 17.000 huevos y 2.000 kilos de patatas, con la receta dividida: una mitad con cebolla y otra mitad sin ella.",
+    "fuente": "Infobae España, 8/09/2025",
+    "url": "https://www.infobae.com/espana/2025/09/08/un-pueblo-gallego-rompe-su-propio-record-con-la-tortilla-mas-grande-del-mundo-17000-huevos-2000-kg-de-patatas-y-una-sarten-de-6-metros/"
+  },
+  "comentario": "¿Tortilla con cebolla o sin cebolla?",
+  "escenas": [
+    {
+      "e": "gancho",
+      "h": "jambo",
+      "emo": "ironia",
+      "t": "¿Tú defiendes la tortilla con cebolla o sin ella?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Tú defiendes la tortilla con cebolla o sin ella?"
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Ojo Pollo, clarísimo: sin cebolla. Lo vi en Tok Tok.",
+      "p": [
+        "felipe",
+        "ojopollo"
+      ],
+      "v": "Ojo Pollo, clarísimo: sin cebolla. Lo vi en Tok Tok."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "chulea",
+      "t": "Dime, cari: yo sin cebolla. Opinión propia.",
+      "p": [
+        "felipe",
+        "ojopollo"
+      ],
+      "telefono": true,
+      "responde": "Con cebolla, Felipe.",
+      "responde_voz": "novia",
+      "v": "Dime, cari: yo sin cebolla. Opinión propia."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "seco",
+      "t": "Con cebolla, cari. Siempre lo dije. Y sin patata.",
+      "p": [
+        "felipe",
+        "ojopollo"
+      ],
+      "telefono": true,
+      "v": "Con cebolla, cari. Siempre lo dije. Y sin patata."
+    },
+    {
+      "e": "gag",
+      "h": "ojopollo",
+      "emo": "seco",
+      "t": "Ella ya ha colgado.",
+      "p": [
+        "ojopollo",
+        "felipe"
+      ],
+      "giro": true,
+      "risa": true,
+      "v": "Ella ya ha colgado."
+    },
+    {
+      "e": "gag",
+      "h": "felipe",
+      "emo": "sorpresa",
+      "t": "¿Colgó? Y ahora, ¿yo qué opino?",
+      "p": [
+        "felipe",
+        "ojopollo"
+      ],
+      "risa": true,
+      "v": "¿Colgó? Y ahora, ¿yo qué opino?"
+    },
+    {
+      "e": "moraleja",
+      "h": "neo",
+      "emo": "seco",
+      "t": "Su opinión propia duró lo que tardó ella en hablar.",
+      "p": [
+        "neo"
+      ],
+      "v": "Su opinión propia duró lo que tardó ella en hablar."
+    },
+    {
+      "e": "absurdo",
+      "h": "jambo",
+      "emo": "susurra",
+      "t": "¿Sabías que en Melide hicieron una tortilla gigante mitad con cebolla, mitad sin?",
+      "p": [
+        "jambo"
+      ],
+      "plano": "primerplano",
+      "v": "¿Sabías que en Melide hicieron una tortilla gigante mitad con cebolla, mitad sin?"
+    }
+  ],
+  "_bucle": true,
+  "_historia": true,
+  "_guion_v11": true,
+  "fuente": "claude",
+  "generado": "2027-01-02T07:44:13Z",
+  "_coherencia": {
+    "aprobado": false,
+    "motivos": [
+      "lectura 1: depende de algo no visto: ['2', '3', '5', '7', '8']",
+      "lectura 1: el cierre de Neo no sale de la historia",
+      "lectura 2: depende de algo no visto: ['2', '3', '5', '7', '8']",
+      "lectura 2: el cierre de Neo no sale de la historia"
+    ],
+    "avisos": [
+      "voces: con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa la frase textual «lo vi en Tok Tok» y muestra la sumisión maleable propia de Felipe al dirigirse a Ojo Pollo (A), mientras C interviene como observador."
+    ],
+    "huella": "9e2c6218881349fd",
+    "lecturas": [
+      {
+        "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+        "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+        "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+        "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [
+          "2",
+          "3",
+          "5",
+          "7",
+          "8"
+        ],
+        "neo_sale_de_la_historia": false,
+        "golpe_replica": 7,
+        "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+        "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+        "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+        "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [
+          "2",
+          "3",
+          "5",
+          "7",
+          "8"
+        ],
+        "neo_sale_de_la_historia": false,
+        "golpe_replica": 7,
+        "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      },
+      {
+        "historia_en_dos_frases": "Felipe afirma rotundamente que prefiere la tortilla sin cebolla, pero cambia de idea de inmediato cuando su pareja le dice por teléfono lo contrario. Al enterarse de que ella ya ha colgado, se queda sin saber qué debe opinar.",
+        "quiere": "Felipe quiere defender su supuesta opinión propia sobre la tortilla.",
+        "impide": "La llamada de su pareja imponiendo su propio criterio y la sumisión de Felipe.",
+        "acaba": "Felipe cambia de postura sumisamente y se queda en blanco sin saber qué pensar cuando ella cuelga.",
+        "se_entiende": true,
+        "replicas_que_no_se_entienden": [],
+        "depende_de_algo_no_visto": [],
+        "neo_sale_de_la_historia": true,
+        "golpe_replica": 6,
+        "golpe": "Felipe depende tanto del criterio de su pareja que al colgar ella se queda completamente desorientado sin saber cuál es su propia opinión.",
+        "golpe_funciona": true,
+        "explicacion": "nada"
+      }
+    ],
+    "discrepantes": [
+      {
+        "n": 1,
+        "motivos": [
+          "lectura 1: depende de algo no visto: ['2', '3', '5', '7', '8']",
+          "lectura 1: el cierre de Neo no sale de la historia"
+        ],
+        "lectura": {
+          "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+          "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+          "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+          "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+          "se_entiende": true,
+          "replicas_que_no_se_entienden": [],
+          "depende_de_algo_no_visto": [
+            "2",
+            "3",
+            "5",
+            "7",
+            "8"
+          ],
+          "neo_sale_de_la_historia": false,
+          "golpe_replica": 7,
+          "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+          "golpe_funciona": true,
+          "explicacion": "nada"
+        },
+        "comparacion": {
+          "grado": "parecida",
+          "diferencia": "El espectador añade detalles externos como el robot Neo y el Nene, y malinterpreta la revelación final del Ojo Pollo como una sensación de pérdida del protagonista."
+        }
+      },
+      {
+        "n": 2,
+        "motivos": [
+          "lectura 2: depende de algo no visto: ['2', '3', '5', '7', '8']",
+          "lectura 2: el cierre de Neo no sale de la historia"
+        ],
+        "lectura": {
+          "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+          "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+          "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+          "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+          "se_entiende": true,
+          "replicas_que_no_se_entienden": [],
+          "depende_de_algo_no_visto": [
+            "2",
+            "3",
+            "5",
+            "7",
+            "8"
+          ],
+          "neo_sale_de_la_historia": false,
+          "golpe_replica": 7,
+          "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+          "golpe_funciona": true,
+          "explicacion": "nada"
+        },
+        "comparacion": {
+          "grado": "parecida",
+          "diferencia": "El espectador capta el conflicto de la falta de criterio propio ante la novia, pero omite el giro de que ella ya había colgado e introduce personajes y desenlaces distintos."
+        }
+      }
+    ],
+    "voces": [
+      "con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa la frase textual «lo vi en Tok Tok» y muestra la sumisión maleable propia de Felipe al dirigirse a Ojo Pollo (A), mientras C interviene como observador."
+    ],
+    "golpe": {
+      "golpe_replica": 7,
+      "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa."
+    },
+    "lectura": {
+      "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+      "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+      "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+      "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas."
+    },
+    "fecha": "2027-01-02T08:21:21Z"
+  },
+  "_motivo_descarte": "coherencia: lectura 1: depende de algo no visto: ['2', '3', '5', '7', '8'] | lectura 1: el cierre de Neo no sale de la historia | lectura 2: depende de algo no visto: ['2', '3', '5', '7', '8'] | lectura 2: el cierre de Neo no sale de la historia"
+}

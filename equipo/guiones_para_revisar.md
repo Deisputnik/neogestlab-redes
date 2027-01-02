@@ -2,6 +2,70 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Controles · `opinion_propia_cobertura` · 02/01/2027 08:21 UTC · texto 9e2c6218881349fd
+Resultado: RECHAZADO  
+Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa la frase textual «lo vi en Tok Tok» y muestra la sumisión maleable propia de Felipe al dirigirse a Ojo Pollo (A), mientras C interviene como observador.  
+
+Lectura 1, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+  "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+  "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+  "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "2",
+   "3",
+   "5",
+   "7",
+   "8"
+  ],
+  "neo_sale_de_la_historia": false,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador añade detalles externos como el robot Neo y el Nene, y malinterpreta la revelación final del Ojo Pollo como una sensación de pérdida del protagonista."
+ }
+}
+```
+
+Lectura 2, la que discrepa (tal cual):
+```json
+{
+ "lectura": {
+  "historia_en_dos_frases": "Un hombre intenta debatir sobre tortillas en un bar mientras cambia de opinión constantemente según lo que le dicta su pareja por teléfono. Al quedarse solo, se siente perdido al no tener a nadie que le diga qué pensar.",
+  "quiere": "Felipe quiere saber qué opinión tener sobre la tortilla.",
+  "impide": "Su falta de criterio propio y la dependencia de la opinión de su pareja.",
+  "acaba": "El robot Neo señala la falta de personalidad de Felipe y el Nene aporta un dato curioso sobre tortillas.",
+  "se_entiende": true,
+  "replicas_que_no_se_entienden": [],
+  "depende_de_algo_no_visto": [
+   "2",
+   "3",
+   "5",
+   "7",
+   "8"
+  ],
+  "neo_sale_de_la_historia": false,
+  "golpe_replica": 7,
+  "golpe": "La ironía de que la opinión propia de Felipe es inexistente y depende totalmente de la validación externa.",
+  "golpe_funciona": true,
+  "explicacion": "nada"
+ },
+ "comparacion": {
+  "grado": "parecida",
+  "diferencia": "El espectador capta el conflicto de la falta de criterio propio ante la novia, pero omite el giro de que ella ya había colgado e introduce personajes y desenlaces distintos."
+ }
+}
+```
+
 ## Tanda del 02/01/2027 07:44 UTC
 
 ### CUANDO TIENES CLARA LA TORTILLA Y TE LLAMA TU NOVIA
