@@ -2,6 +2,22 @@
 
 Lo más nuevo arriba. Para rechazar uno: `equipo/control/vetos.json`.
 
+## Tanda del 02/01/2027 07:44 UTC
+
+### CUANDO TIENES CLARA LA TORTILLA Y TE LLAMA TU NOVIA
+Personajes: Felipe, el Ojo Pollo (más Neo y el Nene en el cierre) · `opinion_propia_cobertura`
+
+el Nene: ¿Tú defiendes la tortilla con cebolla o sin ella?  
+Felipe: Ojo Pollo, clarísimo: sin cebolla. Lo vi en Tok Tok.  
+Felipe: Dime, cari: yo sin cebolla. Opinión propia.  
+Felipe: Con cebolla, cari. Siempre lo dije. Y sin patata.  
+el Ojo Pollo: Ella ya ha colgado.  
+Felipe: ¿Colgó? Y ahora, ¿yo qué opino?  
+Neo: Su opinión propia duró lo que tardó ella en hablar.  
+el Nene: ¿Sabías que en Melide hicieron una tortilla gigante mitad con cebolla, mitad sin?  
+
+Fuente del «¿Sabías que?»: Infobae España, 8/09/2025 — https://www.infobae.com/espana/2025/09/08/un-pueblo-gallego-rompe-su-propio-record-con-la-tortilla-mas-grande-del-mundo-17000-huevos-2000-kg-de-patatas-y-una-sarten-de-6-metros/
+
 ## Controles · `aduana_mil_pinzas` · 01/01/2027 14:15 UTC · texto b8a781a8901e0944
 Resultado: APROBADO  
 Voces (aviso): con los nombres tapados no se reconoce a cada personaje por cómo habla (1 de 3): B usa un seseo explícito y se obsesiona con el ahorro como el padre, B llama a A por su nombre (Ruskis), y C ofrece el truco o apaño característico del Nene.  
