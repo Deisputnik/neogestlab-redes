@@ -21,3 +21,5 @@
 - Aprobados y renderizados 5 vídeos (01 voz, 02 número nuevo, 03 videollamada, 04 palabra secreta, 05 segunda mano). Anteriores 03 y 05 en `reserva/`.
 - Cada guion define su aviso inicial en `llamada` (titulo, quien, botones).
 - Publicación: agenda en `parado` a propósito. Falta autorización del canal (secreto `YOUTUBE_REFRESH_TOKEN_MATIAS`, o canal conectado en vidIQ). Si se programan por fuera, poner `programado` con `video_id` para que `publica.py` no los resuba.
+- 02/01/2027: los 5 Shorts programados a mano en Studio (4, 5 y 6 de enero), marcados «IA: sí» y «no es para niños»; IDs en `agenda.json`. Canal con foto, banner, descripción, país, palabras clave y ajustes de subida. Falta: verificación por teléfono (dueño), Instagram y TikTok.
+- Toda publicación va marcada como creada con IA.

@@ -7,6 +7,7 @@ Fuente de verdad única (reescrita el 29/11/2026). Si otro archivo del repo la c
 
 ## ORDEN DEL DUEÑO 01/01/2027 · Canal nuevo «Matías, tu experto en IA»
 Mismo flujo que el resto de redes para todo. Proyecto aparte de Neogest Lab, como Rosendo. Detalle: `matias/LEEME.md`.
+- Toda publicación de todos los personajes y canales va marcada como contenido creado con IA (orden del 27/12/2026, recordada el 02/01/2027), también las que se suban a mano.
 
 ## ORDEN DEL DUEÑO 01/01/2027 · Moneybaby PARADO
 - Canal, repo, flujos, tareas y agentes de Moneybaby en pausa: no producir, publicar, revisar su fórmula ni relanzar nada, y no tratar la parada como fallo. No se ha borrado nada. Manda sobre cualquier mención a Moneybaby en este documento o en las tareas.
