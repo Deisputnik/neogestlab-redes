@@ -1,5 +1,5 @@
 {
- "hora_utc": "2027-01-02 01:12 UTC",
+ "hora_utc": "2027-01-02 02:27 UTC",
  "modo": "real",
  "semaforo": "ÁMBAR",
  "acciones": [],
@@ -107,37 +107,27 @@
    "tipo": "aprobada_vencida",
    "rol": "Supervisor",
    "urgencia": 3,
-   "horas_para_salir": -8.5,
+   "horas_para_salir": -9.8,
    "motivo": "aprobada y con la hora pasada sin publicar",
    "regla": "ninguna"
-  },
-  {
-   "pieza": "721_sabias_que_platano_baya_fresa",
-   "tipo": "sin_render",
-   "rol": "Supervisor",
-   "urgencia": 1,
-   "horas_para_salir": 33.3,
-   "motivo": "pendiente de render del ciclo",
-   "regla": "R7"
   },
   {
    "pieza": "716_jambo_cumple_nada_bucle",
    "tipo": "rechazada",
    "rol": "Creador",
    "urgencia": 0,
-   "horas_para_salir": 91.3,
+   "horas_para_salir": 90.0,
    "motivo": "BUCLE (5): el último plano NO empalma con el primero. En t=0.3-1.0s el Jambo tiene postura neutra/expectante con la mano",
    "regla": "ninguna"
   }
  ],
  "piezas": {
-  "paradas": 3,
+  "paradas": 2,
   "por_tipo": {
    "aprobada_vencida": 1,
-   "rechazada": 1,
-   "sin_render": 1
+   "rechazada": 1
   },
-  "con_accion_auto": 1,
+  "con_accion_auto": 0,
   "sin_solucion_auto": 0
  },
  "espera_voz": [],
